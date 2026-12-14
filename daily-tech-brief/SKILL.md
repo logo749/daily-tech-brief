@@ -1,74 +1,79 @@
 ---
 name: daily-tech-brief
-description: 生成中文科技日报/信息简报（阮一峰《科技爱好者周刊》的日报版），流程为：从 Hacker News、个人博客 RSS、科技媒体和 GitHub 采集候选素材 → 按热度与新域名占比打分去重 → 由模型写中文转述 → 渲染成 Markdown 与 HTML。当用户要求"每日科技简报""今日科技动态""信息日报""类似阮一峰周刊的日报""每天帮我整理科技新闻"，或要求定时推送这类报告时使用。不适用于单篇文章摘要、纯新闻搜索、非科技领域日报。
+description: 生成中文科技日报/信息简报（阮一峰《科技爱好者周刊》的日报版），流程为：从 Hacker News、55 个 RSS 源（个人博客、科技媒体、中文站点）与 GitHub 采集候选 → 事件聚类做跨源交叉验证、标题指纹跨天去重、按来源配额打分 → 模型读原文写中文转述并标注 evidence → check.py 校验链接与数字 → 渲染 Markdown/HTML/JSON Feed 并累积归档。当用户要求"每日科技简报""今日科技动态""信息日报""类似阮一峰周刊的日报""每天帮我整理科技新闻"，或要求定时推送这类报告时使用。不适用于单篇文章摘要、纯新闻搜索、非科技领域日报。
 ---
 
 # 科技日报生成
 
-一条命令采集，一次撰写，一次渲染。脚本负责确定性的工作，你只负责"写得好"。
+脚本做确定性的活（采集、去重、聚类、打分、校验、渲染），你只负责读原文和写好那几句话。**不要跳过 check.py**，它是唯一能拦住"编造链接和数字"的环节。
 
-## 工作目录约定
+`$SKILL` = 本技能目录（SKILL.md 所在目录）。Bash 每次调用是独立进程，执行时请直接写绝对路径。
 
-中间产物放在当前项目目录的 `.brief/<YYYY-MM-DD>/` 下：
+## 工作目录
 
 ```
-.brief/2026-12-14/
-├── candidates.json              # collect.py 产出：候选素材 + 评分
-├── picks.json                   # 你撰写：最终采用的内容与文字
-├── 2026-12-14-科技日报.md
-└── 2026-12-14-科技日报.html
+.brief/<YYYY-MM-DD>/
+├── candidates.json        # collect.py：候选 + 打分 + 聚类信息
+├── picks.json             # 你写：成品文字 + evidence
+├── <date>-科技日报.md/.html/.json
+└── index.json / index.html  # 期号与归档（render.py 维护）
 ```
-
-脚本在本 SKILL 目录的 `scripts/` 下，用绝对路径调用。
 
 ## 流程
 
-### 第 1 步：采集
+### 第 1 步：健康检查（每天跑一次，10 秒）
 
 ```bash
-python3 /home/user/.doubao/agent_mode/workspace/.user_skills/daily-tech-brief/scripts/collect.py \
-  --hours 30 --limit 60 --excerpts 25 --out .brief/$(date +%F)
+python3 $SKILL/scripts/probe.py --only-failing
 ```
 
-（下文 `$SKILL` 指 `/home/user/.doubao/agent_mode/workspace/.user_skills/daily-tech-brief`。Bash 每次调用是独立进程，环境变量不保留，**执行时请直接把 $SKILL 换成该绝对路径**。）
+只重试上次失败的源，成功的不重复探测。想全量重建用 `probe.py`，只看状态用 `probe.py --show`。连续失败 3 次的源会被 collect.py 自动降权，7 次后跳过——不要手工删 feed，让健康度自然淘汰。
 
-- 默认窗口 30 小时（覆盖隔夜），`--limit` 是候选池大小，`--excerpts 25` 会为前 25 条抓 meta 摘要。
-- 想更宽用 `--hours 48 --limit 90`；只看硬核技术用 `--min-points 150`。
-- 部分源被墙或限流（BBC、TechCrunch、Kottke 常见 403/000）会被跳过并打印失败数，**属正常现象，不要中断**。HN 走 Algolia API，不依赖常被墙的 Firebase 接口。
-- 输出末尾会打印候选清单与"新域名占比"。低于 50% 说明选题收窄，可调大 `--hours` 或改 feed。
-- 成功标志：`candidates.json` 存在且 `items` 非空。
+### 第 2 步：采集
 
-### 第 2 步：读候选
+```bash
+python3 $SKILL/scripts/collect.py --out .brief/$(date +%F)
+```
 
-用 `Read` 打开 `candidates.json`，每条含 `id/title/url/host/points/comments/excerpt/category/score/novelty`。
+- 时间窗**按星期自适应**：工作日 26h、周一 62h（补周末）、周末 50h。要覆盖长假用 `--hours 120`。
+- `--limit 60` 是候选池大小，`--excerpts 15` 只给分数最高的 15 条补抓正文摘要（`tier=full`），其余靠 RSS 自带摘要（`tier=summary`）。全抓 60 条纯属浪费。
+- 输出末尾会打印可用源数、跨源交叉条数、新域名占比。**跨源交叉 0–2 条说明聚类没起作用或今天确实没有共识事件**；可用源数低于 30 说明网络有问题，先跑 probe。
 
-- `novelty=new` 表示该域名在本刊历史上没出现过，优先选，这是"新鲜感"的来源。
-- `category` 为 `article/tool/news`，大致对应"值得一读/新工具/科技动态"。
-- `excerpt` 只有一两句，**不足以支撑成稿**。
+### 第 3 步：读候选
 
-### 第 3 步：补读原文（必做）
+`Read` 打开 `candidates.json`，重点看四个字段：
 
-- 头条：必须用 `web_fetch` 读全文。
-- 其余条目：至少读 3–5 条，优先读 `excerpt` 为空或过短的。
-- 取不到正文（付费墙、反爬）时，只用已有摘要里的信息写，不加推测；宁可少写一句。
+- `tier`：`full` 表示已抓到正文摘要，优先读这些。
+- `cluster.hosts`：长度 ≥2 表示有 n 个独立域名报道同一事件，这是**今天最该上版面**的信号；长度 ≥4 基本可以直接当头条候选。
+- `novelty`：`new` = 该域名在本刊第一次出现，是新鲜感来源；`recent` = 5 天内出现过，除非事件有新进展否则别选。
+- `score` 只用来排序，不要把它当结论。分数高的可能是"高票但没信息量"的讨论帖。
+
+### 第 4 步：补读原文（必做）
+
+- 头条必须 `web_fetch` 读全文；`cluster` 大的事件，至少读两个不同来源，看口径是否一致。
+- 其余条目至少读 3–5 条，优先读 `tier=full` 但 `excerpt` 短的。
+- 取不到正文（付费墙、反爬）时只用摘要里的事实，宁可不写数字。
 - 严禁按标题猜内容。标题里没有的数字、因果、结论，一律不能写。
 
-### 第 4 步：撰写 picks.json
+### 第 5 步：撰写 picks.json
 
-先读 `references/style.md`（写作规范，必须遵守）与 `references/picks-schema.json`（字段结构）。
+先读 `references/style.md`（写作规范）与 `references/picks-schema.json`（字段）。要点：
 
-配额（日报版，总长 1800–2500 字）：
+- 头条 1 条 300–500 字 3 段；值得一读 4–6 条各 40–90 字；新工具 3–4 条各 20–50 字；一句话 3–4 条各 ≤60 字。
+- 顶部 `tldr` 三句，是给没时间的人看的主线。
+- 每条填 `evidence`，抄原文里支撑数字的短句。
+- 同一域名最多 2 条，同一主题最多 2 条。
 
-| 栏目 | 条数 | 每条字数 |
-|---|---|---|
-| lead 头条 | 1 | 300–500（3 段） |
-| 值得一读 | 4–6 | 40–90 |
-| 新工具 | 3–4 | 20–50 |
-| 一句话 | 3–4 | ≤60 |
+### 第 6 步：校验（不可跳过）
 
-同一域名最多 2 条；同一主题（如三条都是模型发布）最多 2 条。
+```bash
+python3 $SKILL/scripts/check.py --picks .brief/$(date +%F)/picks.json \
+                                --candidates .brief/$(date +%F)/candidates.json
+```
 
-### 第 5 步：渲染与提交
+`ERROR` 必须改完：链接不在候选池（最常见的是模型自己拼了个 URL）、字数严重不对、同域名超过 2 条。`WARN` 逐条判断，尤其是 `[number] 数字没有在候选素材里出现`——那通常意味着你自己算了一个数，要么补 evidence，要么删掉。
+
+### 第 7 步：渲染与提交
 
 ```bash
 python3 $SKILL/scripts/render.py --picks .brief/$(date +%F)/picks.json --out .brief/$(date +%F)
@@ -76,34 +81,44 @@ python3 $SKILL/scripts/commit.py --candidates .brief/$(date +%F)/candidates.json
                                  --picks .brief/$(date +%F)/picks.json
 ```
 
-`render.py` 产出 Markdown 与 HTML；`commit.py` 把采用过的域名与 URL 写入 `state/seen.json`，下次采集据此算"新域名"。**这一步不能跳过，否则每天重复推同一批链接。**
+`render.py` 自动分配期号（读 `index.json`）、生成目录锚点、Markdown/HTML/JSON Feed，并刷新归档页 `index.html`。回放旧稿加 `--no-index`，否则期号会被重排。
 
-### 第 6 步：交付
+`commit.py` 写入域名、URL 和标题指纹。**不跑这一步，第二天会重复推同一批链接。**
 
-- 用 `present_files` 交付 `.html`（排版好，优先）与 `.md`。
-- 用户要"发飞书"时，用 lark-doc 技能把 Markdown 建成飞书文档再交付链接。
-- 回复正文只给 3–5 句导读：今天的主线、最值得点开的一条、本期新域名占比。不要把整篇再贴一遍。
+### 第 8 步：交付
+
+- `present_files` 交付 `.html`（优先）与 `.md`；要发飞书就用 lark-doc 把 Markdown 建成文档。
+- 回复正文给 3–5 句导读：今天主线、最值得点开的一条、本期跨源交叉几条。不要把整篇贴一遍。
+
+## 调参与回测
+
+改 `references/sources.json` 里的权重后，**不要只看当天 top10 顺眼就收**：
+
+```bash
+python3 $SKILL/scripts/backtest.py --snapshots ".brief/*/candidates.json" \
+  --config-b /tmp/new-sources.json --top 10
+```
+
+它用历史快照重算排序，输出两套权重下 top10 的重叠率与位移明细。重叠低于 60% 说明改动足够激进，抽两三期人工确认新排法确实更合口味再定稿。没有快照可回放时，先跑几天攒数据。
+
+主要旋钮：`scoring.hn_points`（HN 票数权重，调高会让 HN 更主导）、`scoring.source_caps`（每个来源能占几个候选位，`hn` 默认 10）、`cluster.jaccard`（同事件判定松紧，调低会并入更多但更容易误并）、`repeat_penalty_days`（默认 5 天）。
 
 ## 定时推送
 
-用户要"每天早上自动发"时，用 doubao-cron-scheduler 技能创建定时任务，cron `0 9 * * *`（Asia/Shanghai），指令写：
+用户要"每天早上自动发"时，用 doubao-cron-scheduler 建任务，cron `0 9 * * *`（Asia/Shanghai），指令：
 
 > 执行 daily-tech-brief 技能，生成今天的科技日报，交付 Markdown 与 HTML，并在回复里给 5 句导读。
 
-先手动跑通一次，确认 `state/seen.json` 已生成，再挂定时。
-
-## 调参
-
-- 更像周刊（少而深）：`--limit 25`，头条 800 字，只留"值得一读"和"一句话"。
-- 更像快讯（短而广）：`--hours 18 --limit 120`，每条压到 30 字内。
-- 换口味：编辑 `references/sources.json` 的 `feeds`（`name/url/weight`）与 `blacklist_hosts`，权重越高越容易进候选。
-- 中文偏少时，把 `mp.weixin.qq.com` 移出黑名单并加中文 feed，但公众号链接常需登录才能读全文。
+先手动跑通一次，确认 `state/seen.json` 里有 fps 与 urls，再挂定时。仓库里的 `.github/workflows/collect.yml` 只能做采集那一段（写作需要模型），别把它当全自动方案。
 
 ## 常见失败
 
 | 现象 | 处理 |
 |---|---|
-| `candidates.json` 为空 | 全部源失败或网络问题；`--hours 72` 重试，或检查 `sources.json` |
-| 候选全是 GitHub 项目 | 加 `--no-github`，或调低 `github_weight` |
-| 两天内容高度重复 | 确认第 5 步跑了 `commit.py`，检查 `state/seen.json` |
-| HTML 空白 | 检查 picks.json 的 `sections[].items` 是否为数组、URL 是否带协议头 |
+| `candidates.json` 为空 | 全部源失败；`probe.py` 看哪些挂了，`--hours 72` 重试 |
+| 可用源数突然掉一半 | 网络出口问题，不是配置问题；先 probe 再改配置 |
+| 候选全是 GitHub 项目 | `--no-github`，或调低 `github_weight`、检查 `github_stale_penalty` |
+| 一条新闻占了半个版面 | `per_cluster_cap`（默认 2）没生效，确认聚类是否把它并成了一簇 |
+| 两天内容高度重复 | 第 7 步是否跑了 commit.py；`state/seen.json` 的 `fps` 是否为空 |
+| check.py 报链接不在候选池 | 模型编了 URL；从 candidates.json 里复制真实链接 |
+| 期号错乱 | `index.json` 被手工改过；或回放旧稿时忘了 `--no-index` |
