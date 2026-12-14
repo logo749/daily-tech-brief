@@ -146,7 +146,8 @@ def ask_title(text):
     t = re.sub(r"https?://\S+", " ", text or "")
     t = WS_RE.sub(" ", t).strip()
     t = re.sub(r"\s+([,.;:!?])", r"\1", t)      # URL 抠掉后留下的「 , 」
-    t = re.sub(r"([(\[])\s*([)\] ])", "", t)
+    t = re.sub(r"([(\[])\s*([)\] ])", "", t)     # 链接被抽走后留下的「()」
+    t = re.sub(r"\s+([,.;:!?])", r"\1", t)      # 括注删掉后再清一次
     body = ASK_OPENER.sub("", t).strip()
     body = body.lstrip(" ,:;-–—")
     if len(body) >= 12:
