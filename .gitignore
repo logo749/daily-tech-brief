@@ -1,5 +1,10 @@
 __pycache__/
 *.pyc
+*.pyo
+
+# 运行时产物与状态，不进版本库
 .brief/
-state/seen.json
+daily-tech-brief/state/seen.json
+daily-tech-brief/state/source_health.json
+
 .DS_Store

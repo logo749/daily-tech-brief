@@ -1,0 +1,47 @@
+name: collect
+
+# 只做「采集」这一段：写作需要模型，不在 CI 里跑。
+# 用途是每天攒一份 candidates 快照，供 backtest.py 回放，也让本地写作少等一次采集。
+on:
+  schedule:
+    - cron: "0 1 * * *"        # 09:00 Asia/Shanghai
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: 依赖
+        run: pip install --quiet requests
+
+      - name: 源健康探测（只重试失败的）
+        run: python3 daily-tech-brief/scripts/probe.py --only-failing || true
+
+      - name: 采集
+        run: |
+          D=$(date -u +%F)
+          python3 daily-tech-brief/scripts/collect.py --out "snapshots/$D"
+
+      - name: 提交快照
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add snapshots || true
+          git diff --cached --quiet || git commit -m "chore: 采集快照 $(date -u +%F)"
+          git push
+
+      - name: 附上候选清单
+        uses: actions/upload-artifact@v4
+        with:
+          name: candidates
+          path: snapshots/**/candidates.json
+          retention-days: 30
