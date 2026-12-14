@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""把本期采用（或全部候选）写入 seen.json：域名、URL、标题指纹，供下次采集算"新域名"与跳天查重。
+"""把本期采用（或全部候选）写入 seen.json：域名、URL、标题指纹，供下次采集算"新域名"与跨天查重。
 
 用法：python3 commit.py --candidates .brief/2026-12-14/candidates.json \\
                         --picks .brief/2026-12-14/picks.json [--mark-candidates]
