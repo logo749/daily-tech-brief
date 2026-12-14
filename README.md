@@ -1,51 +1,64 @@
 # daily-tech-brief
 
-一个可以交给 AI Agent 执行的「科技日报」技能：每天从 Hacker News、个人博客 RSS、科技媒体和 GitHub 采集素材，打分去重后写成中文简报，输出 Markdown 与 HTML。
+生成中文科技日报的 Skill：脚本负责采集、去重、聚类、打分、校验、渲染，模型只负责读原文和写那几句话。
 
-设计参照阮一峰的《科技爱好者周刊》，但节奏是每日而非每周。核心不是爬虫，而是**把「什么值得看」变成可复现的规则**：热度、时间衰减、新域名占比、每域名条数上限。
+产物长这样：[examples/2026-12-14-sample.md](examples/2026-12-14-sample.md)。
 
-## 它长什么样
+## 它和"抓新闻"有什么不同
 
-`examples/2026-12-14-sample.md` 是一份真实产物：头条、值得一读 5 条、新工具 3 条、一句话 3 条，约 2200 字。
+三个地方做了取舍：
 
-## 安装
+**跳源交叉才叫重要。** 一条新闻单独出现在某个博客里，大概率是噪声；同时被 7 个独立域名报道，才是今天真发生的事。`collect.py` 先按标题主语段做聚类（星形聚类，禁止 A~B、B~C 传递成团），再按 `log2(独立域名数)` 给分数加成。
+
+**标题指纹跳天查重。** 只比对 URL 会被"同一篇文章换了子域名或加了 query"绕过去，所以状态里存标题归一化后的指纹，默认保留 21 天。同一事件在一期里最多留 2 条，防止一桩新闻占掉半个版面。
+
+**数字必须能溯源。** 每条正文带一个 `evidence` 字段，抄原文里支撑数字的短句；`check.py` 会校验所有链接确实来自候选池（拦模型自造 URL），并提醒文中出现但素材里找不到的数字。
+
+## 结构
+
+```
+daily-tech-brief/
+├── SKILL.md                   # 技能本体：流程、配额、排障
+├── scripts/
+│   ├── probe.py               # 源健康探测，写 state/source_health.json
+│   ├── collect.py             # 采集 + 聚类 + 打分 → candidates.json
+│   ├── check.py               # 校验 picks.json（链接、数字、配额、字数）
+│   ├── render.py              # → Markdown / HTML / JSON Feed，维护期号与归档
+│   ├── commit.py              # 写 seen.json（域名/URL/指纹）
+│   └── backtest.py            # 用历史快照回放，对比两套权重的排序差异
+├── references/
+│   ├── sources.json           # 55 个源 + 权重 + 打分参数
+│   ├── style.md               # 写作规范与反例
+│   └── picks-schema.json      # 成稿字段
+└── state/                     # 运行时状态（不进版本库）
+```
+
+`.github/workflows/collect.yml` 每天在 CI 里跑一次采集，把快照提交到 `snapshots/`，写作仍在本地触发——模型那一步 CI 干不了，别指望全自动。
+
+## 用法
+
+把 `daily-tech-brief/` 整个目录放进技能目录（如 `~/.doubao/agent_mode/workspace/.user_skills/`），然后直接说"生成今天的科技日报"，或按 `SKILL.md` 里的命令手动跑：
 
 ```bash
-git clone https://github.com/logo749/daily-tech-brief.git
-cp -r daily-tech-brief/daily-tech-brief ~/.doubao/agent_mode/workspace/.user_skills/daily-tech-brief
+python3 daily-tech-brief/scripts/probe.py --only-failing
+python3 daily-tech-brief/scripts/collect.py --out .brief/$(date +%F)
+# ……写 picks.json……
+python3 daily-tech-brief/scripts/check.py --picks .brief/$(date +%F)/picks.json \
+                                          --candidates .brief/$(date +%F)/candidates.json
+python3 daily-tech-brief/scripts/render.py --picks .brief/$(date +%F)/picks.json --out .brief/$(date +%F)
+python3 daily-tech-brief/scripts/commit.py --candidates .brief/$(date +%F)/candidates.json \
+                                           --picks .brief/$(date +%F)/picks.json
 ```
 
-技能目录需要落在 Agent 的 `.user_skills` 下才会被发现（不同环境路径不同，按实际调整）。
-
-依赖：Python 3.9+ 与 `requests`。
-
-## 三脚本结构
-
-| 文件 | 作用 |
-|---|---|
-| `scripts/collect.py` | 采集 HN（Algolia API）+ RSS + GitHub，去重、打分、输出 `candidates.json` |
-| `scripts/render.py` | 把 `picks.json` 渲染成 Markdown 与自包含 HTML |
-| `scripts/commit.py` | 把本期采用的域名/URL 写入 `state/seen.json`，供下次去重 |
-
-`SKILL.md` 是给 Agent 的流程说明，`references/style.md` 是写作规范（含反例），`references/sources.json` 是信息源与权重。
-
-## 打分逻辑
-
-```
-分数 = 热度基准(开方压缩) × 时间衰减(72h 线性)
-     + 新域名奖励(+12) / 近期重复惩罚(-12)
-     - 同域名超限(每域名最多 2 条)
-     - Ask HN 类无外链讨论帖(-150)
-```
-
-`state/seen.json` 记录历史，使每期「首次出现的域名」保持在 60% 以上——这是「每次都有新东西」的机制来源。
-
-## 使用
-
-直接对 Agent 说「生成今天的科技日报」。要固定时间推送，用定时任务挂 `0 9 * * *`。
+只依赖 `requests` 和标准库，不需要 feedparser。RSS 用极简正则/ElementTree 解析，坏源跳过不中断。
 
 ## 已知限制
 
-- 微信公众号链接需登录才能读全文，默认进黑名单，因此内容偏英文、偏技术。
-- BBC、TechCrunch、Kottke 等源在部分网络环境返回 403/000，脚本会跳过并报告失败数。
-- 标题里提取不到的数字不写，宁可条目变短，也不允许模型补全。
+- 源的可达性随网络环境波动，`probe.py` 的结果只代表本机当时的网络。国内网络下 BBC、Kottke、部分 Google 域名经常连不上，属于正常现象。
+- 打分是启发式，不是语义理解。标题短到两个词时（如"GPT-6.3 Astra"）聚类容易失效，所以加了"主语段"和"包含即同事件"两条规则兜底，但仍可能漏并。
+- 日报的编辑判断仍靠模型读原文，`check.py` 只拦得住编造链接和找不到出处的数字，拦不住"读了但理解偏了"。
+- CI 工作流不持久化 `seen.json`，跑在 CI 里的采集没有跳天去重；跳天去重只在本地连续运行时有效。
+
+## 参考
+
+信息源的取舍参考了阮一峰《科技爱好者周刊》423 期的外链统计（19,731 条外链、8,262 个域名，81.8% 的域名只出现过一次，`github.com` 覆盖全部 423 期）。结论是：不要把源池押在少数大站上，长尾和一次性的个人博客才是新鲜感的主要来源——这也是 `sources.json` 最终扩到 55 个源的理由。
