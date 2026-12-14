@@ -15,11 +15,23 @@
     "novelty_new": 12.0,
     "novelty_recent": 12.0,
     "min_points": 80,
+    "hn_ask_base": 16.0,
+    "hn_ask_len_div": 60.0,
+    "hn_ask_len_cap": 20.0,
+    "hn_ask_link_bonus": 6.0,
     "per_host_cap": 2,
     "per_cluster_cap": 2,
-    "source_caps": {"hn": 10, "github": 6, "rss": 2}
+    "source_caps": {"hn": 10, "github": 6, "hn_ask": 3, "rss": 2}
   },
   "health": {"soft_fail": 3, "drop_after": 7},
+  "hn_ask": {
+    "title_patterns": ["what are you working on", "what are you doing this weekend",
+                       "what are you building", "what non-ai products are you working on"],
+    "lookback_days": 35,
+    "max_threads": 2,
+    "max_comments": 250,
+    "min_chars": 120
+  },
   "news_domains": ["arstechnica.com", "theverge.com", "technologyreview.com", "wired.com",
                    "bbc.com", "theguardian.com", "nytimes.com", "bloomberg.com", "reuters.com",
                    "techcrunch.com", "theregister.com", "spectrum.ieee.org", "phys.org",
