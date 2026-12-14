@@ -1,0 +1,54 @@
+{
+  "$comment": "picks.json 的结构约束。模型读完 candidates.json 后按此结构产出，scripts/check.py 会逐条校验。",
+  "type": "object",
+  "required": ["date", "tldr", "lead", "sections"],
+  "properties": {
+    "date": {"type": "string", "description": "YYYY-MM-DD"},
+    "tldr": {
+      "type": "array",
+      "description": "今日三句，每句一句话、能独立成立，等于给没时间的人一条主线。不能三句同题。",
+      "minItems": 3,
+      "maxItems": 3,
+      "items": {"type": "string", "maxLength": 75}
+    },
+    "lead": {
+      "type": "object",
+      "required": ["title", "url", "body", "evidence"],
+      "properties": {
+        "title": {"type": "string", "description": "中文转述标题，不直译"},
+        "url": {"type": "string", "description": "必须出现在 candidates.json 里"},
+        "body": {
+          "type": "array",
+          "description": "3 段，每段一句话讲一件事，合计 300–500 字",
+          "minItems": 1,
+          "items": {"type": "string"}
+        },
+        "evidence": {"type": "string", "description": "抄 1–2 句原文支撑数字的话，供日后核对，不显示在成品里"}
+      }
+    },
+    "sections": {
+      "type": "array",
+      "description": "值得一读 / 新工具 / 一句话 等栏目",
+      "items": {
+        "type": "object",
+        "required": ["heading", "items"],
+        "properties": {
+          "heading": {"type": "string"},
+          "items": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": ["title", "url", "text", "evidence"],
+              "properties": {
+                "title": {"type": "string"},
+                "url": {"type": "string"},
+                "text": {"type": "string", "description": "1–3 句，40–90 字"},
+                "evidence": {"type": "string"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}
