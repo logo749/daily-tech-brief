@@ -7,8 +7,8 @@
   python3 collect.py --hours 48 --limit 90 --excerpts 15 --out .brief/2026-12-14
 所有参数见 --help。单个源失败只记录、不中断。
 
-打分 = 来源基础分 × 时间衰减 + 跳源交叉加成 + 新域名加成 - 重复惩罚。
-其中「跳源交叉」是核心：同一事件被 >=2 个独立域名同时报道，分数按 log2(域名数) 提升。
+打分 = 来源基础分 × 时间衰减 + 跨源交叉加成 + 新域名加成 - 重复惩罚。
+其中「跨源交叉」是核心：同一事件被 >=2 个独立域名同时报道，分数按 log2(域名数) 提升。
 """
 import argparse
 import concurrent.futures as cf
@@ -34,7 +34,7 @@ DEFAULT_STATE = os.path.join(SKILL_DIR, "state", "seen.json")
 DEFAULT_HEALTH = os.path.join(SKILL_DIR, "state", "source_health.json")
 
 TAG_RE = re.compile(r"<[^>]+>")
-WS_RE = re.compile(r"\\s+")
+WS_RE = re.compile(r"\s+")
 
 EN_STOP = set("""the and for with you how why what this that from are was were new now its not but
 all can has have had will would could should out into over more than then them these those there
@@ -236,7 +236,7 @@ def fetch_github(session, cfg, days=10):
 
 def norm_title(t):
     t = (t or "").lower()
-    t = re.sub(r"[^a-z0-9\\u4e00-\\u9fa5]+", " ", t)
+    t = re.sub(r"[^a-z0-9\u4e00-\u9fa5]+", " ", t)
     return WS_RE.sub(" ", t).strip()[:200]
 
 
@@ -261,7 +261,7 @@ def lead_of(title):
 def tokens(title):
     t = norm_title(lead_of(title))
     out = set(w for w in re.findall(r"[a-z0-9]{3,}", t) if w not in EN_STOP)
-    for run in re.findall(r"[\\u4e00-\\u9fa5]{2,}", t):
+    for run in re.findall(r"[\u4e00-\u9fa5]{2,}", t):
         for i in range(len(run) - 1):
             bg = run[i:i + 2]
             if bg not in ZH_STOP:
@@ -361,7 +361,7 @@ def score_item(item, cfg, seen, now, cluster=None):
     age_h = max(0.0, (now - (item.get("ts") or now)) / 3600.0)
     s *= 0.5 ** (age_h / half)
 
-    # 跳源交叉：同一事件被 n 个独立域名报道，才是「今天真的重要」
+    # 跨源交叉：同一事件被 n 个独立域名报道，才是「今天真的重要」
     if cluster:
         nh = len(cluster.get("hosts") or [])
         ccfg = cfg.get("cluster", {})
@@ -394,7 +394,7 @@ def guess_category(item, cfg):
         return "tool"
     if any(d in host for d in cfg.get("news_domains", [])):
         return "news"
-    if re.search(r"\\b(tool|cli|app|library|framework|plugin|extension|release|v\\d|game)\\b",
+    if re.search(r"\b(tool|cli|app|library|framework|plugin|extension|release|v\d|game)\b",
                  item.get("title") or "", re.I):
         return "tool"
     return "article"
@@ -448,9 +448,9 @@ def main():
     print("[2/4] 过滤 / 去重", file=sys.stderr)
     blacklist = set(cfg.get("blacklist_hosts", []))
     # 噪声模式：服务状态页、漏洞库条目、纯登录/错误页，都不是「值得读的东西」
-    NOISE_HOST = re.compile(r"^(status|health|uptime|downdetector)\\.", re.I)
+    NOISE_HOST = re.compile(r"^(status|health|uptime|downdetector)\.", re.I)
     NOISE_PATH = re.compile(r"/(status|uptime|healthz?)/?$", re.I)
-    NOISE_TITLE = re.compile(r"^(CVE-\\d{4}-\\d+|v?\\d+\\.\\d+\\.\\d+ released?$)", re.I)
+    NOISE_TITLE = re.compile(r"^(CVE-\d{4}-\d+|v?\d+\.\d+\.\d+ released?$)", re.I)
     known_fp = dict(seen.get("fps", {}) or {})
     fp_cut = (dt.date.today() - dt.timedelta(days=cfg.get("fingerprint_days", 21))).isoformat()
     known_fp = {k: v for k, v in known_fp.items() if v >= fp_cut}
@@ -554,7 +554,7 @@ def main():
               open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     print(f"\n候选 {len(picked)} 条 → {out_file}")
-    print(f"源 {stats['feeds_ok']}/{stats['feeds_total']} 可用 | 跳源交叉 {cross} 条 | "
+    print(f"源 {stats['feeds_ok']}/{stats['feeds_total']} 可用 | 跨源交叉 {cross} 条 | "
           f"新域名 {stats['new_domain_ratio']:.0%} | 指纹去重 {dropped_dup} 条")
     for i, it in enumerate(picked[:15], 1):
         ch = len(((it.get("cluster") or {}).get("hosts")) or [])
