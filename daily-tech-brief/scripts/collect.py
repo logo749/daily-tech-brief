@@ -1,16 +1,22 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
-"""采集候选素材：Hacker News + RSS + GitHub，去重、打分、输出 candidates.json。
+"""采集候选素材：Hacker News + RSS + GitHub，事件聚类、跨天去重、打分，输出 candidates.json。
 
 用法示例：
-  python3 collect.py --hours 30 --limit 60 --excerpts 25 --out .brief/2026-12-14
-所有参数见 --help。失败的信息源只跳过并记录，不中断。
+  python3 collect.py --out .brief/2026-12-14
+  python3 collect.py --hours 48 --limit 90 --excerpts 15 --out .brief/2026-12-14
+所有参数见 --help。单个源失败只记录、不中断。
+
+打分 = 来源基础分 × 时间衰减 + 跳源交叉加成 + 新域名加成 - 重复惩罚。
+其中「跳源交叉」是核心：同一事件被 >=2 个独立域名同时报道，分数按 log2(域名数) 提升。
 """
 import argparse
+import concurrent.futures as cf
 import datetime as dt
 import hashlib
 import html
 import json
+import math
 import os
 import re
 import sys
@@ -25,9 +31,16 @@ UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
 SKILL_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_CONFIG = os.path.join(SKILL_DIR, "references", "sources.json")
 DEFAULT_STATE = os.path.join(SKILL_DIR, "state", "seen.json")
+DEFAULT_HEALTH = os.path.join(SKILL_DIR, "state", "source_health.json")
 
 TAG_RE = re.compile(r"<[^>]+>")
-WS_RE = re.compile(r"\s+")
+WS_RE = re.compile(r"\\s+")
+
+EN_STOP = set("""the and for with you how why what this that from are was were new now its not but
+all can has have had will would could should out into over more than then them these those there
+here about after before when where which who whom your our their his her one two three just like
+get gets got use used using make makes made way ways time year day week""".split())
+ZH_STOP = set("的了是在和不我你他她它这那有就也都而及与对从把被让给还又很更最")
 
 
 def clean(text, limit=None):
@@ -50,70 +63,78 @@ def host_of(url):
 def get(session, url, timeout=12, **kw):
     try:
         r = session.get(url, timeout=timeout, headers={"User-Agent": UA}, **kw)
-        if r.status_code == 200:
-            return r
-        return None
+        return r if r.status_code == 200 else None
     except Exception as e:
         print(f"  ! 请求失败 {url}: {type(e).__name__}", file=sys.stderr)
         return None
 
 
+# ---------------- 时间窗 ----------------
+
+def auto_hours(cfg, now=None):
+    """按星期决定回看窗口：周一补周末，周末放宽，工作日默认 26 小时。"""
+    w = cfg.get("window", {})
+    d = (now or dt.datetime.now()).weekday()
+    if d == 0:
+        return int(w.get("monday_hours", 62))
+    if d >= 5:
+        return int(w.get("weekend_hours", 50))
+    return int(w.get("weekday_hours", 26))
+
+
 # ---------------- 采集器 ----------------
 
 def fetch_hn(session, hours, min_points, cfg):
-    """Hacker News：首页 + 近期高票。用 Algolia API（firebase 接口常被墙）。"""
     cutoff = int(time.time()) - hours * 3600
-    items = []
+    items, asks = [], []
     queries = [
-        f"https://hn.algolia.com/api/v1/search?tags=story&numericFilters=created_at_i>{cutoff},points>{min_points}&hitsPerPage=80",
+        f"https://hn.algolia.com/api/v1/search?tags=story&numericFilters=created_at_i>{cutoff},points>{min_points}&hitsPerPage=100",
         "https://hn.algolia.com/api/v1/search?tags=front_page&hitsPerPage=60",
     ]
     for q in queries:
         r = get(session, q, timeout=15)
         if not r:
             continue
-        for h in r.json().get("hits", []):
-            url = h.get("url") or f"https://news.ycombinator.com/item?id={h['objectID']}"
-            items.append(dict(
-                source="hn",
-                title=clean(h.get("title") or h.get("story_title") or ""),
-                url=url,
-                discuss=f"https://news.ycombinator.com/item?id={h['objectID']}",
-                points=h.get("points") or 0,
-                comments=h.get("num_comments") or 0,
-                ts=h.get("created_at_i") or 0,
-                excerpt=clean(h.get("story_text") or "", 300),
-            ))
-    print(f"  HN: {len(items)} 条原始", file=sys.stderr)
-    return items
+        try:
+            hits = r.json().get("hits", [])
+        except Exception:
+            continue
+        for h in hits:
+            title = clean(h.get("title") or h.get("story_title") or "")
+            discuss = f"https://news.ycombinator.com/item?id={h['objectID']}"
+            item = dict(source="hn", title=title, url=h.get("url") or discuss, discuss=discuss,
+                        points=h.get("points") or 0, comments=h.get("num_comments") or 0,
+                        ts=h.get("created_at_i") or 0, excerpt=clean(h.get("story_text") or "", 300))
+            # Ask HN 没有外链，正文是讨论本身：进"一句话"素材池，不参与正文条目排序
+            if re.match(r"^Ask HN", title, re.I) or not h.get("url"):
+                item["source"] = "hn_ask"
+                item["url"] = discuss
+                asks.append(item)
+            else:
+                items.append(item)
+    print(f"  HN: {len(items)} 条 / Ask {len(asks)} 条", file=sys.stderr)
+    return items, asks
 
 
 def parse_feed(content):
-    """极简 RSS/Atom 解析，不依赖 feedparser。"""
     out = []
     try:
         root = ET.fromstring(content)
     except Exception:
         return out
-    ns_atom = "{http://www.w3.org/2005/Atom}"
-    # Atom
-    for e in root.iter(f"{ns_atom}entry"):
-        title = e.findtext(f"{ns_atom}title") or ""
+    ns = "{http://www.w3.org/2005/Atom}"
+    for e in root.iter(f"{ns}entry"):
         link = ""
-        for l in e.findall(f"{ns_atom}link"):
+        for l in e.findall(f"{ns}link"):
             if l.get("rel") in (None, "alternate"):
                 link = l.get("href") or ""
                 break
-        summary = (e.findtext(f"{ns_atom}summary") or e.findtext(f"{ns_atom}content") or "")
-        date = (e.findtext(f"{ns_atom}published") or e.findtext(f"{ns_atom}updated") or "")
-        out.append((clean(title), link, clean(summary, 500), date))
-    # RSS 2.0
+        out.append((clean(e.findtext(f"{ns}title") or ""), link,
+                    clean(e.findtext(f"{ns}summary") or e.findtext(f"{ns}content") or "", 500),
+                    e.findtext(f"{ns}published") or e.findtext(f"{ns}updated") or ""))
     for e in root.iter("item"):
-        title = e.findtext("title") or ""
-        link = e.findtext("link") or ""
-        desc = e.findtext("description") or ""
-        date = e.findtext("pubDate") or ""
-        out.append((clean(title), link, clean(desc, 500), date))
+        out.append((clean(e.findtext("title") or ""), e.findtext("link") or "",
+                    clean(e.findtext("description") or "", 500), e.findtext("pubDate") or ""))
     return out
 
 
@@ -121,7 +142,7 @@ def parse_date(s):
     for fmt in ("%a, %d %b %Y %H:%M:%S %z", "%a, %d %b %Y %H:%M:%S %Z",
                 "%Y-%m-%dT%H:%M:%S%z", "%Y-%m-%dT%H:%M:%SZ", "%Y-%m-%d %H:%M:%S"):
         try:
-            d = dt.datetime.strptime(s.strip(), fmt)
+            d = dt.datetime.strptime((s or "").strip(), fmt)
             if d.tzinfo is None:
                 d = d.replace(tzinfo=dt.timezone.utc)
             return int(d.timestamp())
@@ -130,31 +151,56 @@ def parse_date(s):
     return 0
 
 
-def fetch_rss(session, feeds, hours):
-    cutoff = int(time.time()) - hours * 3600
-    items, ok, fail = [], 0, 0
-    for f in feeds:
-        r = get(session, f["url"], timeout=12)
-        if not r:
-            fail += 1
+def load_json(path, default):
+    if os.path.exists(path):
+        try:
+            return json.load(open(path, encoding="utf-8"))
+        except Exception:
+            pass
+    return default
+
+
+def fetch_one_feed(session, feed, cutoff, cfg, health):
+    """抓单个源，返回 (items, status)。健康度据此更新。"""
+    name = feed.get("name") or host_of(feed["url"])
+    h = health.get(name, {})
+    soft = cfg.get("health", {}).get("soft_fail", 3)
+    drop = cfg.get("health", {}).get("drop_after", 7)
+    if h.get("fails", 0) >= drop:
+        return [], "skipped"
+    r = get(session, feed["url"], timeout=15)
+    if not r:
+        return [], "fail"
+    w = float(feed.get("weight", 1.0))
+    if h.get("fails", 0) >= soft:
+        w *= 0.5  # 间歇失败的源降权，但不直接剔除
+    out = []
+    for title, link, summary, date in parse_feed(r.content)[:25]:
+        if not link:
             continue
-        ok += 1
-        for title, link, summary, date in parse_feed(r.content)[:25]:
-            if not link:
-                continue
-            ts = parse_date(date)
-            if ts and ts < cutoff:
-                continue
-            items.append(dict(source="rss", feed=f.get("name") or host_of(f["url"]),
-                              title=title, url=link, discuss="", points=0, comments=0,
-                              ts=ts, excerpt=summary, weight=f.get("weight", 1.0),
-                              host=host_of(f["url"])))
-    print(f"  RSS: {len(items)} 条原始（成功 {ok} 源 / 失败 {fail} 源）", file=sys.stderr)
-    return items
+        ts = parse_date(date)
+        if ts and ts < cutoff:
+            continue
+        out.append(dict(source="rss", feed=name, title=title, url=link, discuss="",
+                        points=0, comments=0, ts=ts, excerpt=summary,
+                        weight=w, lang=feed.get("lang", "en"), host=host_of(link)))
+    return out, "ok"
+
+
+def fetch_rss(session, feeds, cutoff, cfg, health, workers=8):
+    items, stat = [], {"ok": 0, "fail": 0, "skipped": 0}
+    with cf.ThreadPoolExecutor(max_workers=workers) as ex:
+        futs = {ex.submit(fetch_one_feed, requests.Session(), f, cutoff, cfg, health): f for f in feeds}
+        for fut in cf.as_completed(futs):
+            got, st = fut.result()
+            stat[st] = stat.get(st, 0) + 1
+            items += got
+    print(f"  RSS: {len(items)} 条原始（可用 {stat['ok']} / 失败 {stat['fail']} / 跳过 {stat['skipped']}）",
+          file=sys.stderr)
+    return items, stat
 
 
 def fetch_github(session, cfg, days=10):
-    """近 N 天新建、star 增长快的仓库，作为「工具」候选。"""
     since = (dt.date.today() - dt.timedelta(days=days)).isoformat()
     urls = [
         f"https://api.github.com/search/repositories?q=created:>{since} stars:>150&sort=stars&order=desc&per_page=30",
@@ -170,62 +216,173 @@ def fetch_github(session, cfg, days=10):
         except Exception:
             continue
         for repo in data.get("items", []):
-            items.append(dict(
-                source="github",
-                title=f"{repo['full_name']} — {(repo.get('description') or '').strip()}",
-                url=repo["html_url"],
-                discuss="", points=repo.get("stargazers_count") or 0,
-                comments=0, ts=int(time.time()),
-                excerpt=clean(repo.get("description") or "", 300),
-                weight=cfg.get("github_weight", 1.2),
-            ))
+            try:
+                created = dt.date.fromisoformat((repo.get("created_at") or "")[:10])
+                age_days = (dt.date.today() - created).days
+            except Exception:
+                age_days = 999
+            items.append(dict(source="github",
+                              title=f"{repo['full_name']} — {(repo.get('description') or '').strip()}",
+                              url=repo["html_url"], discuss="",
+                              points=repo.get("stargazers_count") or 0, comments=0,
+                              ts=int(time.time()), repo_age_days=age_days,
+                              excerpt=clean(repo.get("description") or "", 300),
+                              weight=cfg.get("github_weight", 1.2), lang="en"))
     print(f"  GitHub: {len(items)} 条原始", file=sys.stderr)
     return items
 
 
-# ---------------- 打分与去重 ----------------
+# ---------------- 文本指纹与聚类 ----------------
 
-def load_state(path):
-    if os.path.exists(path):
-        try:
-            return json.load(open(path, encoding="utf-8"))
-        except Exception:
-            pass
-    return {"domains": {}, "urls": []}
+def norm_title(t):
+    t = (t or "").lower()
+    t = re.sub(r"[^a-z0-9\\u4e00-\\u9fa5]+", " ", t)
+    return WS_RE.sub(" ", t).strip()[:200]
 
 
-def signature(item):
-    t = re.sub(r"[^a-z0-9\u4e00-\u9fa5]+", "", (item["title"] or "").lower())
-    return hashlib.md5((t + host_of(item["url"])).encode()).hexdigest()
+def fp_of(title):
+    return hashlib.md5(norm_title(title).encode()).hexdigest()[:16]
 
 
-def score(item, state, cfg, now):
+def lead_of(title):
+    """取标题的主语段：GitHub 条目常写成「repo — 描述」，媒体常写「标题 — 站点」。
+
+    只用主语段判断同事件，能避免描述里顺带提到的产品名把两个无关条目绑在一起。
+    """
+    t = title or ""
+    for sep in (" — ", " – ", " | ", " - ", "：", ":"):
+        if sep in t:
+            head = t.split(sep)[0].strip()
+            if len(head) >= 8:
+                return head
+    return t
+
+
+def tokens(title):
+    t = norm_title(lead_of(title))
+    out = set(w for w in re.findall(r"[a-z0-9]{3,}", t) if w not in EN_STOP)
+    for run in re.findall(r"[\\u4e00-\\u9fa5]{2,}", t):
+        for i in range(len(run) - 1):
+            bg = run[i:i + 2]
+            if bg not in ZH_STOP:
+                out.add(bg)
+    return out
+
+
+def jaccard(a, b):
+    if not a or not b:
+        return 0.0
+    inter = len(a & b)
+    return inter / float(len(a) + len(b) - inter)
+
+
+def same_event(a, b, thr, ovl):
+    """同事件判定，三条规则任一成立。
+
+    1. 锚点词被完整包含（a ⊆ b 且 a 至少两个词）：中文媒体转述同一个产品名时最可靠。
+    2. Jaccard 达标：措辞接近的改写。
+    3. 重叠系数达标，且只在两侧词数相当时才用——否则两个词的短标题会被长条目「完全覆盖」。
+    """
+    if not a or not b:
+        return False
+    inter = len(a & b)
+    if inter == 0:
+        return False
+    small, big = (a, b) if len(a) <= len(b) else (b, a)
+    if len(small) >= 2 and small <= big:
+        return True
+    if inter / float(len(a) + len(b) - inter) >= thr:
+        return True
+    size_ratio = len(small) / float(len(big))
+    if size_ratio >= 0.55 and inter >= 2 and inter / float(len(small)) >= ovl:
+        return True
+    return False
+
+
+def cluster_items(items, cfg, base_scores):
+    """星形聚类：按基础分从高到低，每条只跟「簇锚点」比，禁止 A~B、B~C 传递成团。
+
+    并查集会链式合并：两篇都提到 Kubernetes 的无关文章，能连带把整页串成一个巨型簇，
+    交叉加成随之失真。以锚点为唯一比较对象能避免这个问题，代价是同一簇内允许轻微不一致。
+    """
+    thr = cfg.get("cluster", {}).get("jaccard", 0.40)
+    ovl = cfg.get("cluster", {}).get("overlap", 0.60)
+    toks = {it["id"]: tokens(it["title"]) for it in items}
+    order = sorted(items, key=lambda it: -base_scores.get(it["id"], 0.0))
+
+    anchors = []  # [(anchor_id, token_set, [ids])]
+    info = {}
+    for it in order:
+        t = toks[it["id"]]
+        hit = None
+        if len(t) >= 3:
+            for ai, (aid, at, members) in enumerate(anchors):
+                if same_event(t, at, thr, ovl):
+                    hit = ai
+                    break
+        if hit is None:
+            anchors.append((it["id"], t, [it["id"]]))
+            hit = len(anchors) - 1
+        else:
+            anchors[hit][2].append(it["id"])
+
+    for ci, (aid, at, members) in enumerate(anchors, 1):
+        hosts = sorted({(next(x for x in items if x["id"] == m).get("host") or "") for m in members})
+        hosts = [h for h in hosts if h]
+        for m in members:
+            info[m] = dict(cid=ci, size=len(members), hosts=hosts)
+    return info
+
+
+# ---------------- 打分 ----------------
+
+def score_item(item, cfg, seen, now, cluster=None):
+    sc = cfg.get("scoring", {})
     s = 0.0
-    w = item.get("weight", 1.0)
-    pt, cm = item.get("points") or 0, item.get("comments") or 0
-    import math
-    if item["source"] == "hn":
-        s += 8 * (pt ** 0.5) + 5 * (cm ** 0.5)
-        # 纯讨论帖没有外部链接，价值在于言论，不适合当正文条目
-        if re.match(r"^Ask HN", item["title"] or "", re.I):
-            s -= 150
-    elif item["source"] == "github":
-        s += 10 * w + 8 * math.log10(pt + 1)
-    else:
-        s += 20 * w
-    age_h = max(0.0, (now - (item.get("ts") or now)) / 3600)
-    s *= max(0.55, 1.0 - age_h / 72.0)
+    pt = item.get("points") or 0
+    cm = item.get("comments") or 0
+    w = float(item.get("weight", 1.0))
 
-    host = host_of(item["url"])
-    last = state.get("domains", {}).get(host)
+    if item["source"] == "hn":
+        s += float(sc.get("hn_points", 8.0)) * math.sqrt(pt)
+        s += float(sc.get("hn_comments", 5.0)) * math.sqrt(cm)
+    elif item["source"] == "github":
+        s += float(sc.get("github_base", 10.0)) * w
+        s += float(sc.get("github_star_log", 8.0)) * math.log10(pt + 1)
+        # 「新工具」栏目要的是刚出现的项目：老牌高星仓库（public-apis 之类）常年霸榜，
+        # 半年以上没有任何新鲜度，压掉。
+        if (item.get("repo_age_days") or 0) > 180:
+            s -= float(sc.get("github_stale_penalty", 28.0))
+    else:
+        s += float(sc.get("rss_base", 20.0)) * w
+
+    # 时间：指数衰减，半衰期默认 20 小时；比线性截断更平滑，旧闻不会突然归零
+    half = float(cfg.get("window", {}).get("half_life_hours", 20))
+    age_h = max(0.0, (now - (item.get("ts") or now)) / 3600.0)
+    s *= 0.5 ** (age_h / half)
+
+    # 跳源交叉：同一事件被 n 个独立域名报道，才是「今天真的重要」
+    if cluster:
+        nh = len(cluster.get("hosts") or [])
+        ccfg = cfg.get("cluster", {})
+        if nh >= ccfg.get("min_hosts", 2):
+            s += min(float(ccfg.get("max_boost", 21.0)),
+                     float(ccfg.get("boost_per_host", 7.0)) * math.log2(nh))
+        item["cluster"] = dict(cid=cluster["cid"], size=cluster["size"], hosts=cluster["hosts"])
+
+    host = item.get("host") or host_of(item["url"])
+    last = seen.get("domains", {}).get(host)
     if last is None:
         item["novelty"] = "new"
-        s += 12
+        s += float(sc.get("novelty_new", 12.0))
     else:
-        gap = (dt.date.today() - dt.date.fromisoformat(last)).days
-        if gap <= cfg.get("repeat_penalty_days", 14):
+        try:
+            gap = (dt.date.today() - dt.date.fromisoformat(last)).days
+        except Exception:
+            gap = 999
+        if gap <= cfg.get("repeat_penalty_days", 5):
             item["novelty"] = "recent"
-            s -= 12
+            s -= float(sc.get("novelty_recent", 12.0))
         else:
             item["novelty"] = "known"
     return round(s, 2)
@@ -233,110 +390,176 @@ def score(item, state, cfg, now):
 
 def guess_category(item, cfg):
     host = host_of(item["url"])
-    kw = re.compile(r"\b(tool|cli|app|library|framework|plugin|extension|release|v\d)\b", re.I)
-    if item["source"] == "github" or host == "github.com":
+    if item["source"] == "github":
         return "tool"
-    if any(b in host for b in cfg.get("news_domains", [])):
+    if any(d in host for d in cfg.get("news_domains", [])):
         return "news"
-    if kw.search(item["title"] or ""):
+    if re.search(r"\\b(tool|cli|app|library|framework|plugin|extension|release|v\\d|game)\\b",
+                 item.get("title") or "", re.I):
         return "tool"
     return "article"
 
 
 def fetch_excerpt(session, url, limit=400):
-    """抓文章 meta description / 首段，作为压缩素材，避免模型凭空编。"""
     r = get(session, url, timeout=10)
     if not r or "html" not in (r.headers.get("content-type") or "html"):
         return ""
     text = r.text[:400000]
     for pat in [r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)',
-                r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)',
-                r'<meta[^>]+content=["\']([^"\']{80,})["\'][^>]+name=["\']description']:
+                r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)']:
         m = re.search(pat, text, re.I)
         if m:
             return clean(m.group(1), limit)
     ps = re.findall(r"<p[^>]*>(.{60,}?)</p>", text, re.S)
-    if ps:
-        return clean(ps[0], limit)
-    return ""
+    return clean(ps[0], limit) if ps else ""
 
+
+# ---------------- 主流程 ----------------
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--hours", type=int, default=30, help="时间窗，默认 30 小时")
-    ap.add_argument("--limit", type=int, default=60, help="输出候选条数，默认 60")
-    ap.add_argument("--excerpts", type=int, default=25, help="为前 N 条抓正文摘要，0 表示不抓")
-    ap.add_argument("--min-points", type=int, default=80, help="HN 最低票数")
+    ap.add_argument("--hours", type=int, default=0, help="时间窗；0=按星期自适应")
+    ap.add_argument("--limit", type=int, default=60)
+    ap.add_argument("--excerpts", type=int, default=15, help="为分数最高的 N 条补抓正文摘要")
+    ap.add_argument("--min-points", type=int, default=0, help="HN 最低票数；0=读配置")
     ap.add_argument("--config", default=DEFAULT_CONFIG)
     ap.add_argument("--state", default=DEFAULT_STATE)
+    ap.add_argument("--health", default=DEFAULT_HEALTH)
     ap.add_argument("--out", default=".brief/today")
     ap.add_argument("--no-github", action="store_true")
+    ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
 
-    cfg = json.load(open(args.config, encoding="utf-8")) if os.path.exists(args.config) else {}
-    state = load_state(args.state)
+    cfg = load_json(args.config, {})
+    seen = load_json(args.state, {"domains": {}, "urls": [], "fps": {}})
+    health = load_json(args.health, {})
     now = int(time.time())
+    hours = args.hours or auto_hours(cfg)
+    min_points = args.min_points or int(cfg.get("scoring", {}).get("min_points", 80))
     session = requests.Session()
 
-    print("[1/3] 采集", file=sys.stderr)
-    raw = []
-    raw += fetch_hn(session, args.hours, args.min_points, cfg)
-    raw += fetch_rss(session, cfg.get("feeds", []), args.hours)
+    print(f"[1/4] 采集（窗口 {hours}h）", file=sys.stderr)
+    raw, asks = fetch_hn(session, hours, min_points, cfg)
+    rss, rstat = fetch_rss(session, cfg.get("feeds", []), now - hours * 3600, cfg, health, args.workers)
+    raw += rss
     if not args.no_github:
         raw += fetch_github(session, cfg, days=cfg.get("github_days", 10))
 
-    print("[2/3] 去重 / 过滤 / 打分", file=sys.stderr)
+    print("[2/4] 过滤 / 去重", file=sys.stderr)
     blacklist = set(cfg.get("blacklist_hosts", []))
-    seen_sig, items = set(), []
+    # 噪声模式：服务状态页、漏洞库条目、纯登录/错误页，都不是「值得读的东西」
+    NOISE_HOST = re.compile(r"^(status|health|uptime|downdetector)\\.", re.I)
+    NOISE_PATH = re.compile(r"/(status|uptime|healthz?)/?$", re.I)
+    NOISE_TITLE = re.compile(r"^(CVE-\\d{4}-\\d+|v?\\d+\\.\\d+\\.\\d+ released?$)", re.I)
+    known_fp = dict(seen.get("fps", {}) or {})
+    fp_cut = (dt.date.today() - dt.timedelta(days=cfg.get("fingerprint_days", 21))).isoformat()
+    known_fp = {k: v for k, v in known_fp.items() if v >= fp_cut}
+    seen_sig, items, dropped_dup = set(), [], 0
     for it in raw:
         if not it.get("title") or not it.get("url"):
             continue
         host = host_of(it["url"])
-        if host in blacklist or not host:
+        if not host or host in blacklist:
             continue
-        sig = signature(it)
-        if sig in seen_sig:
+        path = urllib.parse.urlparse(it["url"]).path or "/"
+        if NOISE_HOST.match(host) or NOISE_PATH.search(path) or NOISE_TITLE.match(it["title"].strip()):
             continue
-        seen_sig.add(sig)
-        if any(u in it["url"] for u in state.get("urls", [])):
+        fp = fp_of(it["title"])
+        if fp in known_fp:
+            dropped_dup += 1
             continue
+        key = (norm_title(it["title"]), host)
+        if key in seen_sig:
+            continue
+        seen_sig.add(key)
         it["host"] = host
-        it["category"] = guess_category(it, cfg)
-        it["score"] = score(it, state, cfg, now)
+        it["fp"] = fp
         it["id"] = hashlib.md5(it["url"].encode()).hexdigest()[:8]
+        it["category"] = guess_category(it, cfg)
         items.append(it)
+    print(f"  指纹去重 {dropped_dup} 条，剩 {len(items)} 条", file=sys.stderr)
 
-    items.sort(key=lambda x: -x["score"])
-    # 同一域名最多保留 2 条，保证多样性
-    picked, per_host = [], {}
+    print("[3/4] 聚类 / 打分", file=sys.stderr)
+    # 先用不含交叉加成的基础分排序，再以基础分最高的条目为锚聚类，最后叠加加成
+    base = {it["id"]: score_item(it, cfg, seen, now, None) for it in items}
+    cinfo = cluster_items(items, cfg, base)
     for it in items:
-        if per_host.get(it["host"], 0) >= 2:
+        it["base_score"] = base[it["id"]]
+        it["score"] = score_item(it, cfg, seen, now, cinfo.get(it["id"]))
+    items.sort(key=lambda x: -x["score"])
+
+    cap = int(cfg.get("scoring", {}).get("per_host_cap", 2))
+    caps = cfg.get("scoring", {}).get("source_caps", {}) or {}
+    cap_hn = int(caps.get("hn", 10))
+    cap_gh = int(caps.get("github", 6))
+    cap_feed = int(caps.get("rss", 2))
+    picked, per_host, per_src, per_cluster = [], {}, {}, {}
+    cluster_cap = int(cfg.get("scoring", {}).get("per_cluster_cap", 2))
+    for it in items:
+        h = it["host"]
+        if per_host.get(h, 0) >= cap:
             continue
-        per_host[it["host"]] = per_host.get(it["host"], 0) + 1
+        cid = (it.get("cluster") or {}).get("cid")
+        # 同一事件最多留 2 条（不同视角），防止一桩新闻占掉半个版面
+        if cid is not None and per_cluster.get(cid, 0) >= cluster_cap:
+            continue
+        # 来源配额：HN 高票会压过独立博客，按来源限流，把位置留给不同的信息来源
+        if it["source"] == "hn":
+            key, limit = "hn", cap_hn
+        elif it["source"] == "github":
+            key, limit = "github", cap_gh
+        else:
+            key, limit = f"rss:{it.get('feed') or h}", cap_feed
+        # 被 >=2 个独立域名同时报道的事件，允许突破配额（这正是更该上版面的那类）
+        boosted = len(((it.get("cluster") or {}).get("hosts")) or []) >= 2
+        if not boosted and per_src.get(key, 0) >= limit:
+            continue
+        per_host[h] = per_host.get(h, 0) + 1
+        per_src[key] = per_src.get(key, 0) + 1
+        if cid is not None:
+            per_cluster[cid] = per_cluster.get(cid, 0) + 1
         picked.append(it)
         if len(picked) >= args.limit:
             break
 
-    if args.excerpts > 0:
-        print(f"[3/3] 为前 {args.excerpts} 条抓摘要", file=sys.stderr)
-        for it in picked[:args.excerpts]:
-            if not it.get("excerpt") and it["source"] != "hn" or (it["source"] == "hn" and not it.get("excerpt")):
+    full_n = min(args.excerpts, len(picked)) if args.excerpts > 0 else 0
+    for rank, it in enumerate(picked):
+        it["tier"] = "full" if rank < full_n else "summary"
+    if full_n:
+        print(f"[4/4] 为前 {full_n} 条补抓摘要", file=sys.stderr)
+        for it in picked[:full_n]:
+            if len(it.get("excerpt") or "") < 80:
                 it["excerpt"] = fetch_excerpt(session, it["url"]) or it.get("excerpt", "")
+
+    cross = sum(1 for i in picked if len(((i.get("cluster") or {}).get("hosts")) or []) >= 2)
+    stats = dict(
+        window_hours=hours,
+        feeds_total=len(cfg.get("feeds", [])),
+        feeds_ok=rstat.get("ok", 0),
+        feeds_fail=rstat.get("fail", 0),
+        feeds_skipped=rstat.get("skipped", 0),
+        raw_items=len(raw),
+        after_dedup=len(items),
+        dropped_fingerprint=dropped_dup,
+        candidates=len(picked),
+        cross_source=cross,
+        clusters=len({(i.get("cluster") or {}).get("size") for i in picked if i.get("cluster")}),
+        new_domain_ratio=round(sum(1 for i in picked if i.get("novelty") == "new") / max(1, len(picked)), 3),
+    )
 
     os.makedirs(args.out, exist_ok=True)
     out_file = os.path.join(args.out, "candidates.json")
-    json.dump(dict(generated_at=dt.datetime.now().astimezone().isoformat(),
-                   window_hours=args.hours, items=picked),
+    json.dump(dict(generated_at=dt.datetime.now().astimezone().isoformat(timespec="seconds"),
+                   stats=stats, ask_items=asks[:20], items=picked),
               open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
-    new_cnt = sum(1 for i in picked if i.get("novelty") == "new")
-    cats = {}
-    for i in picked:
-        cats[i["category"]] = cats.get(i["category"], 0) + 1
     print(f"\n候选 {len(picked)} 条 → {out_file}")
-    print(f"新域名占比 {new_cnt/len(picked):.0%} | 分类 {cats}")
+    print(f"源 {stats['feeds_ok']}/{stats['feeds_total']} 可用 | 跳源交叉 {cross} 条 | "
+          f"新域名 {stats['new_domain_ratio']:.0%} | 指纹去重 {dropped_dup} 条")
     for i, it in enumerate(picked[:15], 1):
-        print(f"{i:>2}. [{it['score']:>6.1f}] {it['category']:<7} {it['title'][:60]}  ({it['host']})")
+        ch = len(((it.get("cluster") or {}).get("hosts")) or [])
+        tag = f"×{ch}" if ch >= 2 else "  "
+        print(f"{i:>2}. [{it['score']:>6.1f}] {tag} {it['category']:<7} {it['title'][:58]}  ({it['host']})")
 
 
 if __name__ == "__main__":
