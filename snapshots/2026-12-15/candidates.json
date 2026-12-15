@@ -1,0 +1,1705 @@
+{
+ "generated_at": "2026-12-15T19:58:55+00:00",
+ "stats": {
+  "window_hours": 26,
+  "feeds_total": 55,
+  "feeds_ok": 52,
+  "feeds_fail": 3,
+  "feeds_skipped": 0,
+  "raw_items": 641,
+  "ask_items": 141,
+  "after_dedup": 592,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "candidates": 60,
+  "cross_source": 14,
+  "clusters": 2,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "discuss": "https://news.ycombinator.com/item?id=50906074",
+   "points": 358,
+   "comments": 273,
+   "ts": 1797348374,
+   "excerpt": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find mys"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "discuss": "https://news.ycombinator.com/item?id=50906074",
+   "points": 356,
+   "comments": 273,
+   "ts": 1797348374,
+   "excerpt": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find mys"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "discuss": "https://news.ycombinator.com/item?id=50908326",
+   "points": 68,
+   "comments": 44,
+   "ts": 1797357729,
+   "excerpt": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone"
+  }
+ ],
+ "items": [
+  {
+   "source": "hn",
+   "title": "Researcher releases iOS zero-day after no response from Apple",
+   "url": "https://github.com/lostfnm/hotd0g",
+   "discuss": "https://news.ycombinator.com/item?id=50906571",
+   "points": 1088,
+   "comments": 511,
+   "ts": 1797350612,
+   "excerpt": "Contribute to lostfnm/hotd0g development by creating an account on GitHub.",
+   "host": "github.com",
+   "fp": "e1b92baf2c2190e6",
+   "id": "8062e9f6",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 42.58,
+   "cluster": {
+    "cid": 121,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 200.78,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Skydive",
+   "url": "https://openai.com/index/meet-skydive/",
+   "discuss": "https://news.ycombinator.com/item?id=50895017",
+   "points": 1649,
+   "comments": 1424,
+   "ts": 1797274964,
+   "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+   "host": "openai.com",
+   "fp": "857b2b431dcd8049",
+   "id": "de96ba16",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 136.72,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "openai.com"
+    ]
+   },
+   "score": 136.72,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Principles of Loop Engineering",
+   "url": "https://jonathannen.com/principles-of-loop-engineering/",
+   "discuss": "https://news.ycombinator.com/item?id=50903585",
+   "points": 442,
+   "comments": 296,
+   "ts": 1797334541,
+   "excerpt": "Nine principles I apply when building and testing agent loops, so they keep incrementing towards better and get paused or corrected when they don",
+   "host": "jonathannen.com",
+   "fp": "01d6648576af878f",
+   "id": "3e4e3285",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 121.35,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "jonathannen.com"
+    ]
+   },
+   "score": 121.35,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+   "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+   "discuss": "https://news.ycombinator.com/item?id=50899404",
+   "points": 882,
+   "comments": 410,
+   "ts": 1797295310,
+   "excerpt": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
+   "host": "simonwillison.net",
+   "fp": "229306e279076edd",
+   "id": "f2e3739d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 111.65,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 111.65,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Go Contributions in the LLM Era",
+   "url": "https://go.dev/blog/llm-era",
+   "discuss": "https://news.ycombinator.com/item?id=50905666",
+   "points": 174,
+   "comments": 36,
+   "ts": 1797346427,
+   "excerpt": "Expectations of and policy for LLM-generated contributions to Go.",
+   "host": "go.dev",
+   "fp": "17e7e02246558f09",
+   "id": "010b338a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 76.87,
+   "cluster": {
+    "cid": 6,
+    "size": 2,
+    "hosts": [
+     "go.dev",
+     "phoronix.com"
+    ]
+   },
+   "score": 83.87,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Amazon’s email campaign against NYC’s Intro 518, the Delivery Protection Act",
+   "url": "https://www.ericdidierbolton.com/amazon-is-stealing-your-voice/",
+   "discuss": "https://news.ycombinator.com/item?id=50906896",
+   "points": 147,
+   "comments": 76,
+   "ts": 1797352088,
+   "excerpt": "Amazon",
+   "host": "ericdidierbolton.com",
+   "fp": "3c619a8ce71c87bc",
+   "id": "c47f1ec8",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 83.47,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "ericdidierbolton.com"
+    ]
+   },
+   "score": 83.47,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Permission received from Arm to keep running this site",
+   "url": "https://arm.jonpalmisc.com/?date=20261214",
+   "discuss": "https://news.ycombinator.com/item?id=50894458",
+   "points": 929,
+   "comments": 112,
+   "ts": 1797272929,
+   "excerpt": "This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures.",
+   "host": "arm.jonpalmisc.com",
+   "fp": "ec7ab1f852a22725",
+   "id": "2379aeff",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 81.8,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "arm.jonpalmisc.com"
+    ]
+   },
+   "score": 81.8,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Beal's Conjecture Solved [pdf]",
+   "url": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "discuss": "https://news.ycombinator.com/item?id=50902382",
+   "points": 139,
+   "comments": 119,
+   "ts": 1797323832,
+   "excerpt": "",
+   "host": "github.com",
+   "fp": "5b9f955c7d9b4702",
+   "id": "501a0f93",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 69.87,
+   "cluster": {
+    "cid": 10,
+    "size": 2,
+    "hosts": [
+     "github.com",
+     "raw.githubusercontent.com"
+    ]
+   },
+   "score": 76.87,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "ChatGPT: Chat, Work and Codex now share usage limits",
+   "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "discuss": "https://news.ycombinator.com/item?id=50906936",
+   "points": 98,
+   "comments": 68,
+   "ts": 1797352249,
+   "excerpt": "Review the latest updates and release notes for ChatGPT.",
+   "host": "help.openai.com",
+   "fp": "c1a69326b004bbe1",
+   "id": "c12e2675",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 73.45,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "help.openai.com"
+    ]
+   },
+   "score": 73.45,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "No home",
+   "url": "https://ethanmarcotte.com/wrote/no-home/",
+   "discuss": "https://news.ycombinator.com/item?id=50894248",
+   "points": 532,
+   "comments": 215,
+   "ts": 1797272113,
+   "excerpt": "The computer is here for you to use. (Well, mostly you. Probably.)",
+   "host": "ethanmarcotte.com",
+   "fp": "dc782903b866c407",
+   "id": "47acb22b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 72.59,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "ethanmarcotte.com"
+    ]
+   },
+   "score": 72.59,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Beal's Conjecture has been solved by OpenAI [pdf]",
+   "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+   "discuss": "https://news.ycombinator.com/item?id=50905945",
+   "points": 49,
+   "comments": 16,
+   "ts": 1797347741,
+   "excerpt": "",
+   "host": "raw.githubusercontent.com",
+   "fp": "7f0119c4f59be891",
+   "id": "31bbd096",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 48.94,
+   "cluster": {
+    "cid": 10,
+    "size": 2,
+    "hosts": [
+     "github.com",
+     "raw.githubusercontent.com"
+    ]
+   },
+   "score": 55.94,
+   "tier": "full"
+  },
+  {
+   "source": "hn_ask",
+   "title": "skyviz.io — I'm a paragliding pilot and I work on, a 3D gps recorder and track visualizer (similar to strava",
+   "url": "https://skyviz.io",
+   "discuss": "https://news.ycombinator.com/item?id=50898777",
+   "points": 378,
+   "comments": 0,
+   "ts": 1797364722,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "pedrig",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I ",
+   "text": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I was quite proud, even some world champs were posting SkyViz videos, and that gave me some hopes that I could maybe make money with it! But then reality hit, and I noticed that even though I was lucky with some viral videos, a product doesn't sell itself, and marketing is really not my expertise and also not something I enjoy. On top of that, I'm getting more and more frustrated, because now LLMs _are_ good enough to implement pretty much anything, and every week there's a new AI copy-cat of my tool. Anyone experiencing something similar? How do you deal with copy-cats? Also any tips on how to monetize/market a micro-niche tool like this would be greatly appreciated... (:",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "skyviz.io",
+   "fp": "2a2da15e5adab92c",
+   "id": "3987be77",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full"
+  },
+  {
+   "source": "hn_ask",
+   "title": "lullimit.com — I don't have much free time but I have made some tools that I use for myself with AI",
+   "url": "https://lullimit.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50891337",
+   "points": 378,
+   "comments": 0,
+   "ts": 1797364722,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "LevelAd8",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I don't have much free time but I have made some tools that I use for myself with AI. 1. https://lullimit.com/ My son tends to listen to the speaker in repeat, so this lets me set allowed hours and time per day, add or remove time depending on whether he needs it or whether I or my wife thing that it's ok for him to have a bit more. A bunch of people have found this and are using it. 2. https://coach.gomesgoncalo.workers.dev/ I log my workouts here 3. https://dibs.gomesgoncalo.workers.dev/ Log expenses here 4. https://peg.gomesgoncalo.workers.dev/ I use this to get a summary of school messages",
+   "text": "I don't have much free time but I have made some tools that I use for myself with AI. 1. https://lullimit.com/ My son tends to listen to the speaker in repeat, so this lets me set allowed hours and time per day, add or remove time depending on whether he needs it or whether I or my wife thing that it's ok for him to have a bit more. A bunch of people have found this and are using it. 2. https://coach.gomesgoncalo.workers.dev/ I log my workouts here 3. https://dibs.gomesgoncalo.workers.dev/ Log expenses here 4. https://peg.gomesgoncalo.workers.dev/ I use this to get a summary of school messages, this is a funny one, I feel quite overwhelmed with the school comms nowadays, they seems to be very verbose and likely LLM generated and I only want to know what needs to be done and when and by whom so I just add the email or pdf or image or whatsapp message to this and it adds the item to the calendar. 5. https://github.com/GomesGoncalo/patchbay to sync audio/video/serial devices between my computers (works only in linux and only complete with sway) 6. https://github.com/GomesGoncalo/dynamic-speed-playback to let me hear spotify podcasts a bit faster in an adaptive way. 7. https://github.com/GomesGoncalo/bwenv syncs environment variables that I have saved in bitwarden which lets me remove secrets from computers. 2 and 3 I use for myself so sign up only work for people I approve didn't want to deal with google auth and emails and etc (though 3 will work in a local browser)",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "lullimit.com",
+   "fp": "ba0685068b6b99e6",
+   "id": "f8dc46ed",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full"
+  },
+  {
+   "source": "hn_ask",
+   "title": "proenough.com — This is my rejected Show HN:) Hey all",
+   "url": "https://proenough.com/guides",
+   "discuss": "https://news.ycombinator.com/item?id=50891203",
+   "points": 378,
+   "comments": 0,
+   "ts": 1797364722,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "ProEnough",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "This is my rejected Show HN :) Hey all! I'm Sam and I have been a HN reader for years, but never found the need to log in. That changes with my creation of the Pro Enough Guides, a series of booklets I've been working with Claude and Antigravity on over the past few weeks. Initially I wanted to build a short introduction to Linux for a coworker who had never dug too deep into it. I had recently started using AI tools to create small documents and games and thought it would be interesting to see what it would make. The first version was detailed beyond my expectations. And despite folks hating ",
+   "text": "This is my rejected Show HN :) Hey all! I'm Sam and I have been a HN reader for years, but never found the need to log in. That changes with my creation of the Pro Enough Guides, a series of booklets I've been working with Claude and Antigravity on over the past few weeks. Initially I wanted to build a short introduction to Linux for a coworker who had never dug too deep into it. I had recently started using AI tools to create small documents and games and thought it would be interesting to see what it would make. The first version was detailed beyond my expectations. And despite folks hating most AI tones and voices, I thought it nailed the way of both building up the new user while giving them good suggestions. With the help of a few other engineers at work we did 4 or 5 minor revisions and the first book was done. By then I was hooked and kept going. I had no idea who else might like it so I made it Creative Commons licensed and put it on my personal webpage. It got some good reactions so I spent $11 and Claude helped me move it to a new domain, and I have been working with Claud and AG to build more guides for stuff I either have a deep interest in or wanted to learn more about myself. I'm up to 50 guides now and it seems like I'll keep going, for myself if that's all that's interested but if I can help other students, young engineers or just motivated learners get something out of it that's great too. Every guide has it's own repo and anyone can submit a pull request or send me an email to make a change or add more details. https://proenough.com/guides Every guide has been checked for accuracy by at least 2 AIs and my own reading, tho I am admittedly behind them on a few of these subjects. They say the best way to get a response to a question isnt to ask it straight up but to give the wrong answer and hope people correct you =) That's not my goal but if there IS wrong info please DO correct me. I'm up for all feedback, good, bad or just telling me I'm going to hell for working with the clankers. I can take it. Appreciate anything you care to share! --Sam",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "proenough.com",
+   "fp": "0f046991459c691a",
+   "id": "964b56ab",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://simonwillison.net/2026/Dec/15/hn-50906511/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797350320,
+   "excerpt": "My comment on Ask HN: How do I stop getting dumber — Hacker News. Stay curious. One of the most impactful pieces of programming advice I ever picked up was from Brad Fitzpatrick, who built LiveJournal (and memcached and much more). In an interview in the \"Coders at Work\" book he said (paraphrasing) that he kept on finding that learning new, lower layers of the stack paid off. At LiveJournal understanding how data was arranged on spinning hard drive platters helped him figure out new ways to opti",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "4617658f1325613f",
+   "id": "0e7804af",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 39.86,
+   "cluster": {
+    "cid": 150,
+    "size": 2,
+    "hosts": [
+     "news.ycombinator.com",
+     "simonwillison.net"
+    ]
+   },
+   "score": 46.86,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
+   "discuss": "https://news.ycombinator.com/item?id=50908817",
+   "points": 14,
+   "comments": 3,
+   "ts": 1797359768,
+   "excerpt": "",
+   "host": "blog.google",
+   "fp": "8d5bd69e5e103648",
+   "id": "28c4acb2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.01,
+   "cluster": {
+    "cid": 255,
+    "size": 2,
+    "hosts": [
+     "blog.google",
+     "deepmind.google"
+    ]
+   },
+   "score": 40.01,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "DeepMind",
+   "title": "Lyria 4: Evolving music generation into co-production",
+   "url": "https://deepmind.google/blog/lyria-4-evolving-music-generation-into-co-production/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357690,
+   "excerpt": "",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "deepmind.google",
+   "fp": "8d5bd69e5e103648",
+   "id": "cbdb601d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.56,
+   "cluster": {
+    "cid": 255,
+    "size": 2,
+    "hosts": [
+     "blog.google",
+     "deepmind.google"
+    ]
+   },
+   "score": 39.56,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Best",
+   "title": "Ask HN: How do I stop getting dumber",
+   "url": "https://news.ycombinator.com/item?id=50906074",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797348374,
+   "excerpt": "I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information Comments URL: https://news.ycombinator.com/item?id=50906074 Points: 312 # Comments: 254",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "4617658f1325613f",
+   "id": "c9139b02",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.51,
+   "cluster": {
+    "cid": 150,
+    "size": 2,
+    "hosts": [
+     "news.ycombinator.com",
+     "simonwillison.net"
+    ]
+   },
+   "score": 39.51,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "DeepMind",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://deepmind.google/blog/how-gemini-4-is-helping-scientists-accelerate-their-research/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357210,
+   "excerpt": "",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "deepmind.google",
+   "fp": "20d7f4b8d9a7b545",
+   "id": "243cbc46",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.47,
+   "cluster": {
+    "cid": 268,
+    "size": 2,
+    "hosts": [
+     "blog.google",
+     "deepmind.google"
+    ]
+   },
+   "score": 39.47,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "Apple Begins Mac Mini Final Assembly in Houston",
+   "url": "https://www.apple.com/newsroom/2026/12/apple-begins-mac-mini-final-assembly-in-houston/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797364258,
+   "excerpt": "John Ternus, on X : Mac mini is now being assembled in Houston! Ternus, quoted in Apple’s Newsroom announcement , with more details and fewer exclamation marks: “Mac mini is one of the most capable and versatile computers we make, and we’re proud that final assembly is now taking place in Houston,” said John Ternus, Apple’s CEO. “This milestone reflects the extraordinary work of our team here and the support we’ve had from local leaders every step of the way. We’re grateful for their partnership",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "apple.com",
+   "fp": "352c167de4757273",
+   "id": "4cb7178d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 37.88,
+   "cluster": {
+    "cid": 175,
+    "size": 1,
+    "hosts": [
+     "apple.com"
+    ]
+   },
+   "score": 37.88,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Google AI",
+   "title": "How Gemini 4 is helping scientists accelerate their research",
+   "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-4-accelerating-science/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797355800,
+   "excerpt": "See how Gemini 4 and Google Antigravity are accelerating discovery across quantum physics, protein biology, and scientific simulation.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "blog.google",
+   "fp": "20d7f4b8d9a7b545",
+   "id": "2c8b1622",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.35,
+   "cluster": {
+    "cid": 268,
+    "size": 2,
+    "hosts": [
+     "blog.google",
+     "deepmind.google"
+    ]
+   },
+   "score": 37.35,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Kdenlive 26.12 released",
+   "url": "https://lwn.net/Articles/1114207/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797361887,
+   "excerpt": "Version 26.12 of the Kdenlive video editor has been released. Continuing the focus on stability, which has become a tradition in 2026, the team fixed 32 crashes and many bugs. This release comes with a lot of under-the-hood work, including code refactoring covering action management, project and file handling, audio processing, and monitor overlays as well as improvements to performance and resource usage optimizations. Special attention has been given to timeline reliability addressing many edg",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "b99f4ac4536f5f62",
+   "id": "e7489f80",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 37.3,
+   "cluster": {
+    "cid": 184,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 37.3,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 194,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 195,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Texas lawmakers beg Trump for \"Operation Warp Speed approach\" to screwworm surge",
+   "url": "https://arstechnica.com/health/2026/12/texas-lawmakers-beg-trump-for-operation-warp-speed-approach-to-screwworm-surge/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797363878,
+   "excerpt": "Cases of the parasitic flies have tripled since the start of November.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "890c875f9184151d",
+   "id": "f90cb91c",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 35.81,
+   "cluster": {
+    "cid": 219,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 35.81,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Grand Theft Auto VI on PS5 is discounted for the first time",
+   "url": "https://www.theverge.com/gadgets/1056874/grand-theft-auto-vi-6-gta-playstation-5-ps5-deal-sale",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797363185,
+   "excerpt": "Own a PlayStation 5 but somehow don’t already have a copy of Grand Theft Auto VI? I know the spot on the venn diagram — small as it may be — is real, and this Woot deal is for people in that little sliver. The retailer is offering digital codes of the standard PS5 version […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "3fbe6d45d9b3dd8f",
+   "id": "094763ae",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 35.65,
+   "cluster": {
+    "cid": 221,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 35.65,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Bluesky gets an edit button",
+   "url": "https://www.theverge.com/tech/1056900/bluesky-post-edit-button",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797362136,
+   "excerpt": "Bluesky is now testing a way to edit posts. The feature is available in beta, and you can access it from Settings > Beta features. The edit tool gives you five minutes to edit a post after you publish it. You can only correct text in the post. While you aren't able to edit images […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "7ceb7891077dd685",
+   "id": "b52ad551",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 35.41,
+   "cluster": {
+    "cid": 222,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 35.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "SNL: Medieval Art Class. All the paintings they presented...",
+   "url": "https://kottke.org/26/12/0050169-medieval-art-class",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797361860,
+   "excerpt": "SNL: Medieval Art Class . All the paintings they presented were based on actual works of art.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "417c931b7f821f8e",
+   "id": "d6b043d1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 35.35,
+   "cluster": {
+    "cid": 223,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 35.35,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Wikipedia’s AI woes: Hardware demand triples costs, while scraping strains servers",
+   "url": "https://arstechnica.com/gadgets/2026/12/wikipedia-publishers-hardware-costs-tripled-as-ai-data-centers-drive-up-prices/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797360560,
+   "excerpt": "The Wikimedia Foundation must now pay more to operate 2,500 of its own servers.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "05cbc8f2c91415a8",
+   "id": "35d7261f",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 35.06,
+   "cluster": {
+    "cid": 227,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 35.06,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "谷歌向全球免费用户开放 Gemini Live 高级 AI 智能体功能：支持多任务并行执行，结束对话后仍可后台工作",
+   "url": "https://www.ithome.com/1/042/492.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797347028,
+   "excerpt": "IT之家 12 月 15 日消息，谷歌宣布向全球面向 Android 和 iOS 平台用户免费开放 Gemini Live 的高级 AI 智能体功能，支持用户通过自然语音（支持 70 多种语言和方言）交互同时委派多项任务，并在 Gemini 后台执行任务期间继续对话。 升级后的 Gemini Live 支持用户在一段连续的语音对话中委派多项任务。例如，用户可以要求 Gemini 寻找符合特定条件的餐厅，在其后台搜索期间，继续通过语音要求 Gemini 回复电子邮件。用户还可以随时打断智能体正在进行的回复，调整任务方向。 谷歌还将 Gemini Live 原有的摄像头和屏幕共享能力与智能体功能结合。用户可以将手机摄像头对准车库中的物品，要求 Gemini 识别画面中的物品并在 Google Sheets 中创建清单。用户也可以通过共享屏幕，让 Gemini 根据当前显示的内容执行整理工作。 Gemini Live 能够跨已连接的 Google 服务和互联网继续执行任务，即使用户结束语音对话或锁定手机，后台任务也不会因此停止。任务完成后，系统会向用户发送通知。如果用户启用了记忆功能，Gem",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "bb370dfcefe2cb47",
+   "id": "ce037fe4",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.02,
+   "cluster": {
+    "cid": 411,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "ithome.com"
+    ]
+   },
+   "score": 35.02,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "Kendra Stanton Lee is a female Uber driver who says that...",
+   "url": "https://kottke.org/26/12/0050167-has-been-absolutely-life-",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797358920,
+   "excerpt": "Kendra Stanton Lee is a female Uber driver who says that the company’s Women Preferences feature has been “absolutely life-changing” for her . Both she and her female passengers experience less male harassment.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "a0fdc29b22b331d9",
+   "id": "dbde9dd8",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 34.7,
+   "cluster": {
+    "cid": 229,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 34.7,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Ask HN: Are you using your co-workers vibecoded tools?",
+   "url": "https://news.ycombinator.com/item?id=50908326",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357729,
+   "excerpt": "I'm probably not alone in sitting through lots of demos of vibecoded internal tools Things to automate certain repetitive workflows, etc... and every demo ends like \"here's where you can download it\" But something I've noticed is that it seems like everyone is making tools but no one is using anyone else's tools Just wondering has anyone else noticed this? I'm not exactly sure why that is the case. On my team alone we probably have 10 different little tools but everyone seems to only uses their ",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "2f3dc231fb071464",
+   "id": "ce202e96",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 34.44,
+   "cluster": {
+    "cid": 231,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 34.44,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Local privilege escalation via AccountsService and shadow-utils",
+   "url": "https://lwn.net/Articles/1114185/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797346583,
+   "excerpt": "Alejandro Colomar has announced a local-privilege escalation (LPE) vulnerability in shadow-utils when used with the AccountsService D-Bus service. I've released publicly shadow-utils versions: 4.20.5, 4.19.5, 4.18.1, 4.17.5, 4.16.1, 4.15.4, 4.14.9, and 4.13.1. Upgrade immediately if you're using AccountsService (quite likely, these days), and consider upgrading soon if you're not. The bug that enables this LPE is decades old, so you can assume your version of shadow-utils is vulnerable.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "fc4e63b30ed7ad37",
+   "id": "02f41705",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.83,
+   "cluster": {
+    "cid": 238,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 33.83,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Go Lays Out New Guidelines For AI/LLM-Based Contributions",
+   "url": "https://www.phoronix.com/news/Go-Guidelines-For-Ai-LLMs",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797331553,
+   "excerpt": "Google's Go programming language project has published new guidelines for contributing to this open-source project in the era of AI/LLMs...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "59b52ef5bdbb16cf",
+   "id": "9f4f0ab8",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.53,
+   "cluster": {
+    "cid": 6,
+    "size": 2,
+    "hosts": [
+     "go.dev",
+     "phoronix.com"
+    ]
+   },
+   "score": 33.53,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
+   "url": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797361430,
+   "excerpt": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "de88dffd19cf7eea",
+   "id": "a07af9a2",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 33.31,
+   "cluster": {
+    "cid": 248,
+    "size": 1,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 33.31,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "Google将Gemini Live高级智能体功能向免费用户开放",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1590916.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797346642,
+   "excerpt": "今年7月，OpenAI为ChatGPT语音功能升级了智能体能力，用户可以分配多项任务、查看进度，并通过自然语音指令调整正在进行的工作。Google随后于8月通过Spark集成，为Gemini Live引入类似功能，但当时仅限付费订阅用户使用。如今，Google正将这一高级智能体能力推向全球超过10亿的免费Gemini Live用户。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "710d625219964a10",
+   "id": "f27e27ae",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.28,
+   "cluster": {
+    "cid": 411,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "ithome.com"
+    ]
+   },
+   "score": 33.28,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Ultraprocessed Foods Aren’t Always Unhealthy",
+   "url": "https://nautil.us/ultraprocessed-foods-arent-always-unhealthy-1287636/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797361200,
+   "excerpt": "If you eat a healthy plant-based diet, at least The post Ultraprocessed Foods Aren’t Always Unhealthy appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "7952e1c14ee229a0",
+   "id": "34156842",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.27,
+   "cluster": {
+    "cid": 249,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 33.27,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Jim Nielsen",
+   "title": "re: Motivated Explanations",
+   "url": "https://blog.jim-nielsen.com/2026/motivated-explanations/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797361200,
+   "excerpt": "I really enjoyed “ If math is more than proof, we need to better celebrate the rest of it ” by Grant Sanderson. The thrust of his idea is that the work of a mathematician can be so much more than just writing proofs. And I think this applies to software: the job of a good software engineer is so much more than just writing code (or getting an LLM to do so). In short: the work of explaining how something works can be just as important as the work of making something work, because understanding is",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blog.jim-nielsen.com",
+   "fp": "fd10296caa1fd0ff",
+   "id": "2f9441ce",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.27,
+   "cluster": {
+    "cid": 250,
+    "size": 1,
+    "hosts": [
+     "blog.jim-nielsen.com"
+    ]
+   },
+   "score": 33.27,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "T+973 by p01",
+   "url": "http://www.p01.org/T%2B973/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797358155,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "p01.org",
+   "fp": "ea753052b1eb19dd",
+   "id": "774f611c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.65,
+   "cluster": {
+    "cid": 258,
+    "size": 1,
+    "hosts": [
+     "p01.org"
+    ]
+   },
+   "score": 32.65,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Point at which humans can no longer keep pace with AI has begun, Anthropic says",
+   "url": "https://www.bbc.co.uk/news/articles/cq1436k00yvlo?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357763,
+   "excerpt": "Co-founder Jack Clark says the so-called \"singularity\" - which has long been predicted by leading figures in AI - is under way.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "8a07b0f35b509526",
+   "id": "d72046bb",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.57,
+   "cluster": {
+    "cid": 261,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 32.57,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hugging Face",
+   "title": "NVIDIA Kumo-Labs Tabular Language Prediction Model Brings Tabular In-Context Learning to LLMs",
+   "url": "https://huggingface.co/blog/nvidia/nvidia-kumo-labs-tabular-language-prediction-model",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357653,
+   "excerpt": "",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "huggingface.co",
+   "fp": "8d224aabc589b77d",
+   "id": "ef464003",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.55,
+   "cluster": {
+    "cid": 263,
+    "size": 1,
+    "hosts": [
+     "huggingface.co"
+    ]
+   },
+   "score": 32.55,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "OpenAI",
+   "title": "The judgement bubble",
+   "url": "https://openai.com/index/the-judgement-bubble",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357600,
+   "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "openai.com",
+   "fp": "f0b9b81cc6075bfa",
+   "id": "37f7608a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.54,
+   "cluster": {
+    "cid": 264,
+    "size": 1,
+    "hosts": [
+     "openai.com"
+    ]
+   },
+   "score": 32.54,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "This Time-Lapse Video Captures 30 Years of Tycho’s Supernova Remnant in Just 30 Seconds",
+   "url": "https://nautil.us/this-time-lapse-video-captures-30-years-of-tychos-supernova-remnant-in-just-30-seconds-1287631/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357600,
+   "excerpt": "Fast-forwarding through space The post This Time-Lapse Video Captures 30 Years of Tycho’s Supernova Remnant in Just 30 Seconds appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "55786adb58ccac42",
+   "id": "e669b9fd",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.54,
+   "cluster": {
+    "cid": 266,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 32.54,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "NeonTerm - A new terminal emulator for DOS, with support for Unicode",
+   "url": "https://luke8086.dev/neonterm/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357549,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "luke8086.dev",
+   "fp": "7e2980aadb457f97",
+   "id": "0dc07f88",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.64,
+   "cluster": {
+    "cid": 377,
+    "size": 1,
+    "hosts": [
+     "luke8086.dev"
+    ]
+   },
+   "score": 32.53,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Stratechery",
+   "title": "The Lakers RSN Deal, The MLB Lockout",
+   "url": "https://stratechery.com/2026/the-lakers-rsn-deal-the-mlb-lockout/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797332400,
+   "excerpt": "The Lakers might lose their RSN deal; the reasons explain another big sports story: the MLB lockout. Free distribution changes everything.",
+   "weight": 1.4,
+   "lang": "en",
+   "host": "stratechery.com",
+   "fp": "b146002932ebd8ab",
+   "id": "f0255610",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.51,
+   "cluster": {
+    "cid": 267,
+    "size": 1,
+    "hosts": [
+     "stratechery.com"
+    ]
+   },
+   "score": 32.51,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "国行 Apple 智能正式发布：这些功能已经准备好",
+   "url": "https://sspai.com/post/118404",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797302702,
+   "excerpt": "iOS 27.3 Beta 带来了姗姗来迟的国行版 Apple 智能，这些细节你值得了解。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "1ed9352cc157c521",
+   "id": "24a73819",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 25.21,
+   "cluster": {
+    "cid": 495,
+    "size": 2,
+    "hosts": [
+     "oschina.net",
+     "sspai.com"
+    ]
+   },
+   "score": 32.21,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
+   "url": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797355460,
+   "excerpt": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "5a99a7a65d1b2f96",
+   "id": "b7b1f188",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.12,
+   "cluster": {
+    "cid": 277,
+    "size": 1,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 32.12,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "把 AI 塞进原有的研发流程，就能提效吗？",
+   "url": "https://www.infoq.cn/video/DbgS3J3XRVmAxu1wYUjm?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797376552,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "f54592e5c830f548",
+   "id": "b67f7230",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 278,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "AI 开始挑战密码学，互联网迎来一场大规模加密迁移",
+   "url": "https://www.infoq.cn/article/kavbB2tdUUft7sVdJcKF?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797366622,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "59a71166716daf6e",
+   "id": "ff04aa89",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 279,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "死亡星系周围仍然有大量气体",
+   "url": "https://www.solidot.org/story?sid=86177",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797353422,
+   "excerpt": "天文学家在目前已知最早停止形成恒星的星系周围，发现了大量可用来形成新恒星的气体。这个名为 RUBIES-UDS-QG-z7 的星系，在宇宙诞生仅约 7 亿年时，就已造出大量恒星，迅速成长为一个大质量星系，却又早早停了下来。天文学家把这类星系称为静止星系，也常形容它们已经死亡。然而阿塔卡玛大型毫米及次毫米波阵列（ALMA）的观测显示，这个星系附近仍有充足的造星原料，就像一间堆满柴火的房间，火却已经熄灭了。既然还有原料，为什么造不出新恒星？恒星要诞生，气体得先在重力作用下聚集，变得足够稠密。但 ALMA 发现，大部分气体都散布在星系外围一片巨大的气体云中。从星系中心算起，这片气体云向外延伸的距离约为恒星分布范围的 40 倍。观测还显示，部分气体似乎正向外流动，韦伯太空望远镜先前也看到一样的迹象。研究团队认为，星系中心的超大质量黑洞可能在活跃时把大量气体推向外围，使星系内一时缺少能形成新恒星的原料。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "64d0b39fc9f13358",
+   "id": "98b4df4d",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 31.73,
+   "cluster": {
+    "cid": 285,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 31.73,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "超强厄尔尼诺对中国 2027 年的气候意味着什么",
+   "url": "https://www.solidot.org/story?sid=86176",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797353114,
+   "excerpt": "正在发生的超强厄尔尼诺事件对中国 2027 年的气候意味着什么？厄尔尼诺发生时，赤道中东太平洋海表温度异常升高，海洋向大气释放更多热量，会对全球变暖起到“火上浇油”的作用。厄尔尼诺释放热量需要一定时间，全球平均气温对厄尔尼诺的响应通常存在3-6个月的滞后，因此当厄尔尼诺事件在年底达到峰值时，全球平均温度异常的峰值会在次年出现。对于中国而言，需要关注 2026 年冬季的气温，由于冬季风减弱使得南部地区水汽输送条件改善，在寒潮天气来临时，可能会导致冰冻雨雪灾害。而更大的风险是 2027 年夏季，在超强厄尔尼诺事件的次年，中国长江流域洪涝风险会大幅增加。例如 1982/1983 年、1997/1998 年两次次超强厄尔尼诺事件，都对中国次年的夏季降水产生了重要影响。1983 年和 199 8年，长江流域先后发生严重洪涝。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "6bbcedc592cf368c",
+   "id": "afbfc69e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 31.67,
+   "cluster": {
+    "cid": 286,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 31.67,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "OpenAI 推出 Skydive：用语音实时操控电脑、反应速度比之前快 17 倍",
+   "url": "https://www.oschina.net/news/504313/openai-skydive",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797327860,
+   "excerpt": "OpenAI 宣布推出名为 Skydive 的全新 AI 交互助手，用户只需通过语音发出指令，就能让 ChatGPT 代替自己实时操作电脑。 先简单介绍一下 Skydive，它是 OpenAI 为 Mac 版 ChatGPT 桌面应用新增的功能，不是独立软件。你对着它说话或者打字，它就去操作你的电脑——移动鼠标、点按钮、敲键盘、在应用之间来回切换。整个过程...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "cbda2f81adf662c2",
+   "id": "7792e755",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.62,
+   "cluster": {
+    "cid": 504,
+    "size": 2,
+    "hosts": [
+     "ifanr.com",
+     "oschina.net"
+    ]
+   },
+   "score": 31.62,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "chipStar 1.4 Brings Experimental Vulkan Back-End For Running AMD HIP Programs",
+   "url": "https://www.phoronix.com/news/chipStar-1.4",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797360626,
+   "excerpt": "The open-source chipStar project, which has been focused on allowing AMD HIP and NVIDIA CUDA programs to run on SPIR-V and in turn OpenCL and Level Zero APIs, now has an experimental Vulkan back-end alternative. AMD HIP programs are now running with this experimental Vulkan code-path. From there you can even go layering crazy and get HIP programs running on macOS by chipStar atop Vulkan, interfacing with the Mesa KosmicKrisp driver, and from there interfacing with the Apple Metal drivers...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "abe1fb734f28ceba",
+   "id": "072a4cd4",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.23,
+   "cluster": {
+    "cid": 298,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 31.23,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "GitHub Blog",
+   "title": "How GitHub Copilot Fusion can save energy on coding agent tasks",
+   "url": "https://blog.github.com/ai-and-ml/github-copilot/how-github-copilot-fusion-can-save-energy-on-coding-agent-tasks/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797350400,
+   "excerpt": "In a new analysis with Microsoft's AI for Good Lab, Copilot Fusion used an estimated 41% less energy per attempt than the runner-up on Terminal-Bench 4.1. The post How GitHub Copilot Fusion can save energy on coding agent tasks appeared first on The GitHub Blog .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blog.github.com",
+   "fp": "05bc4ea6eabff583",
+   "id": "5cdc2793",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.17,
+   "cluster": {
+    "cid": 302,
+    "size": 1,
+    "hosts": [
+     "blog.github.com"
+    ]
+   },
+   "score": 31.17,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hugging Face",
+   "title": "Ash drives a real robot arm from an 8 GB Jetson, with skills learned in simulation",
+   "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-on-a-real-robot-arm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797349672,
+   "excerpt": "",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "huggingface.co",
+   "fp": "7891ff10d4bcefce",
+   "id": "f2cc550c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.03,
+   "cluster": {
+    "cid": 304,
+    "size": 1,
+    "hosts": [
+     "huggingface.co"
+    ]
+   },
+   "score": 31.03,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "MIT Tech Review",
+   "title": "The Download: Teaching robots to move and the AI clone economy",
+   "url": "https://www.technologyreview.com/2026/12/15/1152991/the-download-robots-learn-to-move-ai-clones/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797340200,
+   "excerpt": "This is today’s edition of The Download, our weekday newsletter that provides a daily dose of what’s going on in the world of technology. AI taught robots to think. Now they need to learn to move. —Pulkit Agrawal, director of the Improbable AI Lab at MIT CSAIL and cofounder of Eka Robotics Today’s robots are…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "technologyreview.com",
+   "fp": "14134ce2e7d0756e",
+   "id": "fb02ff7a",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.95,
+   "cluster": {
+    "cid": 306,
+    "size": 1,
+    "hosts": [
+     "technologyreview.com"
+    ]
+   },
+   "score": 30.95,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IEEE Spectrum AI",
+   "title": "Chinese Startup Builds AI Micro-Models for 2G Phones, Small Robots",
+   "url": "https://spectrum.ieee.org/tiny-ai-models-china-startup",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797339601,
+   "excerpt": "3.4 billion people did not have access to mobile internet in 2025, according to an estimate from the GSM Association , a mobile communications industry group. Many of them are in lower-income countries, where an entry-level phone can cost some people up to 44 percent of their monthly income. For them, the first device capable of running AI models will not be a US $1,000 phone. Most everyday tasks, such as medication reminders or navigation, do not need large AI models, says Thomas Kenny , a seni",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "spectrum.ieee.org",
+   "fp": "cfc6e925ee06cc5d",
+   "id": "6e6fb63b",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.84,
+   "cluster": {
+    "cid": 308,
+    "size": 1,
+    "hosts": [
+     "spectrum.ieee.org"
+    ]
+   },
+   "score": 30.84,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[奇思妙想] 为什么 V2EX 帖子不能删除啊啊啊啊啊",
+   "url": "https://www.v2ex.com/t/1265034#reply1",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797363841,
+   "excerpt": "",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "8aec74e226cdc0e8",
+   "id": "4749c2db",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.84,
+   "cluster": {
+    "cid": 310,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.84,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Netflix Tech",
+   "title": "Isolating, observing and controlling AI agents",
+   "url": "https://netflixtechblog.com/isolating-observing-and-controlling-ai-agents-c8f6e4c505e7?source=rss----2615bd06b42e---4",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357953,
+   "excerpt": "",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "netflixtechblog.com",
+   "fp": "3ef9b35d89ee10e6",
+   "id": "a8b4e377",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.74,
+   "cluster": {
+    "cid": 313,
+    "size": 1,
+    "hosts": [
+     "netflixtechblog.com"
+    ]
+   },
+   "score": 30.74,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Netflix Tech",
+   "title": "How Netflix Sees Inside GenAI Requests",
+   "url": "https://netflixtechblog.com/how-netflix-sees-inside-genai-requests-09a835d6335a?source=rss----2615bd06b42e---4",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797357943,
+   "excerpt": "",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "netflixtechblog.com",
+   "fp": "e41696bebed175ee",
+   "id": "6a0835f0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.74,
+   "cluster": {
+    "cid": 314,
+    "size": 1,
+    "hosts": [
+     "netflixtechblog.com"
+    ]
+   },
+   "score": 30.74,
+   "tier": "summary"
+  }
+ ]
+}
