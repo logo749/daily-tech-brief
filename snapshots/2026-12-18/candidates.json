@@ -1,0 +1,1723 @@
+{
+ "generated_at": "2026-12-18T06:09:24+00:00",
+ "stats": {
+  "window_hours": 26,
+  "feeds_total": 55,
+  "feeds_ok": 52,
+  "feeds_fail": 3,
+  "feeds_skipped": 0,
+  "raw_items": 498,
+  "ask_items": 0,
+  "after_dedup": 448,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "candidates": 60,
+  "cross_source": 6,
+  "clusters": 3,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models",
+   "url": "https://news.ycombinator.com/item?id=50933107",
+   "discuss": "https://news.ycombinator.com/item?id=50933107",
+   "points": 727,
+   "comments": 335,
+   "ts": 1797499092,
+   "excerpt": "My prompt \"Do some research on HUawei Atlas300i, i am curious on how to use 2 of them in a setup to run local models. 192gb VRAM should be enough for alot of things. What drivers are there on linux, what hardware is required, what speeds can be reached? And while there is the atlas350 already availa"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "discuss": "https://news.ycombinator.com/item?id=50936177",
+   "points": 672,
+   "comments": 262,
+   "ts": 1797517481,
+   "excerpt": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't "
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Anyone nervous we'll see an explosion in cyber attacks over Christmas?",
+   "url": "https://news.ycombinator.com/item?id=50933620",
+   "discuss": "https://news.ycombinator.com/item?id=50933620",
+   "points": 201,
+   "comments": 263,
+   "ts": 1797502790,
+   "excerpt": "It feels like the first Christmas with near infinite scalable attacks. With security teams running on a skeleton crews in most western countries, I'm wondering if nation states or regular cybercriminals will use the break to see how much they can get away with. Anyone else nervous for the period? I'"
+  },
+  {
+   "source": "hn_ask",
+   "title": "PHP 8.6.1, 8.5.14, 8.4.29, 8.3.38, 8.2.37 (Release notes and GitHub Issues)",
+   "url": "https://news.ycombinator.com/item?id=50936068",
+   "discuss": "https://news.ycombinator.com/item?id=50936068",
+   "points": 124,
+   "comments": 38,
+   "ts": 1797517093,
+   "excerpt": "https://github.com/php/php-src/releases/tag/php-8.6.1 https://github.com/php/php-src/releases/tag/php-8.5.14 https://github.com/php/php-src/releases/tag/php-8.4.29 https://github.com/php/php-src/releases/tag/php-8.3.38 https://github.com/php/php-src/releases/tag/php-8.2.37 https://www.php.net/Change"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Google disabled my company's billing mail out of the blue",
+   "url": "https://news.ycombinator.com/item?id=50936177",
+   "discuss": "https://news.ycombinator.com/item?id=50936177",
+   "points": 671,
+   "comments": 262,
+   "ts": 1797517481,
+   "excerpt": "Hey, Long time lurker here. I simply don't know where to ask for advice. My company's billing email, where ALL subscriptions and bills land, got disabled out of the blue by google. I can't login because of the broken SMS loop so I can't appeal. Called google one from my recovery email and it didn't "
+  }
+ ],
+ "items": [
+  {
+   "source": "hn",
+   "title": "Mistral 5 Nano and Flash",
+   "url": "https://mistral.ai/news/mistral-5/",
+   "discuss": "https://news.ycombinator.com/item?id=50940325",
+   "points": 1171,
+   "comments": 315,
+   "ts": 1797532437,
+   "excerpt": "The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.",
+   "host": "mistral.ai",
+   "fp": "a1f98f0afa6b8b80",
+   "id": "042321c8",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 150.69,
+   "cluster": {
+    "cid": 1,
+    "size": 2,
+    "hosts": [
+     "huggingnews.com",
+     "mistral.ai"
+    ]
+   },
+   "score": 157.69,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Bill C-22's passage is a generational mistake",
+   "url": "https://openmedia.org/press/item/bill-c-22s-passage-is-a-generational-mistake",
+   "discuss": "https://news.ycombinator.com/item?id=50936183",
+   "points": 1407,
+   "comments": 391,
+   "ts": 1797517492,
+   "excerpt": "See also https://www.michaelgeist.ca/2026/12/lawful-access-vs-cyber-s... Related ongoing threads: Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving - https://news.ycombinator.com/item?id=50927980 Windscribe Is Leaving Canada - https://news.ycombinator.com/item?id=509269",
+   "host": "openmedia.org",
+   "fp": "78697f90d26ac526",
+   "id": "b36d952b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 144.21,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "openmedia.org"
+    ]
+   },
+   "score": 144.21,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Goodbye Electron: Native desktop and web on Rune",
+   "url": "https://opencode.ai/changelog/v2.6.0",
+   "discuss": "https://news.ycombinator.com/item?id=50936753",
+   "points": 886,
+   "comments": 516,
+   "ts": 1797519666,
+   "excerpt": "Up to 100Ã faster, as low as 40 MB CPU / 90 MB GPU in Windows Task Manager, and up to 40% smaller installers. We ditched Electron for Rust on Rune with fluidâ¦",
+   "host": "opencode.ai",
+   "fp": "653106ea217285ed",
+   "id": "afe51737",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 131.61,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "opencode.ai"
+    ]
+   },
+   "score": 131.61,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Claude Conjectures",
+   "url": "https://www.anthropic.com/conjectures",
+   "discuss": "https://news.ycombinator.com/item?id=50938868",
+   "points": 552,
+   "comments": 324,
+   "ts": 1797527134,
+   "excerpt": "An open catalog of promising ideas in biology that our scientists found with Claude, and up to $100 million in grants for scientists to pursue them.",
+   "host": "anthropic.com",
+   "fp": "5f9d0ed00cb3db49",
+   "id": "2a5f7e99",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 113.58,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "anthropic.com"
+    ]
+   },
+   "score": 113.58,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Internet Friends",
+   "url": "https://xkcd.com/3338/",
+   "discuss": "https://news.ycombinator.com/item?id=50924121",
+   "points": 2382,
+   "comments": 479,
+   "ts": 1797447227,
+   "excerpt": "Related: Reflections on xkcd's “Internet Friends” - https://news.ycombinator.com/item?id=50931374",
+   "host": "xkcd.com",
+   "fp": "d3513751629c8da4",
+   "id": "e6106cbc",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.43,
+   "cluster": {
+    "cid": 11,
+    "size": 3,
+    "hosts": [
+     "standingpad.org",
+     "xkcd.com"
+    ]
+   },
+   "score": 103.07,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "1Password autofill leaked name, email and partial card numbers",
+   "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+   "discuss": "https://news.ycombinator.com/item?id=50939439",
+   "points": 408,
+   "comments": 197,
+   "ts": 1797529422,
+   "excerpt": ".np-stuck-label-source{position:absolute!important;width:1px!important;height:1px!important;padding:0!important;margin:-1px!important;overflow:hidden!important;clip:rect(0,0,0,0)!important;white-space:nowrap!important;border:0!important;clip-path:inset(50%)!important} .mm-nav{display:none!important} #np,#np *{box-sizing:border-box} #np{position:sticky;top:0;z-index:100;background:#faf9f6;color:#1d",
+   "host": "terra.security",
+   "fp": "e86a26459d4b9816",
+   "id": "5070aa3e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 98.47,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "terra.security"
+    ]
+   },
+   "score": 98.47,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Google suspended our whole GCP project on a suspected Gemini terms violation",
+   "url": "https://canarics.com/blog/google-suspended-our-gcp-project",
+   "discuss": "https://news.ycombinator.com/item?id=50938539",
+   "points": 423,
+   "comments": 188,
+   "ts": 1797525943,
+   "excerpt": "Google suspended our whole GCP project on a suspected Gemini terms violation.",
+   "host": "canarics.com",
+   "fp": "8cbf008b0d0ff00c",
+   "id": "41979d50",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 96.05,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "canarics.com"
+    ]
+   },
+   "score": 96.05,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Own Your Phone",
+   "url": "https://www.ownyourphone.org/",
+   "discuss": "https://news.ycombinator.com/item?id=50925154",
+   "points": 1783,
+   "comments": 510,
+   "ts": 1797451105,
+   "excerpt": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone",
+   "host": "ownyourphone.org",
+   "fp": "eea4225a74e0ae07",
+   "id": "e63dee1a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 90.85,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "ownyourphone.org"
+    ]
+   },
+   "score": 90.85,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Pangram Bounty Claimed",
+   "url": "https://www.pangram.com/blog/false-positive-bounty-update-2026",
+   "discuss": "https://news.ycombinator.com/item?id=50944080",
+   "points": 186,
+   "comments": 140,
+   "ts": 1797547568,
+   "excerpt": "Our false positive bounty has been claimed!",
+   "host": "pangram.com",
+   "fp": "8258a4f8384cb458",
+   "id": "cfbacc5f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 87.0,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "pangram.com"
+    ]
+   },
+   "score": 87.0,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Reflections on xkcd's “Internet Friends”",
+   "url": "https://www.standingpad.org/posts/2026/12/reflections-on-xkcd-s-internet-friends/",
+   "discuss": "https://news.ycombinator.com/item?id=50931374",
+   "points": 501,
+   "comments": 347,
+   "ts": 1797486927,
+   "excerpt": "My thoughts on xkcd",
+   "host": "standingpad.org",
+   "fp": "bd9be6e98569c4a8",
+   "id": "36862b91",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 79.63,
+   "cluster": {
+    "cid": 11,
+    "size": 3,
+    "hosts": [
+     "standingpad.org",
+     "xkcd.com"
+    ]
+   },
+   "score": 86.63,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "TikTok Fined a Record $2B in Europe over 'Addictive Design'",
+   "url": "https://www.nytimes.com/2026/12/17/business/tiktok-europe-fine-addictive-design.html",
+   "discuss": "https://news.ycombinator.com/item?id=50934184",
+   "points": 204,
+   "comments": 175,
+   "ts": 1797506720,
+   "excerpt": "",
+   "host": "nytimes.com",
+   "fp": "a65162f7cf0f0505",
+   "id": "0d66eb8b",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 66.32,
+   "cluster": {
+    "cid": 21,
+    "size": 2,
+    "hosts": [
+     "nytimes.com",
+     "wired.com"
+    ]
+   },
+   "score": 73.32,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Mistral 5 Flash and Nano",
+   "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+   "discuss": "https://news.ycombinator.com/item?id=50937919",
+   "points": 307,
+   "comments": 9,
+   "ts": 1797523510,
+   "excerpt": "Mistral AI added mistral-5-0-flash and mistral-5-0-nano to its API. The Flash model features a 1M token context window and supports tool use and image input. Tâ¦",
+   "host": "huggingnews.com",
+   "fp": "0e1ba9d98da788c1",
+   "id": "b4412868",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 65.95,
+   "cluster": {
+    "cid": 1,
+    "size": 2,
+    "hosts": [
+     "huggingnews.com",
+     "mistral.ai"
+    ]
+   },
+   "score": 72.95,
+   "tier": "full"
+  },
+  {
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness — DeepSeek Harness: Everything is a Plugin.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "discuss": "",
+   "points": 296877,
+   "comments": 0,
+   "ts": 1797574161,
+   "repo_age_days": 127,
+   "excerpt": "DeepSeek Harness: Everything is a Plugin. Contribute to deepseek-ai/deepseek-harness development by creating an account on GitHub.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "f441ef9b5174b116",
+   "id": "e176415c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 59.91,
+   "cluster": {
+    "cid": 26,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 59.91,
+   "tier": "full"
+  },
+  {
+   "source": "github",
+   "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "discuss": "",
+   "points": 27100,
+   "comments": 0,
+   "ts": 1797574161,
+   "repo_age_days": 3,
+   "excerpt": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "459670dd72d3e97e",
+   "id": "32ef6ef2",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 52.63,
+   "cluster": {
+    "cid": 33,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 52.63,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Quoting Gilad Edelman",
+   "url": "https://simonwillison.net/2026/Dec/18/gilad-edelman/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797553647,
+   "excerpt": "The victims here are the writers who don’t cheat, the ones who choose their own words the old-fashioned way—which is to say, at excruciating emotional cost—and set them down, one after the other, until finally, maybe, they’ve got something good enough to send out into the world … only to lose their shot at an audience, recognition, their big break, to someone who prompted ChatGPT for some hollow piece of polished slop. The victims, too, are readers, who trust the gatekeepers at journals and publ",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "cd04acefc406922c",
+   "id": "a1d9c05a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 38.27,
+   "cluster": {
+    "cid": 77,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 38.27,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "UK mountains in the Grand Canyon",
+   "url": "https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797546739,
+   "excerpt": "Tool: UK mountains in the Grand Canyon When I visited the Grand Canyon in Arizona a few years ago and looked down into the South Rim one of my first thoughts was to ponder if the Brecon Beacons in Wales - the largest mountain range near where I grew up in Gloucestershire - would fit into the hole. Thanks to GPT-6.3 Astra and a whole lot of prompting I now have an answer! It does... if you flip it upside down first. Download the video (MP4) Tags: gpt , vibe-coding , tools , geospatial , ai , llms",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "d71ab5d872fac677",
+   "id": "5f7b891e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.58,
+   "cluster": {
+    "cid": 78,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 36.58,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "阮一峰",
+   "title": "科技爱好者周刊（第 424 期）：Awesome 仓库不再 awesome",
+   "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-424.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797552738,
+   "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
+   "weight": 1.5,
+   "lang": "zh",
+   "host": "ruanyifeng.com",
+   "fp": "f6b1e52f5cec2365",
+   "id": "f77aa7cb",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.41,
+   "cluster": {
+    "cid": 79,
+    "size": 1,
+    "hosts": [
+     "ruanyifeng.com"
+    ]
+   },
+   "score": 36.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 80,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 81,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "男子从电竞酒店盗窃逾 70 根内存条",
+   "url": "https://www.solidot.org/story?sid=86200",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797573263,
+   "excerpt": "湖北宜城警方破获了一起盗窃电竞酒店电脑内存条案件。因为 AI 热导致内存短缺，目前市场上内存价格几乎称得上天价。报道称，宜城市公安局龙头派出所接到辖区某电竞酒店负责人报警，称店内多台电脑内存条被盗。接警后，民警立即赶赴现场核查。通过调取酒店后台记录，民警发现自 10 月 18 日起，这家电竞酒店多台电脑陆续出现异常。嫌疑人作案手段隐蔽，每次只拆下一根内存条，电脑仍能正常开机使用，导致其盗窃行为长期未被察觉。直至后台发出异常预警，电竞酒店才发现共有 44 台电脑的内存条被盗。办案民警随即梳理线索，发现一名男子多次在酒店开房入住，形迹可疑。经进一步追踪比对，民警迅速锁定嫌疑人信息。警方果断出击，将犯罪嫌疑人魏某抓获。到案后，魏某对其犯罪事实供认不讳。据犯罪嫌疑人交代，他在刷短视频时了解到当前二手内存条牟利空间大，遂心生贪念，动起了盗窃再转卖的歪脑筋。自今年 10 月以来，魏某先后在 3 家电竞酒店盗走电脑内存条 70 余根。除警方追回的 20 根电脑内存条外，其余电脑内存条均被魏某通过线上交易平台卖出，魏某从中非法获利 4 万余元。目前，魏某因涉嫌盗窃罪已被公安机关依法刑事拘留，案件正在进",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "cb89da7eca5b4f01",
+   "id": "9ad0dced",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 33.81,
+   "cluster": {
+    "cid": 106,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 33.81,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "11月音乐精选：听这6张专辑，开启新的缘分",
+   "url": "https://sspai.com/post/120946",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797562129,
+   "excerpt": "编者注：2026年我们将重启少数派音乐推荐栏目FM3.14，特邀资深音乐从业者及爱好者为大家推荐优质的华语独立、流行音乐，今年我们也很荣幸邀请到老朋友飞傲，为本栏目冠名。飞傲目前拥有品牌以音乐发烧友为 ... 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "c2eb62c272c477a3",
+   "id": "ea795c68",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.38,
+   "cluster": {
+    "cid": 109,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 33.38,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "Garry Winogrand: All Things Are Photographable",
+   "url": "https://kottke.org/26/12/garry-winogrand-all-things-are-photographable",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797561240,
+   "excerpt": "Garry Winogrand was one of the top street photographers of his generation. Garry Winogrand: All Things Are Photographable is a 2018 feature-length documentary of his life and work, and it’s newly available on YouTube . Described as a “poet,” an “athlete,” or a “philosopher” of photography, Garry Winogrand harnessed the serendipity of the streets to capture the American 1960s and ‘70s. His Leica M4 snapped spontaneous images of everyday people, from the Mad Men era of New York to the early years ",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "60bdcf35c7e8601d",
+   "id": "b134e035",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.2,
+   "cluster": {
+    "cid": 111,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 33.2,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hugging Face",
+   "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+   "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797570013,
+   "excerpt": "",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "huggingface.co",
+   "fp": "1622b6d3d024f26b",
+   "id": "ebca92d3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.14,
+   "cluster": {
+    "cid": 112,
+    "size": 1,
+    "hosts": [
+     "huggingface.co"
+    ]
+   },
+   "score": 33.14,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "Reminder: Version Numbering Is Off-by-One in the OS 27 Cycle",
+   "url": "https://eclecticlight.co/2026/12/14/apple-has-just-released-updates-to-macos-golden-gate-27-3-tahoe-26-7-4-sequoia-15-8-4/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797551101,
+   "excerpt": "Howard Oakley, at The Eclectic Light Company: For those who don’t track macOS version numbers, 27.3 isn’t the third minor version update to 27.0, but only its second, and all previous cycles would have been numbered it 27.2. However, the iPhone Duo required its own version of iOS, assigned as 27.1, so to preserve synchrony across its operating systems, Apple wisely skipped macOS 27.1. That resulted in macOS 27.2 being released slightly early on 26 October, 27.3 today, and 27.4 isn’t expected unt",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "eclecticlight.co",
+   "fp": "a7fc02a85870ff26",
+   "id": "c2468c9a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.83,
+   "cluster": {
+    "cid": 115,
+    "size": 1,
+    "hosts": [
+     "eclecticlight.co"
+    ]
+   },
+   "score": 32.83,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Making a tiny FPGA + MCU SoM",
+   "url": "https://serd.es/2026/12/17/Making-a-tiny-FPGA-MCU-SoM.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797568462,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "serd.es",
+   "fp": "4597ff4c0d4e4349",
+   "id": "dc9903cf",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.83,
+   "cluster": {
+    "cid": 116,
+    "size": 1,
+    "hosts": [
+     "serd.es"
+    ]
+   },
+   "score": 32.83,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Meta’s massive AI data center is putting Congress’ new permitting law to the test",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797559315,
+   "excerpt": "To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher electricity bills when utilities try to recoup the costs of building new infrastructure. The Louisiana Public Service Commission (LPSC) approved Entergy's […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "3d2d125525820a00",
+   "id": "9a38f753",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.81,
+   "cluster": {
+    "cid": 117,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 32.81,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "We Asked Why Your Family Stopped Speaking. 1,400 of You...",
+   "url": "https://kottke.org/26/12/0050187-we-asked-why-your-family-",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797558120,
+   "excerpt": "We Asked Why Your Family Stopped Speaking. 1,400 of You Wrote In. “Our modern conception of relationships is about personal fulfillment and satisfaction and free choice and mutuality and equality.”",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "68cf5af526328dc2",
+   "id": "9289f457",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.57,
+   "cluster": {
+    "cid": 120,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 32.57,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "In-Store Good vs. At-Home Good",
+   "url": "https://medium.com/signal-v-noise/in-store-good-vs-at-home-good-ffc9001824b9",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797548207,
+   "excerpt": "Jason Fried, back in 2018, on buying a gorgeous bathtub that, it turned out, actually wasn’t good for taking baths: Then I realized what happened. We were duped. We bought something that was in-store good, not at-home good. This happens a lot. The more sensational the claims, the more features on the box, the more something promises to do, the more likely you are to buy something in-store good. It looks great on the floor, it looks amazing in the showroom, the demo’s impressive, but once you rem",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "medium.com",
+   "fp": "3ee93b32bfa6986f",
+   "id": "43af4be1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.25,
+   "cluster": {
+    "cid": 125,
+    "size": 1,
+    "hosts": [
+     "medium.com"
+    ]
+   },
+   "score": 32.25,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "How AI Enables Proactive Prevention: Introducing 'Frontier Virtual Patching'",
+   "url": "https://www.theregister.com/security/2026/12/18/sponsored-how-ai-enables-proactive-prevention-introducing-frontier-virtual-patching/5317061",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797555600,
+   "excerpt": "SPONSORED EXPLAINER: Closing the dual exposure window",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "d495e79c54231883",
+   "id": "bcf2715f",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.07,
+   "cluster": {
+    "cid": 127,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 32.07,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "From AI compute to AI factory: what it takes to put ASUS AI POD with NVIDIA Vera Rubin NVL72 into production",
+   "url": "https://www.theregister.com/ai-and-ml/2026/12/18/sponsored-from-ai-compute-to-ai-factory-what-it-takes-to-put-asus-ai-pod-with-nvidia-vera-rubin-nvl72-into-production/5316457",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797555600,
+   "excerpt": "SPONSORED FEATURE: Organizations shouldn't have to treat complex whole-rack AI as a series of components, says ASUS. That's what its factory validation and testing is for.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "0669d8c99ecb95a9",
+   "id": "de0101c1",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.07,
+   "cluster": {
+    "cid": 128,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 32.07,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "Quarkus 4.0 正式发布：升级 Vert.x 5、Hibernate ORM 8，并引入 Quarkus Data 等新功能",
+   "url": "https://www.infoq.cn/article/XaMvsNI5w0wlSpg6XtCo?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797602400,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "110591ff3080d99e",
+   "id": "92edb141",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 130,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "软件开发人员如何通过夯实基础来提升自我并保持高效",
+   "url": "https://www.infoq.cn/article/TMfgGYwhhaUDdyxeTmW7?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797598800,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "36b66af90dba8bf6",
+   "id": "74bf2af2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 131,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "派早报：富士 X-T6 相机正式开售、大疆发布 Osmo Mobile 9 手机云台等",
+   "url": "https://sspai.com/post/120954",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797554842,
+   "excerpt": "Anthropic 与 Arm 合作推进 MHS 标准、一加发布 Turbo 7 系列等。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "448e4dd1da3717e5",
+   "id": "e47876c7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.93,
+   "cluster": {
+    "cid": 135,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 31.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Anthropic unveils hundreds of potential biological AI discoveries",
+   "url": "https://www.bbc.co.uk/news/articles/cq8e00j065nro?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797563864,
+   "excerpt": "The tech giant is offering scientists up to $100m in grants to investigate its findings.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "3b0531c4c7747bb9",
+   "id": "f7c1dfa7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.93,
+   "cluster": {
+    "cid": 136,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 31.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries",
+   "url": "https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797551564,
+   "excerpt": "The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate \"last mile deliveries\" by Amazon and other companies. Amazon has been opposing the bill for weeks, with shipping labels, website banners, and push notifications claiming it will […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "7f807fdd9122252a",
+   "id": "707e7a95",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 31.31,
+   "cluster": {
+    "cid": 145,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 31.31,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "TikTok Hit With Record $2 Billion Fine for Addictive Design",
+   "url": "https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797513027,
+   "excerpt": "The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "f03026997e105602",
+   "id": "1401a9b7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.21,
+   "cluster": {
+    "cid": 21,
+    "size": 2,
+    "hosts": [
+     "nytimes.com",
+     "wired.com"
+    ]
+   },
+   "score": 31.21,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Crypto thefts soar past $9bn to new high, researchers say",
+   "url": "https://www.bbc.co.uk/news/articles/cr15ee24ll50o?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797560008,
+   "excerpt": "A large part was linked to an unprecedented $6.3bn heist on the Binance exchange.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "d82f695aedc55b97",
+   "id": "5d2ff40d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.2,
+   "cluster": {
+    "cid": 146,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 31.2,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[问与答] 年底被裁，还有希望找到工作吗",
+   "url": "https://www.v2ex.com/t/1265698#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797574033,
+   "excerpt": "",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "3b37b16de83fe4b4",
+   "id": "f5a95c3e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.98,
+   "cluster": {
+    "cid": 151,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.98,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[分享发现] 今天发现一段提示词，AI 嘲讽自己的，挺耐人寻味的。",
+   "url": "https://www.v2ex.com/t/1265697#reply1",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797573744,
+   "excerpt": "Based on everything you know about me, roast and don't hold back. Say it in Chinese slung just like this, but add way more Chinese swear words 把上面这段话发给你们 AI 看看，我反正是被骂爽了 可以分享一下",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "40eaf10c5f8f6159",
+   "id": "78f885d0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.93,
+   "cluster": {
+    "cid": 154,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "告别 Electron：开源 AI 编程工具 OpenCode 桌面版转投 Rust 技术栈，性能最高提升 100 倍",
+   "url": "https://www.ithome.com/1/043/988.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797572303,
+   "excerpt": "IT之家 12 月 18 日消息，开源 AI 编程工具 OpenCode 昨日（12 月 17 日）在 X 平台发布推文，宣布自 2.6.0 版本开始， 桌面端正式告别 Electron，转投 Rust 技术栈。 IT之家查询公开资料，OpenCode 桌面版最初使用 Tauri 当作 Web UI 和 CLI 的轻量封装，不过在今年 4 月 19 日宣布转用 Electron，在最新公告中宣布新版桌面应用基于开发团队自研的 Rust 框架 Rune 构建。 资源占用方面，Windows 平台下应用内存占用最低约 40MB，显存占用约 90MB。安装包体积最多缩减 40%，启动时也不再需要加载 Chromium，性能最高提升 100 倍。 内置浏览器改为可选组件。浏览器引擎已拆分为独立模块，用户可按需下载，体积约 134MB 至 186MB，不需要时也可以直接移除。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "5b97902f03248d20",
+   "id": "35c73e76",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.67,
+   "cluster": {
+    "cid": 159,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.67,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "特斯拉高管朱晓彤减持 32970 股，套现超 1200 万美元",
+   "url": "https://www.ithome.com/1/043/987.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797572221,
+   "excerpt": "IT之家 12 月 18 日消息，当地时间 12 月 16 日，特斯拉汽车业务高级副总裁朱晓彤向美国 SEC 提交 Form 4 高管持股变动披露文件。文件显示，其在 12 月 14 日完成一笔期权行权与股票卖出组合交易。 具体来看，朱晓彤于 12 月 14 日行使了 50,000 股非合格股票期权，行权价格为每股 143.61 美元。同日，其在公开市场分两笔卖出合计 32,970 股： 其中 19,970 股由个人直接卖出，加权均价约 363.70 美元； 另外 13,000 股通过其间接持有的英属维尔京群岛主体 Magical Blake Global Limited 卖出，加权均价约 366.15 美元。 两笔卖出交易的加权均价约 364.67 美元， 合计套现约 1,202.30 万美元 （IT之家注：现汇率约合 8,071 万元人民币） 。 交易完成后，朱晓彤直接持有的特斯拉普通股降至 34,599.75 股，并通过 Magical Blake Global Limited 间接持有 50,030 股。文件同时注明，本次交易不属于 10b5-1 预先安排交易计划。此次行权后，",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "a8bbc6daf249bd26",
+   "id": "90f4c37e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.65,
+   "cluster": {
+    "cid": 160,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.65,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "OpenAI reportedly delays smart speaker as it mulls potential business use",
+   "url": "https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797543945,
+   "excerpt": "OpenAI canceled plans to unveil the gadget this year.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "470b249c86fcfb72",
+   "id": "89c11937",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.94,
+   "cluster": {
+    "cid": 193,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 29.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Enforcing causally-ordered message delivery on the sender’s side",
+   "url": "https://decomposition.al/blog/2023/01/18/enforcing-causally-ordered-message-delivery-on-the-senders-side/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797551992,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "decomposition.al",
+   "fp": "06bbc8403804b6b4",
+   "id": "74fd302c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.77,
+   "cluster": {
+    "cid": 197,
+    "size": 1,
+    "hosts": [
+     "decomposition.al"
+    ]
+   },
+   "score": 29.77,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: My Wealth – Multi-Currency Net Worth and Portfolio Tracker",
+   "url": "https://ipulseai.com/my-wealth",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797572175,
+   "excerpt": "Article URL: https://ipulseai.com/my-wealth Comments URL: https://news.ycombinator.com/item?id=50947394 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "ipulseai.com",
+   "fp": "064465a3f96e1e72",
+   "id": "6513f355",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.66,
+   "cluster": {
+    "cid": 204,
+    "size": 1,
+    "hosts": [
+     "ipulseai.com"
+    ]
+   },
+   "score": 29.66,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "GitHub Blog",
+   "title": "How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day",
+   "url": "https://blog.github.com/ai-and-ml/how-github-copilot-fusion-picks-a-model-and-other-questions-from-github-copilot-day/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797550450,
+   "excerpt": "Get answers to your top questions from GitHub Copilot Day, from how Copilot Fusion picks models to fine-tuning code reviews, building automations, and keeping AI costs predictable. The post How GitHub Copilot Fusion picks a model, and other questions from GitHub Copilot Day appeared first on The GitHub Blog .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blog.github.com",
+   "fp": "35d30cd4252bb6f2",
+   "id": "9330d18b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.51,
+   "cluster": {
+    "cid": 211,
+    "size": 1,
+    "hosts": [
+     "blog.github.com"
+    ]
+   },
+   "score": 29.51,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: A zero-allocation reverse proxy and load balancer in Zig",
+   "url": "https://zoxy.io/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797571222,
+   "excerpt": "Article URL: https://zoxy.io/ Comments URL: https://news.ycombinator.com/item?id=50947304 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "zoxy.io",
+   "fp": "f2f15438a9255907",
+   "id": "c26d3caf",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.5,
+   "cluster": {
+    "cid": 212,
+    "size": 1,
+    "hosts": [
+     "zoxy.io"
+    ]
+   },
+   "score": 29.5,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Celebrate the holidays with this nanoscale Christmas tree",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797540674,
+   "excerpt": "The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "d78c24b33dd41a95",
+   "id": "1defe566",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.39,
+   "cluster": {
+    "cid": 217,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 29.39,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "The Gear That’s Helping Me Become a Minimalist Traveler",
+   "url": "https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797549488,
+   "excerpt": "I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "2721020979b8d3c7",
+   "id": "922ef1e6",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.35,
+   "cluster": {
+    "cid": 220,
+    "size": 1,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 29.35,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Intel Xe3 Graphics On Linux See Up To +12.6% Performance From One Line Of Code",
+   "url": "https://www.phoronix.com/news/Intel-Xe3-Subgroup-32",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797559006,
+   "excerpt": "For those on Intel Xe3 graphics with Panther Lake or Wildcat Lake as well as affecting Intel graphics hardware moving forward like Xe3P, altering what amounts to a single line of code is showing some nice performance gains for Intel Linux gaming...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "ea91a77d8f0d2033",
+   "id": "25b12ea1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.29,
+   "cluster": {
+    "cid": 222,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 29.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death?",
+   "url": "https://nautil.us/are-heavy-metal-drummers-really-at-a-greater-risk-of-untimely-death-1287718/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797548400,
+   "excerpt": "Science refutes what Spinal Tap might suggest The post Are Heavy Metal Drummers Really at a Greater Risk of Untimely Death? appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "3978df2393ffe02f",
+   "id": "754fb392",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.17,
+   "cluster": {
+    "cid": 228,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 29.17,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "2026 年度单词：AI 时代，我们更需要「能动性」",
+   "url": "https://www.ifanr.com/1701933?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797563230,
+   "excerpt": "Use agents. Have agency. #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "29d4b70bd706fc92",
+   "id": "e878fb38",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.1,
+   "cluster": {
+    "cid": 231,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 29.1,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "页问 Tabbit 深度体验：好看的皮囊，实用的全能 AI 工作台",
+   "url": "https://www.ifanr.com/1702137?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797562811,
+   "excerpt": "一个既懂你审美，又懂你需求的 AI 工作台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "d8988eb699fc546e",
+   "id": "8b875989",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.04,
+   "cluster": {
+    "cid": 232,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 29.04,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "血糖监测手环走红健康人群 科学家担忧据此“控糖”反而吃得更不健康",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591326.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797574126,
+   "excerpt": "随着越来越多没有糖尿病的人开始使用连续血糖监测仪（CGM），营养专家开始质疑：这些读数是否真的能可靠地指导健康饮食。对许多想吃得更加健康的人来说，最困难的部分之一，是判断自己做出的改变是否真的有效。比如，你把平时的早餐换成别的食物，发现血糖比前一天升得更少，很容易就此认为自己做了一个更健康的选择。但即便你两天早上吃的是完全相同的早餐，血糖升幅也可能不一样。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "d834da291d523984",
+   "id": "04d90d41",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.0,
+   "cluster": {
+    "cid": 234,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 29.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "微小分子改造让mRNA癌症疫苗更精准 动物实验显示可延缓乳腺肿瘤生长",
+   "url": "https://www.cnbeta.com.tw/articles/science/1591324.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797573975,
+   "excerpt": "日本九州大学的研究团队近日开发出一种新方法，能让实验性mRNA癌症疫苗更有效地瞄准关键免疫细胞。研究人员在携带mRNA的脂质纳米颗粒上添加了一种合成糖，并在小鼠身上测试了这种新配方。结果显示，当小鼠随后被植入三阴性乳腺癌细胞时，接种新疫苗的小鼠肿瘤生长更慢、存活时间更长，表现优于接受对照配方的小鼠。相关研究已发表在《Advanced Science》期刊上。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "0d753a493010765c",
+   "id": "22048acb",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.97,
+   "cluster": {
+    "cid": 237,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.97,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "Go 1.28 构建速度将提升 20%",
+   "url": "https://www.oschina.net/news/504386/golang-1-28-release-notes",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797567054,
+   "excerpt": "Go 1.28 近日公开了发布说明，里面出现了一句在以往版本中不会出现的话：make Go faster, leaner, safer, and easier to use for humans and agents alike。最后那个词是 agents。 一个语音编译器团队在发布公告里把 AI agent 列为用户之一，这个定位本身就说明了点什么。 先说最实际的：构建快了 20%，object 文件小了 ...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "29abafec4e339f46",
+   "id": "05315b52",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.81,
+   "cluster": {
+    "cid": 245,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 28.81,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Will GLP-1s Help Reduce Emissions?",
+   "url": "https://nautil.us/will-glp-1s-help-reduce-emissions-1287715/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797544800,
+   "excerpt": "A new study finds mixed results The post Will GLP-1s Help Reduce Emissions? appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "8397225bda02b94d",
+   "id": "60018312",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.58,
+   "cluster": {
+    "cid": 260,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 28.58,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "2026 年，还在用 CMS 建站的开发者有多少拥抱 AI？",
+   "url": "https://www.oschina.net/news/504383/survey-finds-92-of-web-developers-now-use-ai",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797562800,
+   "excerpt": "State of CMS 2026 是一份关于建站工具的调查，组织者是挪威的网页设计师 Bernt Roalkvam。调查问卷于 11 月 2 日上线，截至 12 月 2 日结束，任何人只要在建站、维护站点都能填。最后收到 291 份回答。数据已经以 CC BY 4.0 发布，原始 CSV 和 JSON 放在 GitHub 上。 先把这份调查样本的分布情况说清楚，因为它决定了下...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "577554e78fbba228",
+   "id": "39c55b47",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.14,
+   "cluster": {
+    "cid": 271,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 28.14,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "MIT Tech Review",
+   "title": "Longevity seekers are usually the bad guys. One couple wants to flip the script.",
+   "url": "https://www.technologyreview.com/2026/12/17/1153912/longevity-seekers-bad-guys-flip-the-script/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797532217,
+   "excerpt": "Poor Demi Moore. Or, rather, her middle-aged character in The Substance, who went to desperate, gruesome lengths to recapture the beauty and vitality of her youth. The lead characters of Death Becomes Her met an equally awful fate. So did more evidently evil longevity seekers like Harry Potter’s Voldemort. If you think about it, pretty…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "technologyreview.com",
+   "fp": "cc537a80623bcf0a",
+   "id": "661040b5",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.03,
+   "cluster": {
+    "cid": 274,
+    "size": 1,
+    "hosts": [
+     "technologyreview.com"
+    ]
+   },
+   "score": 28.03,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Systemd v263 released",
+   "url": "https://lwn.net/Articles/1114741/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797522814,
+   "excerpt": "Systemd v263 has been released. Noteworthy new features include the addition of a pseudo-TTY broker, ability to restrict display of boot menu items using UKI profiles with systemd-boot , new metrics providers for systemd-report , and much more. The release also includes a large number of feature removals and incompatible changes, as well as the announcement that inotify-backed device watch support will be removed in a future release. See the release notes for the full list of changes.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "58ce45566b43169c",
+   "id": "92be17e2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.86,
+   "cluster": {
+    "cid": 279,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 27.86,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "[$] The trouble with FUSE mounts in user namespaces",
+   "url": "https://lwn.net/Articles/1112005/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797521250,
+   "excerpt": "Many security vulnerabilities are the result of race conditions, usually stemming from incompletely controlled concurrent access to resources. Exploiting race conditions can be difficult, requiring the creation of multiple events, in the correct order, within a tight time window. Life gets easier for attackers, though, if that time window can be widened. Over the years, various kernel features have proved to be useful for attackers in this way, leading to efforts to lock them down. Most recently",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "35ec7e63609342d8",
+   "id": "b6bbb8cc",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.62,
+   "cluster": {
+    "cid": 284,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 27.62,
+   "tier": "summary"
+  }
+ ]
+}
