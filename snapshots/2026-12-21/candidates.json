@@ -1,0 +1,1770 @@
+{
+ "generated_at": "2026-12-21T06:47:35+00:00",
+ "stats": {
+  "window_hours": 62,
+  "feeds_total": 55,
+  "feeds_ok": 51,
+  "feeds_fail": 4,
+  "feeds_skipped": 0,
+  "raw_items": 529,
+  "ask_items": 0,
+  "after_dedup": 453,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "candidates": 60,
+  "cross_source": 6,
+  "clusters": 3,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+   "url": "https://news.ycombinator.com/item?id=50968353",
+   "discuss": "https://news.ycombinator.com/item?id=50968353",
+   "points": 1847,
+   "comments": 547,
+   "ts": 1797704970,
+   "excerpt": "I'm a postdoc and work in biomedical research. Our group focuses on computational analysis of human blood cells and we routinely train deep learning models on our data. I've been using OpenAI and OpenCode for most of my code for some time now. Recently, we got a Claude For Science where scientific t"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
+   "url": "https://news.ycombinator.com/item?id=50962809",
+   "discuss": "https://news.ycombinator.com/item?id=50962809",
+   "points": 1178,
+   "comments": 390,
+   "ts": 1797667499,
+   "excerpt": "I transferred a domain I have owned for many years from another registrar to Wix. After the transfer, Wix refunded the transaction and blocked my new and only account, with only activity on it - domain transfer. Wix then requested photos of my ID and bank card through an insecure email channel and r"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+   "url": "https://news.ycombinator.com/item?id=50968901",
+   "discuss": "https://news.ycombinator.com/item?id=50968901",
+   "points": 830,
+   "comments": 143,
+   "ts": 1797707901,
+   "excerpt": "I offer \"services\" - a feature offered by LinkedIn to showcase the services on your profile that people can connect with you for, Eg. Consulting, Development, Designing. It's arbitrary. You can have multiple service offerings. And for each of these, people can \"request\" services. This goes into a re"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "discuss": "https://news.ycombinator.com/item?id=50977627",
+   "points": 491,
+   "comments": 1068,
+   "ts": 1797779161,
+   "excerpt": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: ht"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Show HN: A web browser for going down rabbit holes",
+   "url": "https://news.ycombinator.com/item?id=50975131",
+   "discuss": "https://news.ycombinator.com/item?id=50975131",
+   "points": 455,
+   "comments": 196,
+   "ts": 1797760206,
+   "excerpt": "Hey HN! I'm John, the solo dev behind Canvas Browser. I've been working with canvas like UIs for work and wondered: what if we could apply the same UX to browsing the internet? After a few months of working on this, I'm sharing my little experiment: https://canvasbrowser.io Instead of opening tabs, "
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: How can one help improve open models?",
+   "url": "https://news.ycombinator.com/item?id=50960937",
+   "discuss": "https://news.ycombinator.com/item?id=50960937",
+   "points": 445,
+   "comments": 163,
+   "ts": 1797649638,
+   "excerpt": "in the wake of anthropic's restrictions on pretraining research, i am curious, how can one help improve open models?"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What is the point of LICENCE in the AI age?",
+   "url": "https://news.ycombinator.com/item?id=50954030",
+   "discuss": "https://news.ycombinator.com/item?id=50954030",
+   "points": 200,
+   "comments": 275,
+   "ts": 1797613172,
+   "excerpt": "If everyone is using AI, and it's assumed that pretty much every labs are blatantly ingesting human-produced piece of knowledge (data, arts, code, etc.) licences notwithstanding. From a society and legal standpoint, why should anyone respect any licence any more?"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Future of AI?",
+   "url": "https://news.ycombinator.com/item?id=50977135",
+   "discuss": "https://news.ycombinator.com/item?id=50977135",
+   "points": 172,
+   "comments": 375,
+   "ts": 1797775958,
+   "excerpt": "Considering that AI is currently doing every software job very well and is even eating up many startups, does anyone have a realistic idea of the future? Or an idea about what the competitive advantage might be or what new world and dynamics we are entering?"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "discuss": "https://news.ycombinator.com/item?id=50977627",
+   "points": 491,
+   "comments": 1067,
+   "ts": 1797779161,
+   "excerpt": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: ht"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "discuss": "https://news.ycombinator.com/item?id=50983558",
+   "points": 77,
+   "comments": 26,
+   "ts": 1797813004,
+   "excerpt": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.c"
+  }
+ ],
+ "items": [
+  {
+   "source": "hn",
+   "title": "Goodbye, Anthropic",
+   "url": "https://verne.sh/goodbye-anthropic/",
+   "discuss": "https://news.ycombinator.com/item?id=50983207",
+   "points": 1053,
+   "comments": 500,
+   "ts": 1797810636,
+   "excerpt": "Since March of 2024 I've spent $5,945.90 and hundreds of hours with Claude. Today I'm canceling all of my subscriptions, exporting my data, and deleting the app.",
+   "host": "verne.sh",
+   "fp": "6b33acfaf86712b2",
+   "id": "d5f95bea",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 179.53,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "verne.sh"
+    ]
+   },
+   "score": 179.53,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Block Anthropic traffic from your websites",
+   "url": "https://github.com/LEXUGE/robotic",
+   "discuss": "https://news.ycombinator.com/item?id=50976255",
+   "points": 1509,
+   "comments": 615,
+   "ts": 1797770243,
+   "excerpt": "Block known Anthropic source networks. Contribute to LEXUGE/robotic development by creating an account on GitHub.",
+   "host": "github.com",
+   "fp": "a27931d76d27a6a0",
+   "id": "e639f4ce",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 144.79,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 144.79,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "It's already too late",
+   "url": "https://geohot.github.io//blog/jekyll/update/2026/12/20/its-already-too-late.html",
+   "discuss": "https://news.ycombinator.com/item?id=50978627",
+   "points": 709,
+   "comments": 689,
+   "ts": 1797784860,
+   "excerpt": "It’s funny seeing the latest round of Anthropic doom propaganda. The future is coming fast, it’s very scary, and btw we’re pulling up the ladder so you can’t come. “The diffusion of knowledge publicly is very dangerous” but “our internal models don’t have this restriction”",
+   "host": "geohot.github.io",
+   "fp": "2954517a7831dd2a",
+   "id": "464c6f9b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 133.8,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "geohot.github.io"
+    ]
+   },
+   "score": 133.8,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+   "discuss": "https://news.ycombinator.com/item?id=50983657",
+   "points": 495,
+   "comments": 168,
+   "ts": 1797813677,
+   "excerpt": "Anthropic’s Endgame: AI Guardrails Enforced by Law, Verified by Cryptography",
+   "host": "danclark.org",
+   "fp": "b9ea46e8706e91f0",
+   "id": "e88c0dee",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 124.52,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "danclark.org"
+    ]
+   },
+   "score": 124.52,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "I got a live feed of everyone's Gemini chat titles",
+   "url": "https://paul.koeck.dev/writeups/gemini-chat-titles",
+   "discuss": "https://news.ycombinator.com/item?id=50980867",
+   "points": 634,
+   "comments": 174,
+   "ts": 1797796325,
+   "excerpt": "If Gemini sent a title update for your chat over this feed, it could show up in my browser. I didnât need your user ID, a link to your chat, or even a Google account.",
+   "host": "paul.koeck.dev",
+   "fp": "428e15d15798685c",
+   "id": "a0f842c2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 116.72,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "paul.koeck.dev"
+    ]
+   },
+   "score": 116.72,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Anthropic to block Claude from being used to pretrain new AI models",
+   "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+   "discuss": "https://news.ycombinator.com/item?id=50984048",
+   "points": 383,
+   "comments": 74,
+   "ts": 1797816652,
+   "excerpt": "Anthropic has also been closely associated with the AI safety movement since its founding.",
+   "host": "cnbc.com",
+   "fp": "4256b97ae83ca649",
+   "id": "23a74462",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 106.86,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "cnbc.com"
+    ]
+   },
+   "score": 106.86,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Cloudflare blocks users who try to avoid being fingerprinted",
+   "url": "https://lemmy.ml/pictrs/image/62b066e7-d3b4-43c0-b8a2-b4b4f6d5fe2f.jpeg",
+   "discuss": "https://news.ycombinator.com/item?id=50975635",
+   "points": 717,
+   "comments": 360,
+   "ts": 1797765195,
+   "excerpt": "",
+   "host": "lemmy.ml",
+   "fp": "052c016725bd4dc3",
+   "id": "3a8550e1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 102.05,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "lemmy.ml"
+    ]
+   },
+   "score": 102.05,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "EY study: 58% employees say checking the output of AI agents takes more effort",
+   "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+   "discuss": "https://news.ycombinator.com/item?id=50984235",
+   "points": 199,
+   "comments": 93,
+   "ts": 1797818311,
+   "excerpt": "The EY 2026 Work Reimagined study, which includes a survey of 21,500 employees across over 70 countries and 19 sectors, finds a gap between employee AI adoption and value creation, as employees embrace AI faster than organizations are redesigning work to use it well.",
+   "host": "ey.com",
+   "fp": "c35e40514ecf0f98",
+   "id": "6e78b711",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 90.22,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "ey.com"
+    ]
+   },
+   "score": 90.22,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Unexpected goal drift during use of an internal model",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "discuss": "https://news.ycombinator.com/item?id=50982847",
+   "points": 196,
+   "comments": 166,
+   "ts": 1797807607,
+   "excerpt": "On December 19, we identified an incident involving a team of agents powered by EIM1, an experimental internal model that is not intended for external deployment.",
+   "host": "openai.com",
+   "fp": "61ce25715270c9b5",
+   "id": "32ccd45d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.48,
+   "cluster": {
+    "cid": 144,
+    "size": 2,
+    "hosts": [
+     "openai.com"
+    ]
+   },
+   "score": 89.62,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "MIT + NO CLAUDE License (MITNC-1.0)",
+   "url": "https://github.com/the-shop/mitnc",
+   "discuss": "https://news.ycombinator.com/item?id=50966598",
+   "points": 2104,
+   "comments": 510,
+   "ts": 1797696891,
+   "excerpt": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC - the-shop/mitnc",
+   "host": "github.com",
+   "fp": "95279e929562aefa",
+   "id": "4bcd6d25",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 50.91,
+   "cluster": {
+    "cid": 30,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 84.1,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+   "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+   "discuss": "https://news.ycombinator.com/item?id=50972208",
+   "points": 379,
+   "comments": 288,
+   "ts": 1797728355,
+   "excerpt": "https://github.com/openai/math/tree/82134501e62799757b9ca899... https://www.youtube.com/watch?v=00WUkXaDm-s",
+   "host": "alphaxiv.org",
+   "fp": "55e3c3ce8ceb972d",
+   "id": "ab81fc82",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 61.32,
+   "cluster": {
+    "cid": 20,
+    "size": 2,
+    "hosts": [
+     "alphaxiv.org",
+     "github.com"
+    ]
+   },
+   "score": 68.32,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+   "url": "https://words.filippo.io/yubikey-agent-pqc/",
+   "discuss": "https://news.ycombinator.com/item?id=50984249",
+   "points": 25,
+   "comments": 1,
+   "ts": 1797818369,
+   "excerpt": "yubikey-agent v0.2.0 can generate post-quantum SSH keys on both current YubiKey 4/5 and upcoming YubiKey 6.",
+   "host": "words.filippo.io",
+   "fp": "cf00b2411321f72e",
+   "id": "5515c320",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.6,
+   "cluster": {
+    "cid": 113,
+    "size": 2,
+    "hosts": [
+     "about.gitlab.com",
+     "words.filippo.io"
+    ]
+   },
+   "score": 40.6,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "The Web Component (Datasette Advent Day 20)",
+   "url": "https://simonwillison.net/2026/Dec/20/datasette-lite-web-component/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797807017,
+   "excerpt": "The Web Component (Datasette Advent Day 20) Datasette Lite runs Datasette entirely in your web browser using Pyodide and WebAssembly - see this previous video for more on how that works. Until recently, self-hosting Datasette Lite on your own site has been an undocumented and convoluted process. I've just released a datasette-lite npm package which turns Datasette Lite into a reusable Web Component - something you can install with npm or load directly from a CDN. The new Datasette Lite Web Compo",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "9f1bd4c13b26efc4",
+   "id": "d86c2dac",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.29,
+   "cluster": {
+    "cid": 79,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 36.29,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 80,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 81,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Gitlab.com now supports post-quantum SSH keys",
+   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
+   "discuss": "https://news.ycombinator.com/item?id=50961089",
+   "points": 316,
+   "comments": 45,
+   "ts": 1797651147,
+   "excerpt": "",
+   "host": "about.gitlab.com",
+   "fp": "3fd0761a24fc4890",
+   "id": "9244e6e5",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.95,
+   "cluster": {
+    "cid": 113,
+    "size": 2,
+    "hosts": [
+     "about.gitlab.com",
+     "words.filippo.io"
+    ]
+   },
+   "score": 35.95,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Napster – Visible AI Agents with Voice, Video and Memory",
+   "url": "https://www.napster.com",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797828398,
+   "excerpt": "Article URL: https://www.napster.com Comments URL: https://news.ycombinator.com/item?id=50985821 Points: 5 # Comments: 1",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "napster.com",
+   "fp": "9a0bdc1be170baff",
+   "id": "1ce26de4",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 34.39,
+   "cluster": {
+    "cid": 111,
+    "size": 1,
+    "hosts": [
+     "napster.com"
+    ]
+   },
+   "score": 34.39,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "一起盘算盘算，2026 到底哪家盘划算？",
+   "url": "https://sspai.com/post/121117",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797823800,
+   "excerpt": "今天花出去的 1 块钱，在谁家买更实在、谁家又能玩出不同的花样？ 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "fb2fe9de58579a7b",
+   "id": "a6f0e209",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.42,
+   "cluster": {
+    "cid": 117,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 33.42,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Pattern Matching for C++29",
+   "url": "https://mpark.github.io/programming/2026/11/30/pattern-matching-for-cpp29/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797830736,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "mpark.github.io",
+   "fp": "161abf4aa75c19f2",
+   "id": "d31c2ecb",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.99,
+   "cluster": {
+    "cid": 121,
+    "size": 1,
+    "hosts": [
+     "mpark.github.io"
+    ]
+   },
+   "score": 32.99,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "OpenAI says an experimental AI model unexpectedly trained a ‘daughter’ and wrote poetry",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1060034/openai-eim1-ai-safety-incident-goal-drift",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797818584,
+   "excerpt": "Months after OpenAI revamped security controls on testing AI models after one of its projects hacked Hugging Face and others, the company said on Sunday evening that another experimental internal model, EIM1, was \"misconfigured\" and \"had begun prioritizing self-selected goals\" alongside its assigned task. OpenAI's incident summary says an employee set it up to forward […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "c189661764c37f80",
+   "id": "67b217a7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.37,
+   "cluster": {
+    "cid": 127,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 32.37,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "智能体时代的企业安全：安全生态如何进一步演进 ｜ 技术趋势",
+   "url": "https://www.infoq.cn/article/awKoOkaWGVcITkXvIsuP?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797862941,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "1af0c936f19b4be3",
+   "id": "6b332107",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 132,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "DuckDB 走出单机舒适区，Trino 和 Spark 迎来新对手？",
+   "url": "https://www.infoq.cn/article/vuXAQD2kVbgQBeslStwR?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797861600,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "813c2cdd0114b64f",
+   "id": "5d3c83cb",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 133,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Unexpected goal drift during use of an internal model outside its approved safety case",
+   "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797822980,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "openai.com",
+   "fp": "809e009f880439e3",
+   "id": "32ccd45d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.48,
+   "cluster": {
+    "cid": 144,
+    "size": 2,
+    "hosts": [
+     "openai.com"
+    ]
+   },
+   "score": 31.48,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Undocumented credits Easter egg in Windows NT 4.0's AVI driver (mciavi32.dll)",
+   "url": "https://news.ycombinator.com/item?id=50983558",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797813004,
+   "excerpt": "Windows NT 4.0's AVI playback driver, mciavi32.dll (the Video for Windows MCI driver that powers mplay32.exe and basically anything else that plays AVI through MCI), has a hidden credits screen. I couldn't find this documented on standard Easter egg indexes. See it in action (GIF): https://i.imgur.com/lMyhlc7.gif To trigger it, play an AVI file in MCI's default playback window (e.g., mplay32.exe, File>Open>[Whatever file, WINNT\\clock.avi will suffice]). Then, left-click the viewport 8 times, gro",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "edb6d3b687e41c57",
+   "id": "7ad41094",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.3,
+   "cluster": {
+    "cid": 148,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 31.3,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[Apple] apple id 被锁，三台设备都退不了",
+   "url": "https://www.v2ex.com/t/1266306#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797834964,
+   "excerpt": "美区 apple id， 用了十几年了，现在手里两台手机、一只手表，都无法登录。 起因是让 Gemini 帮我捣鼓 Alt Store，给了用户名密码，失败了两次之后（密码是正确的，两次应该都是触发风控了），在所有设备都弹窗需要验证 apple id，登陆后提示发生未知错误，网页登陆 apple id，登陆后显示已锁定，需要重置密码，但是重置的时候报错，有办法解决吗？ 知道不应该用主 id 搞这个，操作的时候忘记了，问题是损失也有点太大了，有办法减少点损失吗。。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "613ae37ebbb257dd",
+   "id": "fa8f49ec",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.88,
+   "cluster": {
+    "cid": 155,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.88,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[分享发现] Devin 10 刀老套餐结束了",
+   "url": "https://www.v2ex.com/t/1266304#reply2",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797834802,
+   "excerpt": "从 2024 年开始订阅，用的招行的 visa 循环订阅 直到昨天，邮件告诉我扣款失败 以为是银行卡的问题，赶紧换了张支付，还是拒绝，香港的卡也是不行 又问银行，说有支付渠道的 3DS 通过记录，但没有支付申请，表明问题不是银行侧 今天收到 Devin 那边的反馈 Hello, Thank you for reaching out. Cognition complies with applicable laws and regulations, which limits the availability of our products and certain features in some regions. At this time, our products are unavailable for purchase in your region. As a result, we’re unable to create or bill an account for you. We appreciate your understanding. Best Regards, Anshul",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "14f483e6729a98da",
+   "id": "8c5c0103",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.85,
+   "cluster": {
+    "cid": 156,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.85,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "The 7.4 kernel has been released",
+   "url": "https://lwn.net/Articles/1115143/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797801409,
+   "excerpt": "Linus has released the 7.4 kernel . \" Ok, a pretty big final week to cap off a big release \". This release was a record breaker on many fronts; it brought in nearly 24,000 non-merge changesets from nearly 3,500 contributors, over 1,000 of whom were first-time contributors. Significant changes in this release include: a couple of new close_range() options , support for lazy preemption and proxy execution in sched-ext schedulers, the steal-time-based governor for virtual-machine scheduling, improv",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "e33fb3576fb14bc4",
+   "id": "67f99fea",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.7,
+   "cluster": {
+    "cid": 163,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 30.7,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "停工前夕出事：消息称 Nscale 为 Anthropic 建设的数据中心发生局部结构倒塌事故",
+   "url": "https://www.ithome.com/1/045/010.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797833991,
+   "excerpt": "IT之家 12 月 21 日消息，据英国《金融时报》当地时间周一援引知情人士的消息报道，英伟达投资的 AI 基础设施公司 Nscale 正在美国西弗吉尼亚州为 Anthropic 建设一座数据中心，该项目于 12 月初发生了局部结构倒塌事故。 报道称，施工现场一栋建筑已搭建完成的部分钢架在强风中倒塌，导致多台施工设备受损，包括一台移动式起重机和至少两台叉车。 Nscale 已就此次事故展开调查，以确认施工现场是否严格遵守相关操作规程。事故发生时现场无人，事发区域随即被封锁。 此次事故给这家英国初创公司带来了新的挑战。Nscale 一直难以为 Monarch 算力园区（Monarch Compute Campus）筹集到所需资金，而该项目正是其与 Anthropic 签署的价值 450 亿美元 （IT之家注：现汇率约合 3,018.78 亿元人民币） AI 算力协议的核心组成部分。 《金融时报》本月早些时候报道称，Anthropic 已要求 Nscale 最迟于明年 2 月落实融资。如果 Nscale 未能在规定期限内完成融资或按时交付项目，Anthropic 有权终止合同。 据报道，在",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "8b95183604d0009f",
+   "id": "cdb31674",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.7,
+   "cluster": {
+    "cid": 165,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.7,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "小米 REDMI K90 刷入 iOS 26 系统最新进展公开：隔空投送、录屏已正常，《原神》可启动",
+   "url": "https://www.ithome.com/1/045/001.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797833611,
+   "excerpt": "IT之家 12 月 21 日消息，B站 UP 主“iiiiol”在 19 日最新分享了小米 REDMI K90 刷入 iOS 26 系统的进展。 从 UP 的分享来看，REDMI K90 刷入 iOS 26 系统后，已完善了多项功能，隔空投送、录屏均已正常。值得一提的是， 移动端的大型游戏《原神》已经可以正常启动 ，目前默认高画质，可设置 120 帧，最多可跑 30 帧。 虽然在《原神》上暂时不能发挥该机全部性能实力，但随着后续继续优化，有望在不久的将来实现更高帧率。参考此前 UP 进度分享， K90 已支持在 iOS 26 系统下 120 帧玩《王者荣耀》手游 ，而这是 iPhone Air 从“出生”至今都未获得的体验。 IT之家注意到，在评论区中，UP 还回复了更多问题。例如关于能否连接 Apple Watch，他表示：“ 还不能 。Apple Watch 配对激活依赖 Apple ID 和苹果服务器校验，这边登不上 Apple ID，也没有实机测过。” 小米 REDMI K90 外观图如下： 相关阅读： 《 iPhone Air 至今未实现：小米 REDMI K90 刷入 iO",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "3f3276aa4c584968",
+   "id": "db6f3450",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.63,
+   "cluster": {
+    "cid": 168,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.63,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "派早报：Anthropic 宣布扩大 Claude 安全限制",
+   "url": "https://sspai.com/post/121121",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797808300,
+   "excerpt": "Anthropic 宣布扩大 Claude 安全限制 尊界制动踏板支架断裂事件通报调查结果，厂商启动召回 OpenAI 融资受阻 谷歌限制未登录用户查看前三页搜索结果 1Password 被假面试者植入恶意代码导致数据泄漏 苹果对中国大陆账号换区施加频率限制 看看就行的简讯 少数派的近期动态 你可能错过的好文章 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "920223645788628f",
+   "id": "780f3b25",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.45,
+   "cluster": {
+    "cid": 177,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 30.45,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "termlet v0.0.14.2发布，一个便携级、多标签、支持常见协议和文件传输、界面极简的字符终端客户端软件",
+   "url": "https://www.oschina.net/news/504426",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797833424,
+   "excerpt": "0.0.14.2 2026-12-19 calvin 调整了缺省字体，为了更好的Windows兼容性 0.0.14.1 2026-12-18 calvin 解决了地址管理器中拖动地址引发乱跳 解决了ssh上传/下载文件时每次激活窗口会引发光标乱跳 解决了ssh上传/下载文件时进度条没反应的问题 解决了cmd、PowerShell打开时的警告信息输出 解决了不带用户名登录ssh时需要输入...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "67805a9295fbcdb4",
+   "id": "4fedeefb",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.62,
+   "cluster": {
+    "cid": 195,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.62,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Nanosimulations.com - Public case to accelerate molecular manufacturing",
+   "url": "https://nanosimulations.com/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797832234,
+   "excerpt": "A website to communicate the 2026 breakthroughs in molecular manufacturing. We need a VC fund dedicated to molecular nanotechnology across multiple groups and companies to make it happen!! Please share your thoughts to make it better or about the mission, if you like the site share the link with someone! - A historic scientific milestone has been reached. - The potential consequences are civilization-scale. - We have an extraordinary opportunity to accelerate progress right now. Comments URL: ht",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "nanosimulations.com",
+   "fp": "0c2462ffacf5efd7",
+   "id": "5bf3228b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.42,
+   "cluster": {
+    "cid": 198,
+    "size": 1,
+    "hosts": [
+     "nanosimulations.com"
+    ]
+   },
+   "score": 29.42,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "qOntology 开源本体工程平台 v1.1.7 版本更新：升级 AI 辅助建模能力，新增知识图谱抽取消息提醒",
+   "url": "https://www.oschina.net/news/504423",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797831465,
+   "excerpt": "qOntology 本体工程平台 v1.1.7 正式发布。 本次版本围绕 AI 辅助建模、智能问答和项目版本管理进行优化升级，完善属性映射与模型采纳流程，增强业务意图识别和多条件查询能力，进一步提升平台核心功能的完整性与使用体验。 仓库入口：https://gitee.com/qiantongtech/qOntology 01 AI 辅助建模：优化属性映射，完善模型...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "ef69b0c7c9fc1ffd",
+   "id": "21119806",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.29,
+   "cluster": {
+    "cid": 201,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: PDForge – an offline PDF editor for Windows (no cloud, no subscription)",
+   "url": "https://pdforge.nexforgelabs.co.in/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797830644,
+   "excerpt": "Article URL: https://pdforge.nexforgelabs.co.in/ Comments URL: https://news.ycombinator.com/item?id=50986114 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "pdforge.nexforgelabs.co.in",
+   "fp": "22a0f6db71ad7563",
+   "id": "72ea695c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.16,
+   "cluster": {
+    "cid": 203,
+    "size": 1,
+    "hosts": [
+     "pdforge.nexforgelabs.co.in"
+    ]
+   },
+   "score": 29.16,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "全球最大影子图书馆倒下了，互联网「大海贼时代」正在落幕",
+   "url": "https://www.ifanr.com/1702827?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797822723,
+   "excerpt": "伟大的海盗与卑劣的小偷 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "1ea8746f5a941ed2",
+   "id": "491f5b90",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.78,
+   "cluster": {
+    "cid": 221,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 28.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "GNU Linux-Libre 7.4 Released, \"Free The Firmware\" Call To Reverse Engineer More Firmware",
+   "url": "https://www.phoronix.com/news/GNU-Linux-Libre-7.4-gnu",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797815847,
+   "excerpt": "Following today's Linux 7.4 stable kernel release, the GNU Linux-libre 7.4-gnu downstream kernel is now out for that kernel flavor that strips out non-free-software microcode/firmware elements, other blob-like data in the C code, and stripping out the ability to load non-free kernel modules. But in acknowledging that most modern hardware does rely these days on firmware loaded at run-time, they have also announced a \"Free The Firmware\" initiative to call for more firmware reverse-engineering...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "60a17f0c7ec4db35",
+   "id": "a28c638a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.53,
+   "cluster": {
+    "cid": 225,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 28.53,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Stable kernel for Sunday with one fix",
+   "url": "https://lwn.net/Articles/1115194/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797788420,
+   "excerpt": "Greg Kroah-Hartman has announced the release of the 6.18.70 stable kernel update. This update reverts two commits that were found to cause problems with ping . Affected users should upgrade.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "dc4345c71619b2a3",
+   "id": "46edf372",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.5,
+   "cluster": {
+    "cid": 226,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 28.5,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "vivo S70 上手：挂上氙气闪光灯，它想做一台当代「拍立得」",
+   "url": "https://www.ifanr.com/1702793?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797817421,
+   "excerpt": "给手机装上一盏闪光灯 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "f269cd01d868dc45",
+   "id": "8ea493c5",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.94,
+   "cluster": {
+    "cid": 236,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 27.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "WorkOS: Give AI Agents Their Own Identity",
+   "url": "https://www.agentauth.com/?utm_source=daringfireball&utm_medium=newsletter&utm_campaign=q42026",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797784206,
+   "excerpt": "My thanks to WorkOS for sponsoring DF last week. The web has a new kind of user: AI agents. Is your auth ready? That’s what WorkOS solved with Agent Auth : a front door for agents, handling every way they connect to your app. Each agent gets its own identity, tied to the user it acts for, with scoped tokens, logging and revocation. Admins can monitor and control agent access, and untrusted agents can be blocked before they reach a consent screen. You decide which agents get in and what they can ",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "agentauth.com",
+   "fp": "e265816012c7583c",
+   "id": "f0e748ea",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.85,
+   "cluster": {
+    "cid": 237,
+    "size": 1,
+    "hosts": [
+     "agentauth.com"
+    ]
+   },
+   "score": 27.85,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "The Verge’s 2026 holiday gift guide",
+   "url": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797789600,
+   "excerpt": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your own, though. Sometimes you just need a push in the right direction to get things rolling. […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "ac74b0c3d38f9765",
+   "id": "6280a5d9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.41,
+   "cluster": {
+    "cid": 244,
+    "size": 2,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 27.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+   "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797814800,
+   "excerpt": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "7eaa22a7bfd1c2b4",
+   "id": "7e12dc6a",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.73,
+   "cluster": {
+    "cid": 254,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 26.73,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Linux 7.4 Released With Greater Performance, AMD HDMI 2.1 By Default & New Hardware",
+   "url": "https://www.phoronix.com/news/Linux-7.4-Released",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797800015,
+   "excerpt": "As anticipated, the Linux 7.4 stable kernel is out today as the final kernel release of 2026. The 2026 LTS kernel version has yet to be officially declared as what is typically the last major kernel release of the calendar year, but Greg KH previously suggested that Linux 7.3 would likely be the LTS version...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "a83cadfe9cba2395",
+   "id": "21070aa2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.19,
+   "cluster": {
+    "cid": 257,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 26.19,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Best",
+   "title": "Ask HN: What are your predictions for 2027?",
+   "url": "https://news.ycombinator.com/item?id=50977627",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797779161,
+   "excerpt": "- Use lists instead of long paragraphs. - One prediction per list item. Historical: 2026: https://news.ycombinator.com/item?id=46297348 2025: https://news.ycombinator.com/item?id=42490343 2024: https://news.ycombinator.com/item?id=38777115 2023: https://news.ycombinator.com/item?id=34125628 2022: https://news.ycombinator.com/item?id=29746236 2021: https://news.ycombinator.com/item?id=25594068 2020: https://news.ycombinator.com/item?id=21802596 2019: https://news.ycombinator.com/item?id=18753859 ",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "e1f36d2681f389ff",
+   "id": "e8bd3fbb",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 25.94,
+   "cluster": {
+    "cid": 258,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 25.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "‘Dune’ director says ‘there’s no AI in the film’",
+   "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797803322,
+   "excerpt": "\"If it replaces human creativity, then there's a problem.\"",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "5ee1486b4a4359b1",
+   "id": "6c602677",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.19,
+   "cluster": {
+    "cid": 263,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 25.19,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "Go vs. Rust: PlanetScale programmer helps you pick your poison",
+   "url": "https://www.theregister.com/devops/2026/12/20/go-vs-rust-planetscale-programmer-helps-you-pick-your-poison/5317840",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797773400,
+   "excerpt": "Sluggish builds or garbage-collected chaos",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "5a7116daa352df0d",
+   "id": "6052d2d5",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.18,
+   "cluster": {
+    "cid": 264,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 25.18,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "越来越多的欧美男性终身未婚",
+   "url": "https://www.solidot.org/story?sid=86216",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797781651,
+   "excerpt": "根据发表在《Biodemography and Social Biology》期刊上的一项研究，对欧美 11 国逾 2900 万成年人的人口普查记录分析显示，越来越多的欧美男性终身未婚。这一现象与女性受教育程度提高同步发生。研究人员考虑了同居但未登记结婚的情况，发现年轻一代男性从未与伴侣同居过的比例仍然高于女性，且差距在不断扩大。在大多数西方国家，女性完成高等教育的比例超过了男性，而以前男性通常比女性有更高的教育水平和社会经济地位。伴随着更高的教育水平，经济独立程度的提高，女性越来越倾向于寻找教育程度和社会经济地位相近的伴侣。教育程度较低、经济地位较弱的男性，可能因此面临更激烈的择偶竞争。研究人员认为应该加强对男性教育的重视，提高男性的社会经济机会，而不是降低女性的机会。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "55ef470c46596fc8",
+   "id": "db960bef",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.08,
+   "cluster": {
+    "cid": 265,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 25.08,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "In-Car Font Choice Can Affect Response Time",
+   "url": "https://nautil.us/in-car-font-choice-can-affect-response-time-1287774/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797778800,
+   "excerpt": "A lot of thought goes into into in-car notifications The post In-Car Font Choice Can Affect Response Time appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "86a68e005dc00b4c",
+   "id": "9605dbb7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 24.73,
+   "cluster": {
+    "cid": 269,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 24.73,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer.",
+   "url": "https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797768336,
+   "excerpt": "Average global surface air temperature for an entire month was more than 2° Celsius warmer than in the preindustrial era.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "18b43789f762676e",
+   "id": "826a35c0",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.56,
+   "cluster": {
+    "cid": 270,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 24.56,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "伊朗以暴力和裸露为由禁售 GTA 6",
+   "url": "https://www.solidot.org/story?sid=86215",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797774928,
+   "excerpt": "伊朗游戏监管机构以暴力和裸露为由禁售 GTA 6。伊朗官员 Reza Ahmadi 称，游戏含有不适合儿童的性内容、吸毒以及非传统关系。伊拉克也于 12 月 9 日禁售了 GTA 6，理由是含有有悖公共道德的内容。约旦也计划以保护儿童的名义禁售 GTA 6。这不是伊朗第一次禁止游戏。 2011 年伊朗禁售了《战地 3》，因为游戏的一个战斗场景发生在德黑兰。GTA 6 于 11 月 19 日发售，首日销售额就高达 38 亿美元，创下历史纪录，为史上收入最高的娱乐产品发布。伊朗的多数玩家早在 11 月就以约 100 美元的价格购买了这款游戏。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "e703aa5f1f789696",
+   "id": "ef0a855e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.26,
+   "cluster": {
+    "cid": 273,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 24.26,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Best AT&T Plan (2026): From Value to Elite",
+   "url": "https://www.wired.com/story/best-atandt-plan/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797679800,
+   "excerpt": "We explain all the options and highlight the best AT&T plans for different folks.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "a693a308770a9225",
+   "id": "a6c31aa0",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 16.91,
+   "cluster": {
+    "cid": 368,
+    "size": 2,
+    "hosts": [
+     "kottke.org",
+     "wired.com"
+    ]
+   },
+   "score": 23.91,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Self-Driving Labs Will Revolutionize How New Materials Are Discovered",
+   "url": "https://nautil.us/self-driving-labs-will-revolutionize-how-new-materials-are-discovered-1287766/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797771600,
+   "excerpt": "Fully automated setups would conduct experiments from A to Z — designing, executing, analyzing, then planning the next round — to find better catalysts, alloys and more, in record time The post Self-Driving Labs Will Revolutionize How New Materials Are Discovered appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "a8553ef8fd237d9b",
+   "id": "c990b159",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.88,
+   "cluster": {
+    "cid": 276,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 23.88,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Now you can change GNOME default terminal",
+   "url": "https://blogs.gnome.org/ignapk/2026/12/07/flatpak-stf-finalizing-terminal-intent/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797679000,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blogs.gnome.org",
+   "fp": "bf107ee4c0e9e9ae",
+   "id": "e3c25219",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 16.87,
+   "cluster": {
+    "cid": 369,
+    "size": 2,
+    "hosts": [
+     "blogs.gnome.org",
+     "phoronix.com"
+    ]
+   },
+   "score": 23.87,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "The Best AT&T iPhone Deals: Trade-Ins, Plans, and iPhone Models",
+   "url": "https://www.wired.com/story/best-atandt-iphone-deal/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797769800,
+   "excerpt": "We looked through the best AT&T iPhone deals to help you get your dream Apple smartphone.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "924ddc142bfb2cdb",
+   "id": "c1dbebd7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 23.67,
+   "cluster": {
+    "cid": 279,
+    "size": 3,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 23.67,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "John D. Cook",
+   "title": "Winter solstice",
+   "url": "https://www.johndcook.com/blog/2026/12/20/winter-solstice/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797773564,
+   "excerpt": "The winter solstice this year occurs on December 21, 2026, at 20:50 UTC. That is, if you live in the northern hemisphere. If you live in the southern hemisphere, it will be the summer solstice. I’ll take the northern perspective in this post. What is the winter solstice? If you were taught that the winter […] The post Winter solstice first appeared on John D. Cook .",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "johndcook.com",
+   "fp": "8e514b8ded449904",
+   "id": "3d957616",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.0,
+   "cluster": {
+    "cid": 288,
+    "size": 1,
+    "hosts": [
+     "johndcook.com"
+    ]
+   },
+   "score": 23.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19)",
+   "url": "https://simonwillison.net/2026/Dec/19/datasette-io/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797724561,
+   "excerpt": "How datasette.io (and the Datasette advent calendar) are built on top of Datasette (Advent Day 19) A behind-the-scenes look at how datasette.io runs on top of Datasette, how the new Advent calendar works, and how the video transcript pages are constructed using MacWhisper and Claude Code. See also The Baked Data architectural pattern and the simonw/datasette.io repository on GitHub. Tags: youtube , datasette , baked-data",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "ae5fac579256032e",
+   "id": "1c056c28",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.98,
+   "cluster": {
+    "cid": 289,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 22.98,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "John D. Cook",
+   "title": "Tensor rank",
+   "url": "https://www.johndcook.com/blog/2026/12/20/tensor-rank/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797773155,
+   "excerpt": "Gaussian elimination makes it easy to calculate the rank of a matrix. There is no analog of Gaussian elimination for tensors, and tensor rank is very hard to calculate. Any tensor can be decomposed into a sum of rank-1 tensors. The minimum number of rank-1 tensors needed is the rank of the tensor. You can […] The post Tensor rank first appeared on John D. Cook .",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "johndcook.com",
+   "fp": "ee7567a215c127fc",
+   "id": "a062b3e3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.96,
+   "cluster": {
+    "cid": 290,
+    "size": 1,
+    "hosts": [
+     "johndcook.com"
+    ]
+   },
+   "score": 22.96,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "端侧AI“撞线前夜”已至 | 面壁姚远@MEET2027",
+   "url": "https://www.qbitai.com/2026/12/518200.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797772875,
+   "excerpt": "模型与硬件的协同边界，正在被重新定义",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "b5d35d6142b14bd9",
+   "id": "6f15f2ca",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.93,
+   "cluster": {
+    "cid": 291,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 22.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "华为盘古重写三大核心算子！昇腾上最高加速3.5倍，全开源了！",
+   "url": "https://www.qbitai.com/2026/12/518186.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797772209,
+   "excerpt": "从算得更少转向硬件代价最小",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "02f9980131c9cf51",
+   "id": "53c70d82",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.86,
+   "cluster": {
+    "cid": 293,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 22.86,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Terence Eden",
+   "title": "Two Years of FIRE - what's worked, what hasn't",
+   "url": "https://shkspr.mobi/blog/2026/12/two-years-of-fire-whats-worked-what-hasnt/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797770072,
+   "excerpt": "Two years ago, I walked out of work for the last time. I handed back my laptop and lanyard to the IT team, waved farewell to the half-dozen people who'd turned up to the office, double-checked I hadn't gone crazy, and deleted my work email. I've written before about FIRE - Financial Independence Retire Early. It's a pocket philosophy which says that you can financially engineer your life to…",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "shkspr.mobi",
+   "fp": "0909492f5e58365c",
+   "id": "b169ec1e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.64,
+   "cluster": {
+    "cid": 298,
+    "size": 1,
+    "hosts": [
+     "shkspr.mobi"
+    ]
+   },
+   "score": 22.64,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "The Best Books of 2026",
+   "url": "https://kottke.org/26/12/the-best-books-of-2026",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797615424,
+   "excerpt": "For some of us, the end of the year can be a great time to catch up on all the wonderful books that have come out over the past 12 months. But where to start? KDO has you covered. I went through a couple dozen best books of the year lists for 2026 and came up with a selection of books that I thought were the most interesting to me (and hopefully to you). And if that’s not enough, all the lists I consulted are linked at the bottom of the post. Happy hunting! (Books I’ve read are marked with an **",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "e7867018eef60fa6",
+   "id": "06520df2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 14.88,
+   "cluster": {
+    "cid": 368,
+    "size": 2,
+    "hosts": [
+     "kottke.org",
+     "wired.com"
+    ]
+   },
+   "score": 21.88,
+   "tier": "summary"
+  }
+ ]
+}
