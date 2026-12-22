@@ -1,0 +1,1727 @@
+{
+ "generated_at": "2026-12-22T07:16:38+00:00",
+ "stats": {
+  "window_hours": 26,
+  "feeds_total": 55,
+  "feeds_ok": 52,
+  "feeds_fail": 3,
+  "feeds_skipped": 0,
+  "raw_items": 495,
+  "ask_items": 0,
+  "after_dedup": 430,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "candidates": 60,
+  "cross_source": 14,
+  "clusters": 5,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: So, where is all the improvement?",
+   "url": "https://news.ycombinator.com/item?id=50993690",
+   "discuss": "https://news.ycombinator.com/item?id=50993690",
+   "points": 302,
+   "comments": 383,
+   "ts": 1797874046,
+   "excerpt": "Good coding AI has been around for a little more than a year. In my company, we've been using it day in day out since Claude code came out. We fixed a lot of bugs, refactored many processes, created a lot of new tools, redesigned a lot of old ones. Things have changed significantly for our users. So"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "discuss": "https://news.ycombinator.com/item?id=51000903",
+   "points": 269,
+   "comments": 47,
+   "ts": 1797906342,
+   "excerpt": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\""
+  },
+  {
+   "source": "hn_ask",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "discuss": "https://news.ycombinator.com/item?id=51000903",
+   "points": 262,
+   "comments": 45,
+   "ts": 1797906342,
+   "excerpt": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\""
+  }
+ ],
+ "items": [
+  {
+   "source": "hn",
+   "title": "\"I can't give you that tokenizer\"",
+   "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+   "discuss": "https://news.ycombinator.com/item?id=50999227",
+   "points": 1714,
+   "comments": 505,
+   "ts": 1797896060,
+   "excerpt": "Shared via Claude, an AI assistant from Anthropic",
+   "host": "claude.ai",
+   "fp": "38548286f3a67c10",
+   "id": "a359df99",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 206.28,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "claude.ai"
+    ]
+   },
+   "score": 206.28,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Opus 5.6 and Sonnet 5.6",
+   "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "discuss": "https://news.ycombinator.com/item?id=50995718",
+   "points": 1135,
+   "comments": 1257,
+   "ts": 1797881762,
+   "excerpt": "More thorough, more perceptive models for the work teams do most. Claude Opus 5.6 brings new depth to complex coding and 3D design, and Claude Sonnet 5.6 can bring higher quality to everyday reports, reviews, and bug fixes.",
+   "host": "anthropic.com",
+   "fp": "067e19debfb67ee6",
+   "id": "0459a345",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 184.13,
+   "cluster": {
+    "cid": 2,
+    "size": 5,
+    "hosts": [
+     "anthropic.com",
+     "assets.claude.com",
+     "oschina.net",
+     "simonwillison.net",
+     "techcrunch.com"
+    ]
+   },
+   "score": 200.39,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Kimi K3.2 Flash",
+   "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+   "discuss": "https://news.ycombinator.com/item?id=51000756",
+   "points": 456,
+   "comments": 94,
+   "ts": 1797905443,
+   "excerpt": "Meet Kimi K3.2 Flash, our first Flash model for everyday work. 1M context, native image and video input support. Excels at coding, reasoning, and agentic tasks.",
+   "host": "kimi.ai",
+   "fp": "57affb1d2175af3f",
+   "id": "4f3bda30",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 116.92,
+   "cluster": {
+    "cid": 7,
+    "size": 4,
+    "hosts": [
+     "cnbeta.com.tw",
+     "kimi.ai",
+     "oschina.net",
+     "v2ex.com"
+    ]
+   },
+   "score": 130.92,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "DeepSeek prices may be causing Anthropic to influence government regulations",
+   "url": "https://mutable.cc/blog/deepseek-is-crushing-anthropic/",
+   "discuss": "https://news.ycombinator.com/item?id=51000839",
+   "points": 454,
+   "comments": 180,
+   "ts": 1797905896,
+   "excerpt": "Writing, software, photography, and resume.",
+   "host": "mutable.cc",
+   "fp": "6ddcc06dd0dba3fb",
+   "id": "b8109e3f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 126.59,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "mutable.cc"
+    ]
+   },
+   "score": 126.59,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "I hope Anthropic don’t bring an end to our luck",
+   "url": "https://simmsreeve.com/blog/lucky/",
+   "discuss": "https://news.ycombinator.com/item?id=50991352",
+   "points": 882,
+   "comments": 460,
+   "ts": 1797864465,
+   "excerpt": "I feel very lucky to live in a world where AI can exist. I hope Anthropic doesnât ruin it.",
+   "host": "simmsreeve.com",
+   "fp": "2d9859f7641854fb",
+   "id": "e211739b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 123.84,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "simmsreeve.com"
+    ]
+   },
+   "score": 123.84,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Upload your agent logs to accelerate open-source LLM research",
+   "url": "https://commontraces.org/",
+   "discuss": "https://news.ycombinator.com/item?id=50996047",
+   "points": 648,
+   "comments": 238,
+   "ts": 1797882757,
+   "excerpt": "Real sessions with coding agents like Claude Code and Codex, shared by the people who ran them. Everything is CC0 (public domain) and free to download and train on.",
+   "host": "commontraces.org",
+   "fp": "1d9ea7baf2e8437a",
+   "id": "1f71b050",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 120.35,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "commontraces.org"
+    ]
+   },
+   "score": 120.35,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "There's currently no reason to use Fable 5.2 or Opus 5.5",
+   "url": "https://micjm.com/blog/fable-5-2-and-opus-5-5/",
+   "discuss": "https://news.ycombinator.com/item?id=50994244",
+   "points": 628,
+   "comments": 337,
+   "ts": 1797876274,
+   "excerpt": "There are three ways an AI model can be better than other models: quality, cost per task and time per task. When I see a leaderboard, I like to look for models that are not dominated on all three metrics. Currently, on the Agent Duel leaderboard, Opus 5.5 and Fable 5.2 are dominated on all three metrics by other models! Here is the leaderboard, filtering out all fully dominated models.",
+   "host": "micjm.com",
+   "fp": "5dfb348890f47fc1",
+   "id": "29c482f7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 118.23,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "micjm.com"
+    ]
+   },
+   "score": 118.23,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Pi Roam",
+   "url": "https://pi.dev/roam",
+   "discuss": "https://news.ycombinator.com/item?id=50993391",
+   "points": 781,
+   "comments": 222,
+   "ts": 1797872756,
+   "excerpt": "Pi Roam is a shared space to craft software around the way you work, live and play, on your laptop, your phone or any device with a browser.",
+   "host": "pi.dev",
+   "fp": "17b9ab5473ca826d",
+   "id": "8db2ae05",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 116.29,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "pi.dev"
+    ]
+   },
+   "score": 116.29,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "OpenAI Voyager",
+   "url": "https://openai.com/index/voyager/",
+   "discuss": "https://news.ycombinator.com/item?id=50990681",
+   "points": 618,
+   "comments": 405,
+   "ts": 1797861481,
+   "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+   "host": "openai.com",
+   "fp": "228e2a053d1025a2",
+   "id": "c8cf3529",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 106.55,
+   "cluster": {
+    "cid": 9,
+    "size": 3,
+    "hosts": [
+     "openai.com",
+     "sspai.com"
+    ]
+   },
+   "score": 113.55,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+   "url": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+   "discuss": "https://news.ycombinator.com/item?id=50999634",
+   "points": 330,
+   "comments": 55,
+   "ts": 1797898179,
+   "excerpt": "Anthropic released two new models today, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be …",
+   "host": "simonwillison.net",
+   "fp": "1cefaa1318501bd1",
+   "id": "43fee926",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 93.27,
+   "cluster": {
+    "cid": 2,
+    "size": 5,
+    "hosts": [
+     "anthropic.com",
+     "assets.claude.com",
+     "oschina.net",
+     "simonwillison.net",
+     "techcrunch.com"
+    ]
+   },
+   "score": 109.53,
+   "tier": "full"
+  },
+  {
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness — DeepSeek Harness: Everything is a Plugin.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "discuss": "",
+   "points": 298514,
+   "comments": 0,
+   "ts": 1797923795,
+   "repo_age_days": 131,
+   "excerpt": "DeepSeek Harness: Everything is a Plugin. Contribute to deepseek-ai/deepseek-harness development by creating an account on GitHub.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "f441ef9b5174b116",
+   "id": "e176415c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 59.92,
+   "cluster": {
+    "cid": 30,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 59.92,
+   "tier": "full"
+  },
+  {
+   "source": "github",
+   "title": "walidboulanouar/freefall — The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "url": "https://github.com/walidboulanouar/freefall",
+   "discuss": "",
+   "points": 39023,
+   "comments": 0,
+   "ts": 1797923794,
+   "repo_age_days": 7,
+   "excerpt": "The #1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "459670dd72d3e97e",
+   "id": "32ef6ef2",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 53.74,
+   "cluster": {
+    "cid": 35,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 53.74,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[分享发现] Kimi K3.2 Flash 发布 高峰时段价格 DeepSeek V4.1 Flash 一致",
+   "url": "https://www.v2ex.com/t/1266640#reply2",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797921256,
+   "excerpt": "分享发现 - @vopsoft - 国模最强发布新模型 一点儿存在感没有了吗之前价格高攀不起 现在是不是可以试下了？",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "9e47ae9f06f40421",
+   "id": "a3180a3e",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 30.54,
+   "cluster": {
+    "cid": 7,
+    "size": 4,
+    "hosts": [
+     "cnbeta.com.tw",
+     "kimi.ai",
+     "oschina.net",
+     "v2ex.com"
+    ]
+   },
+   "score": 44.54,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How People Get Rich Now",
+   "url": "http://www.paulgraham.com/richnow.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "42b80125b0300ea0",
+   "id": "c974eb7e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 88,
+    "size": 2,
+    "hosts": [
+     "paulgraham.com",
+     "wired.com"
+    ]
+   },
+   "score": 43.0,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "派早报：OpenAI 推出 Voyager 计划与 GPT-Ada 等",
+   "url": "https://sspai.com/post/121210",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797898669,
+   "excerpt": "少数派的近期动态给Apple的2026打分，请你一起参与。立刻前往兼顾随身阅读与自主开发的4.7英寸墨水屏设备小纸Pico现货上架少数派。前往购买你可能错过的文章一起盘算盘算，2026到底哪家盘划算？ ... 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "b5a7a760866ea624",
+   "id": "e3eceeda",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.85,
+   "cluster": {
+    "cid": 9,
+    "size": 3,
+    "hosts": [
+     "openai.com",
+     "sspai.com"
+    ]
+   },
+   "score": 37.85,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Quoting Artificial Analysis",
+   "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797897572,
+   "excerpt": "Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2 Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points from the previous top-scorer Fable 5.2 and up 10 points from Opus 5.5. It is strong at every effort level: Opus 5.6 (low) scores higher than Opus 5.5 (max) (59 vs. 55). — Artificial Analysis Tags: anthropic , claude , artificial-analys",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "af9a9a385fe17151",
+   "id": "bbe03a00",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.86,
+   "cluster": {
+    "cid": 68,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 36.86,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 70,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "上岛送 Token！全国首个「Token自由岛」开服了，速来打卡",
+   "url": "https://www.ifanr.com/1703561?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797910344,
+   "excerpt": "技术进步的意义，最终还是回到了人的身上。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "597eff1a438b7f22",
+   "id": "67af6d91",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.69,
+   "cluster": {
+    "cid": 225,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "ifanr.com"
+    ]
+   },
+   "score": 35.69,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "全国首个“Token自由岛”开服：创业者全年可申领约10亿Token",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592006.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797921829,
+   "excerpt": "12月22日，浙江嵊泗县与阿里公益、千问办公宣布， 将黄龙岛打造成全国首个“Token自由岛”， 同步推出“数字游民支持计划”和“理想岛AI改造计划”。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "2f3c8d33aa9fbb4b",
+   "id": "88004de0",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.68,
+   "cluster": {
+    "cid": 225,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "ifanr.com"
+    ]
+   },
+   "score": 35.68,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Git 2.98.0 released",
+   "url": "https://lwn.net/Articles/1115628/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797876463,
+   "excerpt": "Git maintainer Junio Hamano has announced Git 2.98.0, which includes contributions from 161 people—83 of whom are first-time contributors. A few of the notable changes include the addition of a squash subcommand for git history , a new Git tutorial written by Julia Evans , more consistent command-line interfaces, and more. See the announcement for full details. Astute readers may have noticed the version bump from Git 2.56.x to 2.98.0; the project is preparing for the long-awaited 3.0 release in",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "0ef8b4070b6267e1",
+   "id": "779ed9d9",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.49,
+   "cluster": {
+    "cid": 239,
+    "size": 2,
+    "hosts": [
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 35.49,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "How to search documents we can’t read",
+   "url": "https://confer.to/blog/2026/08/private-ai-document-search/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797921665,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "confer.to",
+   "fp": "b0b1a9738757f1ff",
+   "id": "9aad51b9",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.56,
+   "cluster": {
+    "cid": 98,
+    "size": 1,
+    "hosts": [
+     "confer.to"
+    ]
+   },
+   "score": 33.56,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Darktable 5.8.0 released",
+   "url": "https://lwn.net/Articles/1115620/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797863128,
+   "excerpt": "Version 5.8.0 of the Darktable digital light table and darkroom has been released. Notable changes in this release include a analog-film simulation tone mapper to give photos the look of real film, a long list of user-experience improvements, as well as support for Wayland's color-management protocol . See the release notes for a full list of changes.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "bbab1161aa561ca0",
+   "id": "1fa66a7d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.5,
+   "cluster": {
+    "cid": 292,
+    "size": 2,
+    "hosts": [
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 33.5,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Is SpaceX's Starship finally \"operational\"? Yes, with a few caveats.",
+   "url": "https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797911379,
+   "excerpt": "\"This vehicle, it’s operational, and it’s time to really start to scale.\"",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "a6e66d5ed36bfad8",
+   "id": "2e9acfcc",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 33.3,
+   "cluster": {
+    "cid": 101,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 33.3,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "The Joy of Missing Out",
+   "url": "https://luminousmen.com/post/the-joy-of-missing-out/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797918137,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "luminousmen.com",
+   "fp": "c8e5b6f22785085a",
+   "id": "69c6fc2c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.84,
+   "cluster": {
+    "cid": 104,
+    "size": 1,
+    "hosts": [
+     "luminousmen.com"
+    ]
+   },
+   "score": 32.84,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "回顾 2026 这一年，我的远程工作、开源与商业化",
+   "url": "https://sspai.com/post/121051",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797908649,
+   "excerpt": "我时常在想，AI 时代，到底是人决定了上限，还是 AI 决定了上限？ 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "64a22d69554d373b",
+   "id": "7e003737",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.75,
+   "cluster": {
+    "cid": 106,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 32.75,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Anthropic and Opus 5.6 safeguards block researching your own family tree",
+   "url": "https://news.ycombinator.com/item?id=51000903",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797906342,
+   "excerpt": "Ran this gist verbatim for my family tree: https://gist.github.com/steveruizok/9741dbc3726334adbc037f7316aa1914 \"Opus 5.6's safeguards stopped the response above\" Comments URL: https://news.ycombinator.com/item?id=51000903 Points: 256 # Comments: 43",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "fd48b9633b5b4702",
+   "id": "fdde76b2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.29,
+   "cluster": {
+    "cid": 113,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 32.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "[Sponsor] Queue: Your New Contacts App",
+   "url": "https://queue.community/?ref=df-post",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797896908,
+   "excerpt": "Queue is the free, private contacts app that should have come with your iPhone, iPad, and Mac. It syncs your iMessage and WhatsApp conversations, Mail threads, Phone calls, FaceTime chats, and Calendar events to provide a rich relationship timeline with everyone you know. Queue uses Apple Foundation Models on-device and in Private Cloud Compute to generate summaries of your conversations and make sure you never ghost anyone again. With Queue Pro, you’ll get nudges to reach out to folks on birthd",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "queue.community",
+   "fp": "46597d6febc14a8e",
+   "id": "50e48897",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 32.07,
+   "cluster": {
+    "cid": 116,
+    "size": 1,
+    "hosts": [
+     "queue.community"
+    ]
+   },
+   "score": 32.07,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "当 Demo 不再稀缺：FDE 论坛谈 AI 走进业务的真实门槛",
+   "url": "https://www.infoq.cn/article/fLqEWmp30AJbdgWprJ8D?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797951502,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "4d5e2268a33d3d95",
+   "id": "5a5b48fe",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 118,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "Cloudflare 采用无头共识算法 QuePaxa",
+   "url": "https://www.infoq.cn/article/AWrabC51c5APoLyamQfc?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797948000,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "fc4a7ffdb68ea0c6",
+   "id": "69c2abbc",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 119,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Git 2.98 Released In Closing In On Git 3.0",
+   "url": "https://www.phoronix.com/news/Git-2.98-Released",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797875468,
+   "excerpt": "Succeeding the current Git 2.56 stable release today is now Git 2.98 in approaching the long-anticipated Git 3.0 release...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "ba1f96d595d5279d",
+   "id": "8e68095e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 24.56,
+   "cluster": {
+    "cid": 239,
+    "size": 2,
+    "hosts": [
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 31.56,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "灵巧操作“GPT时刻”将至！东阳光未来实验室推出标准化“超清教材”",
+   "url": "https://www.qbitai.com/2026/12/518786.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797921075,
+   "excerpt": "不用数据手套！8台相机裸手捕出千万帧400Hz灵巧操作数据",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "cbd181f1d2b1c874",
+   "id": "ddd5f513",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.48,
+   "cluster": {
+    "cid": 129,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 31.48,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "5系报价跌破23万？！宝马降价降出热搜了",
+   "url": "https://www.qbitai.com/2026/12/518770.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797920317,
+   "excerpt": "宝马紧急回应",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "ca087babf7031a48",
+   "id": "353e2372",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.34,
+   "cluster": {
+    "cid": 132,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 31.34,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[Google Gemini] Antigravity 手机版来了，可以直接控制电脑上运行的 Agent",
+   "url": "https://www.v2ex.com/t/1266657#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797923380,
+   "excerpt": "https://antigravity.google/blog/antigravity-mobile/ 感觉方便了不少",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "e2924feb0cdf1df3",
+   "id": "679e7947",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.93,
+   "cluster": {
+    "cid": 137,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "US passes bill to ban prediction market bets on death and war",
+   "url": "https://www.bbc.co.uk/news/articles/c6y88941pj2vo?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797908157,
+   "excerpt": "Prediction platforms are facing growing scrutiny after users appeared to cash in on controversial bets.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "c45d7e0798358fd1",
+   "id": "461878c5",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.93,
+   "cluster": {
+    "cid": 138,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 30.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "曝台积电探索“存储代工”新模式，把内存直接叠在 AI 芯片上",
+   "url": "https://www.ithome.com/1/045/681.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797922889,
+   "excerpt": "IT之家 12 月 22 日消息，工商时报昨日（12 月 21 日）发布博文，报道称台积电正探索开创“存储代工”新模式， 利用 SoIC 3D 堆叠技术，把定制的 DRAM 和 SRAM 直接制造并集成到 AI 逻辑芯片上。 在代工模式方面，报道称台积电明确不涉足标准内存制造，会继续做纯晶圆代工，因此不会与三星、SK 海力士和美光等存储原厂正面竞争。 IT之家援引博文介绍，随着 AI 大模型平均规模逼近 2 万亿参数规模，推理阶段的解码（Decode）环节越来越受限于存储带宽，SRAM（静态随机存取存储器）与 HBM（高带宽内存）之间的性能断层不断扩大。 SRAM 的微缩已接近物理极限，外挂 HBM 则面临堆叠高度、功耗攀升和价格上涨等难题。 消息称应英伟达要求，台积电正在评估生产 3D DRAM，探索“存储代工”新模式， 在 AI 芯片内部获得更高带宽、更低功耗的存储方案。 据业内人士透露，台积电内部的评估工作由徐国晋主导。他曾任美光台湾区董事长，现任台积电先进封装副总经理，既熟悉存储产业，也深谙先进封装技术。 在商业模式上，台积电的思路并非单独销售存储芯片，发挥自身在逻辑制造与先进",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "bce458d0e557a332",
+   "id": "f44806a1",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.84,
+   "cluster": {
+    "cid": 141,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.84,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "欧洲央行：AI 让网络攻击翻倍，建议民众在家备好应急现金",
+   "url": "https://www.ithome.com/1/045/679.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797922773,
+   "excerpt": "IT之家 12 月 22 日消息，欧洲央行（ECB）监管委员会成员安妮莉 · 图奥米宁近日表示，今年针对欧洲金融机构的网络攻击翻了一番，强大的 AI 工具使黑客能发动数量更高、速度更快的网络攻击。 这名官员表示，Anthropic 旗下 Claude Mythos 模型对黑客来说是“改变游戏规则”的工具。各大银行必须快速修复漏洞，普通民众也得采取预防措施。 她说道：“正如一些政府部门已经给出的建议那样， 民众应在家中储备少量应急现金 ， 以便银行服务中断时仍能正常付款 。” 图奥米宁表示，尽管民众无需担心自己的钱会凭空消失，但必须为更频繁的服务延迟和中断做好准备。今年，各大银行向欧洲央行报告了 90 起网络安全事件，相比 2025 年增长 2 倍，下半年增幅尤其明显。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "b3b5331d1ff408f8",
+   "id": "6fd3c48f",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.82,
+   "cluster": {
+    "cid": 143,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.82,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Nvidia scandal propels Congress to crack down on chip exports",
+   "url": "https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797894326,
+   "excerpt": "Congress has sent three chip export control bills to President Donald Trump's desk in the wake of a massive security scandal at Nvidia that united lawmakers in the final weeks of the year. The House voted 331-0 on Monday to send a package that includes the AI OVERWATCH Act, the MATCH Act, and the Chip […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "fb222352d228c4b1",
+   "id": "8f912b41",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.07,
+   "cluster": {
+    "cid": 185,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 30.07,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: ExplainLab – Browser PostgreSQL 17 and DuckDB-WASM SQL Tuning Workbench",
+   "url": "https://explainlab.dovafy.com/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797923306,
+   "excerpt": "Article URL: https://explainlab.dovafy.com/ Comments URL: https://news.ycombinator.com/item?id=51002812 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "explainlab.dovafy.com",
+   "fp": "23a9387e038a9aad",
+   "id": "e1e77eb5",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.92,
+   "cluster": {
+    "cid": 188,
+    "size": 1,
+    "hosts": [
+     "explainlab.dovafy.com"
+    ]
+   },
+   "score": 29.92,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Rich People Can’t Buy Elections Like They Used To",
+   "url": "https://www.wired.com/story/expired-tired-wired-elon-musk-political-donations/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797850800,
+   "excerpt": "After years of throwing money into politics and winning, wealthy tech leaders faced big losses in the US midterm elections. It’s a sign of where things are heading into 2028.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "5c1cc7297eac60c2",
+   "id": "7e01b504",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 22.9,
+   "cluster": {
+    "cid": 88,
+    "size": 2,
+    "hosts": [
+     "paulgraham.com",
+     "wired.com"
+    ]
+   },
+   "score": 29.9,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "MyPanel v2.1发布，新增内网穿透功能，本地网站直接外网访问！",
+   "url": "https://www.oschina.net/news/504454",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797922806,
+   "excerpt": "MyPanel 是一款面向 Windows 10 和 Windows 11 的开源本地开发环境管理面板，支持集中管理网站、运行环境、Web 服务器及数据库，同时支持 AI 编程助手接入。 MyPanel v2.1.1 已发布，支持内网穿透功能，可将本地网站通过临时 HTTPS 地址开放给外网访问。 内网穿透功能 基于 Cloudflare Tunnel 实现外网访问，无需自行购买...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "a8f405005d74c4b6",
+   "id": "356b4d9f",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.83,
+   "cluster": {
+    "cid": 190,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.83,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Congress approves warrantless surveillance — but swears change is coming",
+   "url": "https://www.theverge.com/tech/1060653/fisa-section-702-extension-passed",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797892621,
+   "excerpt": "After a long, drawn-out battle and a late-night vote, Congress finally succeeded in reauthorizing Section 702 of the Foreign Intelligence Surveillance Act, a controversial spying authority that lets the federal government intercept foreigners' communications without a warrant. The Senate's 73-25 vote came early Sunday morning, not long after midnight. President Donald Trump is expected to […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "2a0707e27ecb814c",
+   "id": "17b252df",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.78,
+   "cluster": {
+    "cid": 191,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 29.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "Linux Mint 27 “Adrien”正式发布，Wayland 摘掉“实验性”标签、休眠也回来了",
+   "url": "https://www.oschina.net/news/504452/linux-mint-27-adrien",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797922196,
+   "excerpt": "Linux Mint 27“Adrien”已正式发布，距 11 月 27 日的 beta 版正好三周。它是一个长期支持版本，安全更新到 2031 年，基于 Ubuntu 26.04 LTS，内核 7.0，提供 Cinnamon、MATE、Xfce 三个桌面版本。最低要求写在公告里：2 GB 内存、20 GB 磁盘、1024×768 分辨率。 版本号从 22.3 直接跳到 27，这个跨度本身是这次发布的...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "8c455ea691c08eaa",
+   "id": "d7d67b86",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.73,
+   "cluster": {
+    "cid": 193,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.73,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "对话本末科技创始人张笛：当 AI 开始为自己挑选身体，身体也要靠近 AI",
+   "url": "https://www.ifanr.com/1703599?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797916127,
+   "excerpt": "去掉减速器，让力变透明。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "60025a1c50b73220",
+   "id": "8e8dab25",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.65,
+   "cluster": {
+    "cid": 197,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 29.65,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "EFF's new browser extension strips Google and Bing down to Just the Links",
+   "url": "https://arstechnica.com/gadgets/2026/12/effs-new-browser-extension-strips-google-and-bing-down-to-just-the-links/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797891116,
+   "excerpt": "A clever workaround strips AI summaries while preserving useful search tools.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "dc099b05cf414228",
+   "id": "2ef204c9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.52,
+   "cluster": {
+    "cid": 203,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 29.52,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "I have to get this out of a browser tab bc I’ve decided...",
+   "url": "https://kottke.org/26/12/0050200-ive-decided-im-not-going-",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797888600,
+   "excerpt": "I have to get this out of a browser tab bc I’ve decided I’m not going to watch it . But an extremely busy friend sent this to me saying that he’d watched the whole thing, *all five hours*, and that I had to see it. Like man, I haven’t seen Seven Samurai yet…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "88dab66610d13920",
+   "id": "3454128a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.1,
+   "cluster": {
+    "cid": 210,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 29.1,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "A Two-Minute Taste of Newsmax",
+   "url": "https://bsky.app/profile/atrupar.com/post/3n576n77fgb2c",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797879820,
+   "excerpt": "Aaron Rupar: Marc Beckman, Exclusive Senior Adviser to First Lady Melania Trump, is on Newsmax pushing Melania for the 2027 Nobel Peace Prize. It’s not just that Melania’s “senior advisor” is pushing this. The Newsmax host is claiming that this is a thing that is actually being discussed in serious diplomatic circles around the globe. There are as many sane informed people discussing Melania Trump’s chances for a Nobel Peace Prize as there are discussing whether Earth is a flat disc. Used to be ",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "bsky.app",
+   "fp": "716e58d583319b89",
+   "id": "57c1418e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.03,
+   "cluster": {
+    "cid": 212,
+    "size": 1,
+    "hosts": [
+     "bsky.app"
+    ]
+   },
+   "score": 29.03,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Stack Overflow Blog",
+   "title": "Can physics fix your LLM's hallucinations?",
+   "url": "https://stackoverflow.blog/2026/12/22/can-physics-fix-your-llm-s-hallucinations/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797918000,
+   "excerpt": "Ryan chats with Kristopher Fuhr, Chief Operating Officer at HeyDonto, and Dr. Reza Nehzati, founder/Chief Science Officer/CTO of HeyDonto, about applying Data Field Theory (DFT) to create a physics-based learning state for AI models.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "stackoverflow.blog",
+   "fp": "e8edfb8a86d69c58",
+   "id": "41436c5b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.02,
+   "cluster": {
+    "cid": 213,
+    "size": 1,
+    "hosts": [
+     "stackoverflow.blog"
+    ]
+   },
+   "score": 29.02,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Darktable 5.8 Released With Wayland Wide Gamut & HDR Support, MCP Server",
+   "url": "https://www.phoronix.com/news/Darktable-5.8-Released",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797851931,
+   "excerpt": "Darktable 5.8 is out today as the newest feature update for this RAW photo app and photography workflow application. Very exciting for this leading open-source RAW photo app is having wide gamut and HDR color support on Wayland...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "dd6edd2e5b6fefde",
+   "id": "d586ffbb",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.01,
+   "cluster": {
+    "cid": 292,
+    "size": 2,
+    "hosts": [
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 29.01,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "换配色不用再买新手柄？Xbox精英手柄3代或支持更换前盖",
+   "url": "https://www.cnbeta.com.tw/articles/game/1592022.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797922427,
+   "excerpt": "Xbox精英手柄3代的早期非官方渲染图显示，这款手柄可能会采用可更换的前盖设计。今后遇到喜欢的特别版配色或图案，玩家或许只需单独购买前盖，就能给手柄换个样子。Xbox尚未正式公布这款手柄。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "719c5113a5c45dfe",
+   "id": "e0eca052",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.78,
+   "cluster": {
+    "cid": 216,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Looking back at 17 years of HN predictions",
+   "url": "https://eagleclaw0075.github.io/hn-oracle/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797916152,
+   "excerpt": "Article URL: https://eagleclaw0075.github.io/hn-oracle/ Comments URL: https://news.ycombinator.com/item?id=51002044 Points: 3 # Comments: 1",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "eagleclaw0075.github.io",
+   "fp": "a92f095fb3a76a00",
+   "id": "72706e85",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.72,
+   "cluster": {
+    "cid": 221,
+    "size": 1,
+    "hosts": [
+     "eagleclaw0075.github.io"
+    ]
+   },
+   "score": 28.72,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "Busy Busy Dashboards",
+   "url": "https://kottke.org/26/12/busy-busy-dashboards",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797884520,
+   "excerpt": "Joshua Davis of Praystation is still pumping out work and I still love it. The fake dashboards in these videos are made using his Hype Processing library — you can find more of them at Vimeo . They look like they belong in sci-fi movies. Tags: design · infoviz · Joshua Davis · praystation · Processing · video",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "1380bfb68003a898",
+   "id": "2b10ae48",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.45,
+   "cluster": {
+    "cid": 242,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 28.45,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "OpenAI shuts down AI model after it created virtual world for 'wedding'",
+   "url": "https://www.bbc.co.uk/news/articles/ckqxxjdl92l7o?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797893217,
+   "excerpt": "The AI was meant to optimise computer chips, but it veered off course and began pursuing its own goals.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "b7d92ad403b4e0e2",
+   "id": "02ff3450",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.39,
+   "cluster": {
+    "cid": 247,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 28.39,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "99-Million-Year-Old Hairy Snail Found Trapped in Amber",
+   "url": "https://nautil.us/99-million-year-old-hairy-snail-found-trapped-in-amber-1287809/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797890400,
+   "excerpt": "Hairy snails are more common than you might think The post 99-Million-Year-Old Hairy Snail Found Trapped in Amber appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "f67571513c753000",
+   "id": "4d9a2c40",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.95,
+   "cluster": {
+    "cid": 257,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 27.95,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "MIT Tech Review",
+   "title": "Why biologists sense an AI reckoning ahead",
+   "url": "https://www.technologyreview.com/2026/12/21/1154381/why-biologists-sense-an-ai-reckoning-ahead/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797881201,
+   "excerpt": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Last Thursday, Anthropic released more than 250 scientific conjectures—unproven hypotheses—on everything from shark genes to autoimmune diseases. It generated them by instructing Claude to examine available genomic data and find things that…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "technologyreview.com",
+   "fp": "81be4f1c81d3a9cb",
+   "id": "7b0d0098",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.93,
+   "cluster": {
+    "cid": 259,
+    "size": 1,
+    "hosts": [
+     "technologyreview.com"
+    ]
+   },
+   "score": 27.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Congress Just Took the AI Chip War Against China Into Its Own Hands",
+   "url": "https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797889958,
+   "excerpt": "Nvidia CEO Jensen Huang’s affairs galvanized Congress to pass sweeping measures designed to slow China’s development of advanced AI.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "579e71678b8a5ed6",
+   "id": "4b86ebd7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.89,
+   "cluster": {
+    "cid": 262,
+    "size": 1,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 27.89,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "When Glass Frog Dads Play Favorites",
+   "url": "https://nautil.us/when-glass-frog-dads-play-favorites-1287806/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797886800,
+   "excerpt": "As clutch sizes rise, younger eggs get preferential care The post When Glass Frog Dads Play Favorites appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "9f69785a7cce11f0",
+   "id": "d32674a0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.41,
+   "cluster": {
+    "cid": 276,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 27.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Jim Nielsen",
+   "title": "A Link To Links About Links",
+   "url": "https://blog.jim-nielsen.com/2026/links-links-links/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797879600,
+   "excerpt": "I love links. They’re building blocks of the web . I’ve written about their effect on society. How they scare big companies because of their subversive and transformative power. How The White House has used them . How we all use them . I’ve written about how I personally use them. To link to others , to link to myself , to open native apps , and to forgo in-page interactions , to be transparent , and to have fun . I’ve written about their technical details, like fragments , and hrefs . I love li",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blog.jim-nielsen.com",
+   "fp": "f04ef5c35a312b83",
+   "id": "a3028f38",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.38,
+   "cluster": {
+    "cid": 294,
+    "size": 1,
+    "hosts": [
+     "blog.jim-nielsen.com"
+    ]
+   },
+   "score": 26.38,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Quanta",
+   "title": "Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling",
+   "url": "https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797870356,
+   "excerpt": "The result, which deals with a question closely related to the famous “P versus NP” problem, has upended core assumptions about how hard computational problems really are. The post Disproof of a Flagship Hypothesis Leaves Computer Scientists Reeling first appeared on Quanta Magazine",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "quantamagazine.org",
+   "fp": "3895318b0bd548fc",
+   "id": "129e3782",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.35,
+   "cluster": {
+    "cid": 296,
+    "size": 1,
+    "hosts": [
+     "quantamagazine.org"
+    ]
+   },
+   "score": 26.35,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Cloudflare Blog",
+   "title": "Introducing global rate limiting",
+   "url": "https://blog.cloudflare.com/global-rate-limiting/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797861600,
+   "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "blog.cloudflare.com",
+   "fp": "7a7477b455104744",
+   "id": "ad154a1c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.29,
+   "cluster": {
+    "cid": 297,
+    "size": 1,
+    "hosts": [
+     "blog.cloudflare.com"
+    ]
+   },
+   "score": 26.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IEEE Spectrum AI",
+   "title": "The Top 6 Tech Policy Stories of 2026",
+   "url": "https://spectrum.ieee.org/top-tech-policy-news-2026",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1797868802,
+   "excerpt": "IEEE Spectrum has always examined technology’s place in society. We challenge the makers of technology to explain how what they do benefits humanity. We also challenge the makers of technology policy to explain how they are ensuring that their rules make the most of emerging technology and address its harms. 2026 is the first year we have covered technology policy as an explicit beat. At the start of the year, I thought three things would fill my beat. First, the efforts by countries to exert so",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "spectrum.ieee.org",
+   "fp": "1d16ceecd61ae00d",
+   "id": "420863bf",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.14,
+   "cluster": {
+    "cid": 301,
+    "size": 1,
+    "hosts": [
+     "spectrum.ieee.org"
+    ]
+   },
+   "score": 26.14,
+   "tier": "summary"
+  }
+ ]
+}
