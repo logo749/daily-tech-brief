@@ -1,0 +1,45 @@
+name: skill-sync
+
+# 临时工作流：把新版 skill 文件写入仓库后自删。仅由本次推送触发。
+on:
+  push:
+    paths:
+      - ".github/workflows/skill-sync.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: 下载并校验（sha256 不符即失败，不提交）
+        run: |
+          set -euo pipefail
+          get() {
+            mkdir -p "$(dirname "$1")"
+            curl -fsSL --retry 4 --retry-delay 2 -o "$1" "$2"
+            echo "$3  $1" | sha256sum -c -
+          }
+          get "README.md" "https://aka.doubaocdn.com/s/uvZ1aiIs6t" "55155a3098b5323f4f71d977e558820d2e20486e6a85420500f0203ac175af50"
+          get "daily-tech-brief/SKILL.md" "https://aka.doubaocdn.com/s/HIkhT4RdPp" "2b2dd7627274fb5202cb6ecd3dd8b6bab6dfb95fb65e31c998e2c210c05ceeda"
+          get "daily-tech-brief/references/picks-schema.json" "https://aka.doubaocdn.com/s/ytRPKYXToi" "6ee6dda3d1547ed6ab3656a7c95a9446fd3b935f70ecbba1c0c450436f153053"
+          get "daily-tech-brief/references/sources.json" "https://aka.doubaocdn.com/s/MxYbpcGy62" "4d301a8061c74b109391756c4be9fd2b8def03103c5f42da6fb6093fe65285f7"
+          get "daily-tech-brief/references/style.md" "https://aka.doubaocdn.com/s/wdI4EtkXNG" "70968a8bbd797a852baeb9a5dcc031a7733ebb42ac24eb8e27a66238517a1607"
+          get "daily-tech-brief/scripts/check.py" "https://aka.doubaocdn.com/s/IaVHYmg3J5" "75b1a4b55440076f46a039e3cd7164489066dfa801e5ca8b4911005b53471e13"
+          get "daily-tech-brief/scripts/collect.py" "https://aka.doubaocdn.com/s/stX9TyaAQV" "e8c9f017523f32a1b835a7e6466e23095539f1044950a106b5fc078f5c7f1d1f"
+          get "daily-tech-brief/scripts/enrich.py" "https://aka.doubaocdn.com/s/eIC32VroH1" "8118d5dea5ad4e79a7da9b862075dd000c3847472c62c784de257b9bcf6be31f"
+          get "daily-tech-brief/scripts/probe.py" "https://aka.doubaocdn.com/s/CgfAF7hfgp" "cafa7003687009e169b86ccedb61b3d936a78b8eb0d1492a982eb4d5368ef49e"
+          get "daily-tech-brief/scripts/render.py" "https://aka.doubaocdn.com/s/GYdeo9m75z" "b61ad8211f64a85aeb464de11558771b392bb04ad9bbd90240dddec98d052d0a"
+          get "daily-tech-brief/scripts/sources.py" "https://aka.doubaocdn.com/s/jquYptELpM" "a261880c0d0eb3a262755a6115522a9d2e3b02db99ac76f88fde9054e164d2ff"
+      - name: 提交并自删工作流
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git rm -q .github/workflows/skill-sync.yml
+          git add -A
+          git diff --cached --quiet && { echo "no change"; exit 0; }
+          git commit -m "feat: 学习 Umeko 机制——源管理/仓库跟踪/prompt 源/evidence 逐字核验/封面图/页内阅读"
+          git push
