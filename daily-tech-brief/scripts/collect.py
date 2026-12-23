@@ -171,16 +171,28 @@ def fetch_ask_threads(session, cfg, now):
     max_comments = int(acfg.get("max_comments", 250))
     min_chars = int(acfg.get("min_chars", 120))
     cutoff = int(now) - days * 86400
-    url = ("https://hn.algolia.com/api/v1/search_by_date?tags=story&hitsPerPage=200"
-           f"&numericFilters=created_at_i>{cutoff}&query=Ask%20HN")
-    r = get(session, url, timeout=20)
-    if not r:
-        return []
-    try:
-        hits = r.json().get("hits", [])
-    except Exception:
-        return []
-    threads = [h for h in hits if any(p in (h.get("title") or "").lower() for p in pats)]
+    # 按词组逐个查，而不是笼统查 "Ask HN"：Ask 帖每天几十条，一次抓 200 条最新反而
+    # 会把一周前那期固定帖挤出窗口，实测就是这样漏掉的。
+    hits, seen_ids = [], set()
+    for p in pats:
+        url = ("https://hn.algolia.com/api/v1/search?tags=story&hitsPerPage=50"
+               f"&numericFilters=created_at_i>{cutoff}&query={urllib.parse.quote(p)}")
+        r = get(session, url, timeout=20)
+        if not r:
+            continue
+        try:
+            got = r.json().get("hits", [])
+        except Exception:
+            got = []
+        for h in got:
+            if h.get("objectID") in seen_ids:
+                continue
+            t = (h.get("title") or "").lower()
+            if not t.startswith("ask hn") or p not in t:
+                continue
+            seen_ids.add(h.get("objectID"))
+            hits.append(h)
+    threads = hits
     threads.sort(key=lambda h: -(h.get("points") or 0))
     items = []
     for th in threads[:max_threads]:
@@ -310,6 +322,7 @@ def fetch_one_feed(session, feed, cutoff, cfg, health):
 
 def fetch_rss(session, feeds, cutoff, cfg, health, workers=8):
     items, stat = [], {"ok": 0, "fail": 0, "skipped": 0}
+    feeds = [f for f in feeds if not f.get("disabled") and f.get("enabled", True) is not False]
     with cf.ThreadPoolExecutor(max_workers=workers) as ex:
         futs = {ex.submit(fetch_one_feed, requests.Session(), f, cutoff, cfg, health): f for f in feeds}
         for fut in cf.as_completed(futs):
@@ -351,6 +364,183 @@ def fetch_github(session, cfg, days=10):
                               weight=cfg.get("github_weight", 1.2), lang="en"))
     print(f"  GitHub: {len(items)} 条原始", file=sys.stderr)
     return items
+
+
+# ---------------- 仓库跟踪（github_repo） ----------------
+# 跟踪用户点名的仓库：正式版 release、已合并 PR、最近 commit。
+# API 匿名每小时只有 60 次，一进限流立刻回退到 releases.atom / commits/main.atom，
+# 回退拿到的条目照样入池，但会记 degraded 标记与 note，方便排查。
+
+GH_RELEASE_RE = re.compile(r"^v?\d+\.\d+")
+GH_REPO_MAX_RELEASES = 2
+GH_REPO_MAX_PRS = 3
+GH_REPO_MAX_COMMITS = 4
+
+
+def gh_headers():
+    h = {"Accept": "application/vnd.github+json", "User-Agent": UA}
+    tok = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
+    if tok:
+        h["Authorization"] = f"Bearer {tok.strip()}"
+    return h
+
+
+def _gh_json(session, url, timeout=15):
+    """成功返回 JSON，失败（含 403/429 限流）返回 None，由调用方决定是否回退。"""
+    try:
+        r = session.get(url, timeout=timeout, headers=gh_headers())
+        if r.status_code != 200:
+            return None
+        return r.json()
+    except Exception:
+        return None
+
+
+def _iso_ts(s):
+    s = (s or "").strip()
+    if not s:
+        return 0
+    try:
+        return int(dt.datetime.fromisoformat(s.replace("Z", "+00:00")).timestamp())
+    except Exception:
+        return parse_date(s)
+
+
+def fetch_repos(session, cfg, now):
+    repos = [r for r in (cfg.get("repos") or []) if r.get("repo") and r.get("enabled", True)]
+    items, status = [], []
+    for rp in repos:
+        slug = rp["repo"]
+        name = rp.get("name") or slug.split("/")[-1]
+        w = float(rp.get("weight", 1.3))
+        got = []
+        degraded = False
+
+        rels = _gh_json(session, f"https://api.github.com/repos/{slug}/releases?per_page=10")
+        if isinstance(rels, list):
+            kept = 0
+            for rel in rels:
+                if rel.get("draft") or rel.get("prerelease"):
+                    continue
+                tag = (rel.get("tag_name") or "").strip()
+                if not GH_RELEASE_RE.match(tag):
+                    continue
+                label = (rel.get("name") or "").strip()
+                title = f"{name} {tag} 正式版" + (f"：{clean(label, 60)}" if label and label != tag else "")
+                got.append(dict(source="github_repo", repo=slug, update_type="release",
+                                title=title, url=rel.get("html_url") or f"https://github.com/{slug}/releases",
+                                discuss="", points=0, comments=0,
+                                ts=_iso_ts(rel.get("published_at") or rel.get("created_at") or "") or now,
+                                excerpt=clean(rel.get("body") or "", 320), weight=w, lang="en"))
+                kept += 1
+                if kept >= GH_REPO_MAX_RELEASES:
+                    break
+
+        pulls = _gh_json(session, f"https://api.github.com/repos/{slug}/pulls?state=closed&sort=updated"
+                                  "&direction=desc&per_page=12")
+        if isinstance(pulls, list):
+            kept = 0
+            for pr in pulls:
+                if not pr.get("merged_at"):
+                    continue
+                got.append(dict(source="github_repo", repo=slug, update_type="pr",
+                                title=f"{name} 合并 PR #{pr.get('number')}：{clean(pr.get('title') or '', 80)}",
+                                url=pr.get("html_url") or f"https://github.com/{slug}/pulls",
+                                discuss="", points=0, comments=0, ts=_iso_ts(pr.get("merged_at")) or now,
+                                excerpt=clean(pr.get("body") or "", 320), weight=w, lang="en"))
+                kept += 1
+                if kept >= GH_REPO_MAX_PRS:
+                    break
+
+        commits = _gh_json(session, f"https://api.github.com/repos/{slug}/commits?per_page=6")
+        if isinstance(commits, list):
+            for c in commits[:GH_REPO_MAX_COMMITS]:
+                msg = clean(((c.get("commit") or {}).get("message") or "").split("\n")[0], 100)
+                if not msg:
+                    continue
+                dt_s = ((c.get("commit") or {}).get("committer") or {}).get("date") or ""
+                got.append(dict(source="github_repo", repo=slug, update_type="commit",
+                                title=f"{name} 提交：{msg}",
+                                url=c.get("html_url") or f"https://github.com/{slug}/commits",
+                                discuss="", points=0, comments=0, ts=_iso_ts(dt_s) or now,
+                                excerpt=msg, weight=w, lang="en"))
+
+        # API 全军覆没（限流/超时）→ 回退 Atom；releases.atom 没有 prerelease 标记，只能取最新一条
+        if not got:
+            degraded = True
+            r = get(session, f"https://github.com/{slug}/releases.atom", timeout=15)
+            if r:
+                for title, link, summary, date in parse_feed(r.content)[:2]:
+                    got.append(dict(source="github_repo", repo=slug, update_type="release",
+                                    title=f"{name} {clean(title, 60)}" if title else f"{name} 新发布",
+                                    url=link or f"https://github.com/{slug}/releases", discuss="",
+                                    points=0, comments=0, ts=parse_date(date) or now,
+                                    excerpt=summary, weight=w, lang="en"))
+            for branch in ("main", "master"):
+                r = get(session, f"https://github.com/{slug}/commits/{branch}.atom", timeout=15)
+                if r:
+                    for title, link, summary, date in parse_feed(r.content)[:GH_REPO_MAX_COMMITS]:
+                        got.append(dict(source="github_repo", repo=slug, update_type="commit",
+                                        title=f"{name} 提交：{clean(title, 90)}",
+                                        url=link or f"https://github.com/{slug}/commits", discuss="",
+                                        points=0, comments=0, ts=parse_date(date) or now,
+                                        excerpt=summary, weight=w, lang="en"))
+                    break
+
+        items += got
+        status.append(dict(id=rp.get("id") or slug, repo=slug, count=len(got),
+                           ok=bool(got), degraded=degraded,
+                           note="API 限流或失败，已回退 Atom" if degraded else ""))
+        print(f"  GitHub 仓库 {slug}: {len(got)} 条{'（Atom 回退）' if degraded else ''}", file=sys.stderr)
+    return items, status
+
+
+# ---------------- 自然语言 Prompt 源（prompt） ----------------
+# 有些平台没有能用的 RSS（B 站、知乎、Product Hunt、小红书……），写成一句自然语言任务，
+# 由模型用搜索工具找回来，落成 prompt_results.json，再由 collect.py 统一并入候选池：
+# 和 RSS 一样过黑名单、URL/指纹去重、事件聚类、域名配额与打分，避免「prompt 结果绕过去重」的漏洞。
+
+def parse_when(v, now):
+    if isinstance(v, (int, float)):
+        return int(v)
+    s = str(v or "").strip()
+    if not s:
+        return now
+    if s.isdigit():
+        return int(s)
+    ts = _iso_ts(s)
+    if ts:
+        return ts
+    for fmt in ("%Y-%m-%d %H:%M:%S", "%Y-%m-%d %H:%M", "%Y-%m-%d"):
+        try:
+            d = dt.datetime.strptime(s, fmt).replace(tzinfo=dt.timezone.utc)
+            return int(d.timestamp())
+        except Exception:
+            continue
+    return now
+
+
+def load_prompt_results(path, cfg, now):
+    data = load_json(path, {}) if path else {}
+    raw = data.get("items") if isinstance(data, dict) else data
+    pmap = {p.get("id"): p for p in (cfg.get("prompts") or []) if p.get("id")}
+    out = []
+    for r in raw or []:
+        if not isinstance(r, dict):
+            continue
+        title = clean(r.get("title") or "", 200)
+        url = (r.get("url") or "").strip()
+        if not title or not url.startswith("http"):
+            continue
+        pid = (r.get("prompt_id") or "").strip()
+        pc = pmap.get(pid) or {}
+        w = float(r.get("weight") or pc.get("weight") or cfg.get("scoring", {}).get("prompt_default_weight", 1.25))
+        out.append(dict(source="prompt", title=title, url=url, discuss="", points=0, comments=0,
+                        ts=parse_when(r.get("published_at") or r.get("ts") or r.get("date"), now),
+                        excerpt=clean(r.get("summary") or r.get("excerpt") or "", 400), weight=w,
+                        prompt_id=pid or "manual",
+                        lang=r.get("lang") or ("zh" if re.search(r"[\u4e00-\u9fa5]", title) else "en")))
+    return out
 
 
 # ---------------- 文本指纹与聚类 ----------------
@@ -486,8 +676,22 @@ def score_item(item, cfg, seen, now, cluster=None):
                  len(item.get("text") or "") / float(sc.get("hn_ask_len_div", 60.0)))
         if item.get("link_kind") == "external":
             s += float(sc.get("hn_ask_link_bonus", 6.0))
+    elif item["source"] == "github_repo":
+        # 跟踪的仓库：点名的仓库更新本身就是信号，按配置权重给基础分，再由时间衰减负责新旧
+        s += float(sc.get("github_repo_base", 22.0)) * w
+    elif item["source"] == "prompt":
+        # 自然语言源搜回来的条目：没有票数，给一个中等基础分，靠聚类/配额/去重把关
+        s += float(sc.get("prompt_base", 34.0)) * w
     else:
         s += float(sc.get("rss_base", 20.0)) * w
+
+    # 关键词加权：用户在 sources.py set-keywords 里配的 boost 词，命中即加分（有封顶）
+    kws = [k.strip().lower() for k in ((cfg.get("keywords") or {}).get("boost") or []) if k and k.strip()]
+    if kws:
+        hay = f"{item.get('title') or ''} {item.get('excerpt') or ''}".lower()
+        hits = sum(1 for k in kws if k in hay)
+        if hits:
+            s += min(float(sc.get("keyword_boost_cap", 15.0)), hits * float(sc.get("keyword_boost", 5.0)))
 
     # 时间：指数衰减，半衰期默认 20 小时；比线性截断更平滑，旧闻不会突然归零
     half = float(cfg.get("window", {}).get("half_life_hours", 20))
@@ -527,6 +731,10 @@ def guess_category(item, cfg):
         return "tool"
     if item["source"] == "github":
         return "tool"
+    if item["source"] == "github_repo":
+        return "tool" if item.get("update_type") != "commit" else "article"
+    if item["source"] == "prompt":
+        return "article"
     if any(d in host for d in cfg.get("news_domains", [])):
         return "news"
     if re.search(r"\b(tool|cli|app|library|framework|plugin|extension|release|v\d|game)\b",
@@ -535,18 +743,41 @@ def guess_category(item, cfg):
     return "article"
 
 
-def fetch_excerpt(session, url, limit=400):
-    r = get(session, url, timeout=10)
-    if not r or "html" not in (r.headers.get("content-type") or "html"):
-        return ""
-    text = r.text[:400000]
-    for pat in [r'<meta[^>]+property=["\']og:description["\'][^>]+content=["\']([^"\']+)',
-                r'<meta[^>]+name=["\']description["\'][^>]+content=["\']([^"\']+)']:
-        m = re.search(pat, text, re.I)
+# 页面正文抽取出「能读的文字」，存盘给 check.py 做 evidence 逐字核验用：
+# evidence 必须能在 title / excerpt / pages/<id>.txt 里原样找到，而不是模型自己写一句就算数。
+PAGE_NOISE_RE = re.compile(r"(?is)<(script|style|noscript|svg|nav|header|footer|aside|form|template)\b[^>]*>.*?</\1>")
+PAGE_LIMIT = 12000
+
+
+def _meta_desc(raw):
+    for pat in (r'<meta[^>]+(?:property|name)=["\'](?:og:description|description|twitter:description)["\'][^>]+content=["\']([^"\']+)',
+                r'<meta[^>]+content=["\']([^"\']+)["\'][^>]+(?:property|name)=["\'](?:og:description|description)["\']'):
+        m = re.search(pat, raw, re.I)
         if m:
-            return clean(m.group(1), limit)
-    ps = re.findall(r"<p[^>]*>(.{60,}?)</p>", text, re.S)
-    return clean(ps[0], limit) if ps else ""
+            return clean(m.group(1), 400)
+    return ""
+
+
+def fetch_page(session, url, limit=PAGE_LIMIT):
+    """返回 (excerpt, page_text)。取不到或不是 HTML 返回空串，不抛异常。"""
+    r = get(session, url, timeout=12)
+    if not r:
+        return "", ""
+    ctype = (r.headers.get("content-type") or "").lower()
+    raw = r.text[:600000]
+    if "html" not in ctype and "xml" not in ctype and "<html" not in raw[:2000].lower():
+        return "", ""
+    desc = _meta_desc(raw)
+    body = PAGE_NOISE_RE.sub(" ", raw)
+    m = re.search(r"(?is)<article\b[^>]*>(.*?)</article>", body)
+    if not m or len(clean(m.group(1))) < 300:
+        m2 = re.search(r"(?is)<main\b[^>]*>(.*?)</main>", body)
+        m = m2 if m2 and len(clean(m2.group(1))) >= 300 else m
+    chunk = m.group(1) if m and len(clean(m.group(1))) >= 200 else body
+    text = clean(chunk, limit)
+    if not desc:
+        desc = text[:300]
+    return desc, text
 
 
 # ---------------- 主流程 ----------------
@@ -562,6 +793,8 @@ def main():
     ap.add_argument("--health", default=DEFAULT_HEALTH)
     ap.add_argument("--out", default=".brief/today")
     ap.add_argument("--no-github", action="store_true")
+    ap.add_argument("--prompt-results", default="", help="模型搜索后写出的 prompt_results.json（自然语言源结果）")
+    ap.add_argument("--no-pages", action="store_true", help="不为前 N 条存正文快照（默认存到 pages/ 供 evidence 核验）")
     ap.add_argument("--workers", type=int, default=8)
     args = ap.parse_args()
 
@@ -578,8 +811,27 @@ def main():
     asked = fetch_ask_threads(session, cfg, now)
     rss, rstat = fetch_rss(session, cfg.get("feeds", []), now - hours * 3600, cfg, health, args.workers)
     raw += rss + asked
+    rstat["ok"] = rstat.get("ok", 0) + (1 if asked else 0)  # Ask 线程算一个可用来源
+    repo_items, repo_status = [], []
     if not args.no_github:
         raw += fetch_github(session, cfg, days=cfg.get("github_days", 10))
+        repo_items, repo_status = fetch_repos(session, cfg, now)
+        raw += repo_items
+    prompt_items = []
+    prompts_cfg = cfg.get("prompts") or []
+    prompt_status = []
+    if args.prompt_results:
+        prompt_items = load_prompt_results(args.prompt_results, cfg, now)
+        raw += prompt_items
+    for pc in prompts_cfg:
+        pid = pc.get("id")
+        n = sum(1 for i in prompt_items if i.get("prompt_id") == pid)
+        prompt_status.append(dict(id=pid, name=pc.get("name"), enabled=pc.get("enabled", True),
+                                  count=n, expected=False))
+        print(f"  Prompt 源「{pc.get('name')}」: {n} 条"
+              + ("" if n else " ← 还没搜；按 SKILL.md 第 2 步用搜索工具补齐后写 prompt_results.json"), file=sys.stderr)
+    if prompt_items:
+        print(f"  Prompt 结果: {len(prompt_items)} 条", file=sys.stderr)
 
     print("[2/4] 过滤 / 去重", file=sys.stderr)
     blacklist = set(cfg.get("blacklist_hosts", []))
@@ -592,7 +844,8 @@ def main():
     known_fp = {k: v for k, v in known_fp.items() if v >= fp_cut}
     # URL 也归一再比一次：同一项目换个标题再出现（Ask 线程尤其常见）时，指纹抓不住
     known_urls = {norm_url(u) for u in (seen.get("urls") or [])}
-    seen_sig, items, dropped_dup, dropped_url = set(), [], 0, 0
+    kw_excl = [k.strip().lower() for k in ((cfg.get("keywords") or {}).get("exclude") or []) if k and k.strip()]
+    seen_sig, items, dropped_dup, dropped_url, dropped_kw = set(), [], 0, 0, 0
     for it in raw:
         if not it.get("title") or not it.get("url"):
             continue
@@ -601,6 +854,9 @@ def main():
             continue
         path = urllib.parse.urlparse(it["url"]).path or "/"
         if NOISE_HOST.match(host) or NOISE_PATH.search(path) or NOISE_TITLE.match(it["title"].strip()):
+            continue
+        if kw_excl and any(k in f"{it.get('title') or ''} {it.get('excerpt') or ''}".lower() for k in kw_excl):
+            dropped_kw += 1
             continue
         if norm_url(it["url"]) in known_urls:
             dropped_url += 1
@@ -618,7 +874,8 @@ def main():
         it["id"] = hashlib.md5(it["url"].encode()).hexdigest()[:8]
         it["category"] = guess_category(it, cfg)
         items.append(it)
-    print(f"  指纹去重 {dropped_dup} 条，URL 去重 {dropped_url} 条，剩 {len(items)} 条", file=sys.stderr)
+    print(f"  指纹去重 {dropped_dup} 条，URL 去重 {dropped_url} 条，关键词屏蔽 {dropped_kw} 条，"
+          f"剩 {len(items)} 条", file=sys.stderr)
 
     print("[3/4] 聚类 / 打分", file=sys.stderr)
     # 先用不含交叉加成的基础分排序，再以基础分最高的条目为锚聚类，最后叠加加成
@@ -633,6 +890,8 @@ def main():
     caps = cfg.get("scoring", {}).get("source_caps", {}) or {}
     cap_hn = int(caps.get("hn", 10))
     cap_gh = int(caps.get("github", 6))
+    cap_ghr = int(caps.get("github_repo", 4))
+    cap_prompt = int(caps.get("prompt", 3))
     cap_ask = int(caps.get("hn_ask", 3))
     cap_feed = int(caps.get("rss", 2))
     picked, per_host, per_src, per_cluster = [], {}, {}, {}
@@ -650,6 +909,10 @@ def main():
             key, limit = "hn", cap_hn
         elif it["source"] == "github":
             key, limit = "github", cap_gh
+        elif it["source"] == "github_repo":
+            key, limit = "github_repo", cap_ghr
+        elif it["source"] == "prompt":
+            key, limit = "prompt", cap_prompt
         elif it["source"] == "hn_ask":
             key, limit = "hn_ask", cap_ask
         else:
@@ -670,10 +933,33 @@ def main():
     for rank, it in enumerate(picked):
         it["tier"] = "full" if rank < full_n else "summary"
     if full_n:
-        print(f"[4/4] 为前 {full_n} 条补抓摘要", file=sys.stderr)
-        for it in picked[:full_n]:
-            if len(it.get("excerpt") or "") < 80:
-                it["excerpt"] = fetch_excerpt(session, it["url"]) or it.get("excerpt", "")
+        print(f"[4/4] 为前 {full_n} 条补抓摘要并存正文快照", file=sys.stderr)
+        pages_dir = os.path.join(args.out, "pages")
+        if not args.no_pages:
+            os.makedirs(pages_dir, exist_ok=True)
+        saved = 0
+
+        def _grab(rank_item):
+            rank, it = rank_item
+            desc, text = fetch_page(session, it["url"])
+            return rank, it, desc, text
+
+        with cf.ThreadPoolExecutor(max_workers=min(args.workers, full_n)) as ex:
+            results = list(ex.map(_grab, list(enumerate(picked[:full_n]))))
+        for rank, it, desc, text in results:
+            if len(it.get("excerpt") or "") < 80 and desc:
+                it["excerpt"] = desc[:400]
+            if args.no_pages or len(text) < 200:
+                continue
+            fn = f"pages/{rank:02d}.txt"
+            try:
+                with open(os.path.join(args.out, fn), "w", encoding="utf-8") as fh:
+                    fh.write(f"URL: {it['url']}\nTITLE: {it['title']}\n\n{text}")
+                it["page_file"] = fn
+                saved += 1
+            except Exception:
+                pass
+        print(f"  正文快照 {saved}/{full_n} 条 → {pages_dir}", file=sys.stderr)
 
     cross = sum(1 for i in picked if len(((i.get("cluster") or {}).get("hosts")) or []) >= 2)
     stats = dict(
@@ -684,9 +970,12 @@ def main():
         feeds_skipped=rstat.get("skipped", 0),
         raw_items=len(raw),
         ask_items=len(asked),
+        repo_items=len(repo_items),
+        prompt_items=len(prompt_items),
         after_dedup=len(items),
         dropped_fingerprint=dropped_dup,
         dropped_url=dropped_url,
+        dropped_keyword=dropped_kw,
         candidates=len(picked),
         cross_source=cross,
         clusters=len({(i.get("cluster") or {}).get("size") for i in picked if i.get("cluster")}),
@@ -696,7 +985,11 @@ def main():
     os.makedirs(args.out, exist_ok=True)
     out_file = os.path.join(args.out, "candidates.json")
     json.dump(dict(generated_at=dt.datetime.now().astimezone().isoformat(timespec="seconds"),
-                   stats=stats, ask_items=asks[:20], items=picked),
+                   stats=stats, ask_items=asks[:20],
+                   repo_status=repo_status, prompt_status=prompt_status,
+                   prompts=[dict(id=p.get("id"), name=p.get("name"), prompt=p.get("prompt"),
+                                 category=p.get("category"), enabled=p.get("enabled", True)) for p in prompts_cfg],
+                   items=picked),
               open(out_file, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
     print(f"\n候选 {len(picked)} 条 → {out_file}")

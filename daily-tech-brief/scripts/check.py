@@ -9,6 +9,7 @@
 退出码：0 = 无错误；1 = 有 ERROR。ERROR 必须改完再渲染，WARN 建议改。
 """
 import argparse
+import html
 import json
 import os
 import re
@@ -65,6 +66,15 @@ def collect_numbers(s):
     return {m.group(0) for m in NUM_RE.finditer(s or "")}
 
 
+def norm_txt(s):
+    """压缩成便于逐字比对的形式：小写、去 markdown 标记、弯引号拉直、空白归一。"""
+    s = html.unescape(s or "").lower()
+    s = s.replace("\u2019", "'").replace("\u2018", "'").replace("\u201c", '"').replace("\u201d", '"')
+    s = re.sub(r"[`*_~#>|]+", "", s)
+    s = re.sub(r"\s+", " ", s)
+    return s.strip()
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--picks", required=True)
@@ -81,10 +91,28 @@ def main():
     c = json.load(open(args.candidates, encoding="utf-8"))
     cand = {norm_url(i["url"]): i for i in c.get("items", [])}
 
-    # 证据池：候选的标题 + 摘要 + 抓到的正文摘要，都可以作为数字出处
-    evidence_pool = {}
+    # 事实语料：候选的 标题 + 摘要 + collect.py 落盘的正文快照 pages/*.txt。
+    # evidence 只能引用其中逐字出现过的片段；数字也必须在语料里出现过——
+    # 模型写进 evidence 的内容不再反向并入语料（堵住自己证明自己的循环）。
+    base_dir = os.path.dirname(os.path.abspath(args.candidates))
+    corpus, page_ok, pages_missing = {}, {}, 0
     for k, v in cand.items():
-        evidence_pool[k] = " ".join([v.get("title") or "", v.get("excerpt") or ""])
+        parts = [v.get("title") or "", v.get("excerpt") or ""]
+        pf = v.get("page_file")
+        if pf:
+            full = os.path.join(base_dir, pf)
+            if os.path.exists(full):
+                try:
+                    parts.append(open(full, encoding="utf-8").read())
+                    page_ok[k] = True
+                except Exception:
+                    pages_missing += 1
+            else:
+                pages_missing += 1
+        corpus[k] = " ".join(parts)
+    norm_corpus = {k: norm_txt(v) for k, v in corpus.items()}
+    evidence_pool = dict(corpus)
+    verified, ev_total = 0, 0
 
     for field in ("date", "issue_title", "lead"):
         if not p.get(field):
@@ -141,10 +169,17 @@ def main():
                 r.w("length", f"「{it.get('title')}」{n} 字，建议 40–90 字")
             if name == "新工具" and n > 80:
                 r.w("length", f"工具「{it.get('title')}」{n} 字，建议 20–50 字")
-            if it.get("evidence"):
-                evidence_pool[u] = evidence_pool.get(u, "") + " " + it["evidence"]
-            elif u in cand:
-                r.w("evidence", f"「{it.get('title')}」没有 evidence，数字无法溯源")
+            ev = (it.get("evidence") or "").strip()
+            if ev and u in cand:
+                ev_total += 1
+                if norm_txt(ev) in norm_corpus.get(u, ""):
+                    verified += 1
+                elif page_ok.get(u):
+                    r.e("evidence", f"「{it.get('title')}」的 evidence 不是原文逐字片段：{ev[:40]}")
+                else:
+                    r.w("evidence", f"「{it.get('title')}」的 evidence 未能在素材中逐字找到（该条没有正文快照，无法核验）")
+            elif not ev and u in cand:
+                r.w("evidence", f"「{it.get('title')}」没有 evidence")
             all_text.append(it.get("text") or "")
 
     # ---- 一句话 ----
@@ -187,7 +222,9 @@ def main():
 
     print(f"校验 {args.picks}")
     print(f"候选池 {len(cand)} 条 | 采用 {sum(counts.values()) + (1 if lead.get('title') else 0)} 条 "
-          f"| 栏目 {counts}")
+          f"| 栏目 {counts} | 正文快照 {len(page_ok)} 条"
+          + (f"（{pages_missing} 条引用了缺失快照）" if pages_missing else ""))
+    print(f"evidence 逐字命中 {verified}/{ev_total} 条")
     code = r.dump()
     if args.strict and r.warn:
         print("--strict：提醒也算失败")

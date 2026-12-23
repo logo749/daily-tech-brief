@@ -60,7 +60,7 @@ def main():
 
     cfg = load(args.config, {})
     health = load(args.health, {})
-    feeds = cfg.get("feeds", [])
+    feeds = [f for f in cfg.get("feeds", []) if not f.get("disabled") and f.get("enabled", True) is not False]
 
     if args.show:
         ok = sum(1 for f in feeds if health.get(f["name"], {}).get("ok"))
