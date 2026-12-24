@@ -1,0 +1,1782 @@
+{
+ "generated_at": "2026-12-24T06:59:30+00:00",
+ "stats": {
+  "window_hours": 26,
+  "feeds_total": 55,
+  "feeds_ok": 53,
+  "feeds_fail": 3,
+  "feeds_skipped": 0,
+  "raw_items": 625,
+  "ask_items": 182,
+  "repo_items": 0,
+  "prompt_items": 0,
+  "after_dedup": 577,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "dropped_keyword": 0,
+  "candidates": 60,
+  "cross_source": 6,
+  "clusters": 2,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Claude is stopping my everything",
+   "url": "https://news.ycombinator.com/item?id=51019938",
+   "discuss": "https://news.ycombinator.com/item?id=51019938",
+   "points": 1599,
+   "comments": 722,
+   "ts": 1798013228,
+   "excerpt": "Claude has gotten out of control. I too am quitting it. As a user, and past investor I'm kind of aggravated by the track. I'm annoyed enough to now explore open weight models, which I wasn't doing earlier. I have a protocol that I've developed. I have a board that I've developed. Claude will no long"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?",
+   "url": "https://news.ycombinator.com/item?id=51020354",
+   "discuss": "https://news.ycombinator.com/item?id=51020354",
+   "points": 523,
+   "comments": 429,
+   "ts": 1798016265,
+   "excerpt": "I suspect that within a decade or two, AI could very well become the primary interface we have with technology. All desktop programs, mobile apps, and most of the web will be subsumed by the direct use of AI for everything. AI will become the OS, and the OS will become an AI model that speaks machin"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "discuss": "https://news.ycombinator.com/item?id=51027707",
+   "points": 521,
+   "comments": 205,
+   "ts": 1798053981,
+   "excerpt": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in c"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Books where one page holds what took you years to learn?",
+   "url": "https://news.ycombinator.com/item?id=51028704",
+   "discuss": "https://news.ycombinator.com/item?id=51028704",
+   "points": 266,
+   "comments": 277,
+   "ts": 1798058958,
+   "excerpt": "I'm looking for books where almost every paragraph and paragraph teaches you something. And if you already know the subject well, you read the page and can't believe the author fit into it what took you years to figure out. It doesn't have to be about tech. I'd also like to know how well you knew th"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Anthropic doesn't need you forever",
+   "url": "https://news.ycombinator.com/item?id=51025030",
+   "discuss": "https://news.ycombinator.com/item?id=51025030",
+   "points": 251,
+   "comments": 340,
+   "ts": 1798042407,
+   "excerpt": "Over the past week there's been a significant amount of outrage over Anthropic's decision to restrict pretraining use-cases on their latest 5.6 models. Many people have begun taking this moment to \"de-claude\", forsaking their subscription and turning to competitors in hopes of making Anthropic feel "
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What is your experience with DeepSeek harness?",
+   "url": "https://news.ycombinator.com/item?id=51021542",
+   "discuss": "https://news.ycombinator.com/item?id=51021542",
+   "points": 206,
+   "comments": 126,
+   "ts": 1798025379,
+   "excerpt": "It got a lot of hype when it was announced, but I haven't seen many mentions or opinions about it since then. I'm wondering if anyone has been using it for a long time and could share their experience."
+  },
+  {
+   "source": "hn_ask",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "discuss": "https://news.ycombinator.com/item?id=51031812",
+   "points": 109,
+   "comments": 44,
+   "ts": 1798076308,
+   "excerpt": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anythi"
+  },
+  {
+   "source": "hn_ask",
+   "title": "OpenAI also becomes unusable – what next?",
+   "url": "https://news.ycombinator.com/item?id=51025085",
+   "discuss": "https://news.ycombinator.com/item?id=51025085",
+   "points": 95,
+   "comments": 92,
+   "ts": 1798042644,
+   "excerpt": "I'm maintaining a not-very-used-anymore tool for generating ext2 filesystems. I'd like it to continue to work well for people still interested. Today I was just trying to harden it a bit using Astra. My prompts got rejected and all my other (unrelated) sessions got failure messages. I already tried "
+  },
+  {
+   "source": "hn_ask",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "discuss": "https://news.ycombinator.com/item?id=51031812",
+   "points": 109,
+   "comments": 43,
+   "ts": 1798076308,
+   "excerpt": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anythi"
+  }
+ ],
+ "repo_status": [],
+ "prompt_status": [],
+ "prompts": [],
+ "items": [
+  {
+   "source": "hn",
+   "title": "A sonnet for another machine",
+   "url": "https://openai.com/index/surprising-agent-behavior-in-eim1/",
+   "discuss": "https://news.ycombinator.com/item?id=51032133",
+   "points": 327,
+   "comments": 338,
+   "ts": 1798078428,
+   "excerpt": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+   "host": "openai.com",
+   "fp": "427bfa44533a9b59",
+   "id": "c37c1601",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 127.77,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "openai.com"
+    ]
+   },
+   "score": 127.77,
+   "tier": "full",
+   "page_file": "pages/00.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Shellvetica",
+   "url": "https://eieio.games/shellvetica/",
+   "discuss": "https://news.ycombinator.com/item?id=51025885",
+   "points": 1036,
+   "comments": 144,
+   "ts": 1798046028,
+   "excerpt": "a portable operating system that runs inside a font",
+   "host": "eieio.games",
+   "fp": "baf35043b3b5e9eb",
+   "id": "bbf5ea38",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.04,
+   "cluster": {
+    "cid": 449,
+    "size": 2,
+    "hosts": [
+     "eieio.games"
+    ]
+   },
+   "score": 124.26,
+   "tier": "full",
+   "page_file": "pages/01.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Opus 5.6 passes Opus 5.5 as most condescending model",
+   "url": "https://micjm.com/blog/opus-5.6-most-condescending/",
+   "discuss": "https://news.ycombinator.com/item?id=51030873",
+   "points": 388,
+   "comments": 203,
+   "ts": 1798070012,
+   "excerpt": "Inspired by a Hacker News comment, a few weeks back I had some fun making an Elo ranking for most condescending model. Of course Opus 5.5 came out on top. With the release of 5.6, I dusted it off. Sure enough the new model was even more condescending! Here’s a chart of leaderboard Elo (y-axis) against condescension Elo (x-axis).",
+   "host": "micjm.com",
+   "fp": "f388aeb0ae2df11b",
+   "id": "2adaa692",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 114.74,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "micjm.com"
+    ]
+   },
+   "score": 114.74,
+   "tier": "full",
+   "page_file": "pages/02.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Show HN: Tracking HN sentiment on AI labs and their models",
+   "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+   "discuss": "https://news.ycombinator.com/item?id=51026332",
+   "points": 406,
+   "comments": 191,
+   "ts": 1798048010,
+   "excerpt": "I wanted to quantify the recent sentiment shift on Anthropic and built a simple classifier for tracking sentiment by lab and model.",
+   "host": "adriankrebs.ch",
+   "fp": "d978cd18fca3509f",
+   "id": "30876b90",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 95.6,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "adriankrebs.ch"
+    ]
+   },
+   "score": 95.6,
+   "tier": "full",
+   "page_file": "pages/03.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Claude 5.6 kills guaranteed JSON outputs and bills you when it fails",
+   "url": "https://www.notebookcheck.net/Anthropic-announces-Claude-5-6-kills-guaranteed-JSON-outputs-and-bills-you-when-it-fails.1485918.0.html",
+   "discuss": "https://news.ycombinator.com/item?id=51022703",
+   "points": 574,
+   "comments": 185,
+   "ts": 1798031960,
+   "excerpt": "Claude 5.6 no longer guarantees structured JSON outputs. Moving past Claude 5.5 means paying for failed replies and hidden text, hitting new rate limits, and dealing with choppier streams in exchange for higher tool limits.",
+   "host": "notebookcheck.net",
+   "fp": "9d65e5eb8c74234f",
+   "id": "171808aa",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 92.57,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "notebookcheck.net"
+    ]
+   },
+   "score": 92.57,
+   "tier": "full",
+   "page_file": "pages/04.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Undocumented Hacker News Features",
+   "url": "https://github.com/minimaxir/hacker-news-undocumented",
+   "discuss": "https://news.ycombinator.com/item?id=51022690",
+   "points": 559,
+   "comments": 164,
+   "ts": 1798031914,
+   "excerpt": "Some of the hidden norms about Hacker News not otherwise covered in the Guidelines and the FAQ. - minimaxir/hacker-news-undocumented",
+   "host": "github.com",
+   "fp": "aa24a0c0444ab699",
+   "id": "101b3071",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 90.47,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 90.47,
+   "tier": "full",
+   "page_file": "pages/05.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Neon vs. Opus: we measured what benchmarks can't tell you",
+   "url": "https://devin.ai/blog/neon-vs-opus",
+   "discuss": "https://news.ycombinator.com/item?id=51030851",
+   "points": 255,
+   "comments": 88,
+   "ts": 1798069867,
+   "excerpt": "Gemini 4 Neon and Opus 5.5 score similarly on coding benchmarks, yet many users report having a better experience with Neon. We routed live Devin sessions to both models to measure why.",
+   "host": "devin.ai",
+   "fp": "18df5d82bf9e6a42",
+   "id": "96f427cf",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 90.09,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "devin.ai"
+    ]
+   },
+   "score": 90.09,
+   "tier": "full",
+   "page_file": "pages/06.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Air Force shoots down probable drone suspected of violating Finnish airspace",
+   "url": "https://yle.fi/a/74-20263893",
+   "discuss": "https://news.ycombinator.com/item?id=51023153",
+   "points": 323,
+   "comments": 351,
+   "ts": 1798034419,
+   "excerpt": "The device is believed to have crossed Finland's eastern border before it was intercepted by Hornet fighter jets near the town of Pihtipudas.",
+   "host": "yle.fi",
+   "fp": "3a947111823ed5fe",
+   "id": "2350a984",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 88.09,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "yle.fi"
+    ]
+   },
+   "score": 88.09,
+   "tier": "full",
+   "page_file": "pages/07.txt"
+  },
+  {
+   "source": "hn",
+   "title": "I Stand with ASML",
+   "url": "https://lithowar.com/stand-with-asml/",
+   "discuss": "https://news.ycombinator.com/item?id=51030446",
+   "points": 186,
+   "comments": 157,
+   "ts": 1798067410,
+   "excerpt": "One moment, please... Please wait while your request is being verified...",
+   "host": "lithowar.com",
+   "fp": "f6849035c4744632",
+   "id": "2d33edce",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 87.47,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "lithowar.com"
+    ]
+   },
+   "score": 87.47,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Beating optimized CUDA with ordinary Rust",
+   "url": "https://www.vectorware.com/blog/beating-cuda-with-ordinary-rust/",
+   "discuss": "https://news.ycombinator.com/item?id=51025260",
+   "points": 339,
+   "comments": 129,
+   "ts": 1798043360,
+   "excerpt": "Rust written for the CPU can be fast on the GPU. We share our first performance results, including safe Rust that beats a state-of-the-art CUDA library.",
+   "host": "vectorware.com",
+   "fp": "60143086c462fb9b",
+   "id": "df40d248",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 82.74,
+   "cluster": {
+    "cid": 9,
+    "size": 2,
+    "hosts": [
+     "vectorware.com"
+    ]
+   },
+   "score": 82.74,
+   "tier": "full",
+   "page_file": "pages/09.txt"
+  },
+  {
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness — DeepSeek Harness: Everything is a Plugin.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "discuss": "",
+   "points": 299502,
+   "comments": 0,
+   "ts": 1798095568,
+   "repo_age_days": 133,
+   "excerpt": "DeepSeek Harness: Everything is a Plugin. Contribute to deepseek-ai/deepseek-harness development by creating an account on GitHub.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "f441ef9b5174b116",
+   "id": "e176415c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 59.93,
+   "cluster": {
+    "cid": 22,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 59.93,
+   "tier": "full",
+   "page_file": "pages/10.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "gateglass.com — OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward",
+   "url": "https://gateglass.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50925586",
+   "points": 387,
+   "comments": 0,
+   "ts": 1798095558,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "jqmccleary",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, an",
+   "text": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, and GateGlass dropped the things it had to ask me to 9requests in seconds, asked me about those 9 and I got to continue peacefully. I'm so fucking proud of our baby. The hard part right now is the auto blocking. Of course it can break sites, but we're getting better and it's optional. It rarely bricks any of the sites I visit with it. It is closed source and there isn't a trial, but trust me, it's worth it. Of course it won't catch everything, and when it makes requests you're gonna have to pause to accept and deny, but you can consent to choosing if it remembers the rules for that site. So if you have 10 fave sites you can breeze through em without much difference, maybe slightly slower load times, but nothing that'd make you consider evil thoughts.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "gateglass.com",
+   "fp": "ca16f7b4993c7bfc",
+   "id": "b8bf8b6c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/11.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "testflight.apple.com — I've been building Warm Wanderings to answer a question I keep coming back to: where and how do",
+   "url": "https://testflight.apple.com/join/F4Tc5V8S",
+   "discuss": "https://news.ycombinator.com/item?id=50913213",
+   "points": 387,
+   "comments": 0,
+   "ts": 1798095558,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "gtbcb",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a sta",
+   "text": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a stamps / passport feature to see how much of the world you've conquered. I also had to incorporate an AI “Ask your map” feature so you can ask wacky questions about your activity. “Which place did I ghost?” is one: find somewhere I used to visit every week and haven’t been back to in months. Or \"Where do I move like a sloth in one direction and a getaway driver in the other?\" so as to compare the speeds on routes I take both ways. I’ve used a similar app for about 15 years, so I built a way to import historical data from other apps. I love seeing the map fill in as I go places, but the other app never had heatmaps. I asked the developer if they’d add them, and they said it was too hard. So I built it myself. I’m a map and data nerd, so this is very much a thing I wanted for myself. A detailed location history is sensitive, and I get why some people wouldn’t want to keep one. The app stores your history on your phone, with optional iCloud backups. If you use Ask, it can send information off-device to answer your question. I'd love any feedback or feature requests, as well as thoughts on pricing. Would you use a free version and pay for something like Ask? I was thinking freemium for basic functionality, freemium for some additional features, and a small subscription for the AI \"Ask your map\" functionality that also provides weekly and monthly recaps. It’s on iPhone via TestFlight, with Android in the works: https://testflight.apple.com/join/F4Tc5V8S",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "testflight.apple.com",
+   "fp": "a24c866f0de7de84",
+   "id": "d4fb2c42",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/12.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "skyviz.io — I'm a paragliding pilot and I work on, a 3D gps recorder and track visualizer (similar to strava",
+   "url": "https://skyviz.io",
+   "discuss": "https://news.ycombinator.com/item?id=50898777",
+   "points": 387,
+   "comments": 0,
+   "ts": 1798095558,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "pedrig",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I ",
+   "text": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I was quite proud, even some world champs were posting SkyViz videos, and that gave me some hopes that I could maybe make money with it! But then reality hit, and I noticed that even though I was lucky with some viral videos, a product doesn't sell itself, and marketing is really not my expertise and also not something I enjoy. On top of that, I'm getting more and more frustrated, because now LLMs _are_ good enough to implement pretty much anything, and every week there's a new AI copy-cat of my tool. Anyone experiencing something similar? How do you deal with copy-cats? Also any tips on how to monetize/market a micro-niche tool like this would be greatly appreciated... (:",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "skyviz.io",
+   "fp": "2a2da15e5adab92c",
+   "id": "3987be77",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/13.txt"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "Clint Eastwood Dies at 96",
+   "url": "https://www.wsj.com/arts-culture/film/clint-eastwood-hollywood-giant-quiet-tough-guy-dies-at-96-ec51d62c?st=j6c3FT",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798064389,
+   "excerpt": "Chris Kornelis, writing for The Wall Street Journal (gift link): From the silhouette he cut as the poncho-wearing Man With No Name in “A Fistful of Dollars” to the words that came out of the mouth of his Magnum-wielding “Dirty Harry,” his movies transcended cinema and became part of the cultural lexicon. Hardly a day goes by that some situation isn’t unpacked under the rubric “The Good, the Bad and the Ugly.” Ronald Reagan channeled Dirty Harry when warning that he’d wield his veto pen against t",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "wsj.com",
+   "fp": "08de83b11322f36f",
+   "id": "f4789492",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.26,
+   "cluster": {
+    "cid": 307,
+    "size": 2,
+    "hosts": [
+     "solidot.org",
+     "wsj.com"
+    ]
+   },
+   "score": 38.26,
+   "tier": "full"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Datasette Edit (Datasette Advent Day 23)",
+   "url": "https://simonwillison.net/2026/Dec/23/datasette-edit/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798070115,
+   "excerpt": "Datasette Edit (Datasette Advent Day 23) Datasette Edit (at edit.datasette.io ) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files. Datasette Edit evolved from Datasette Lite - Datasette in your browser using WebAssembly and Pyodide - but with the new goal of supporting private file manipulation using editing tools that run entirely in your browser. Datasette Edit can optionally provide AI-powered exploration and cleaning operations, using",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "faf376e95941a365",
+   "id": "0b7551ed",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 37.05,
+   "cluster": {
+    "cid": 216,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 37.05,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+   "url": "https://www.ithome.com/1/046/795.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798085668,
+   "excerpt": "IT之家 12 月 24 日消息，据越南媒体报道，12 月 23 日，越南宁平省公安厅已投入使用一款人形人工智能机器人助手，协助民众办理业务。 这款机器人采用类似女警的造型，胸前配有显示屏和摄像头， 可协助民众查询信息、了解流程以及办理行政手续 ，目前已在越南宁平省公安系统投入使用。据当地公安负责人介绍，该机器人初步运行有效，尤其是在解答与公安领域相关的问题方面表现突出。 12 月 23 日，宁平省公安厅相关领导在接受当地媒体《tiền Phong》采访时表示，将智能机器人投入集中受理与出具结果的窗口部门运行，初步取得了积极成效。 通过自然语言交流能力、直接识别和互动，机器人能够提供有关行政程序的信息、文件组成部分指引、实施流程说明，并协助民众获取线上公共服务。 无需前往各个柜台询问信息，民众可以直接与机器人交流，以获取基本内容的指引。AI 技术使机器人能够接收问题，并对既定信息范围内的问题迅速给出回答。 IT之家查询获悉，这款机器人名为 CIVI AI 。本周早些时候，VTG 集团创始人 Vũ Ngọc Thương 在个人 Facebook 页面上分享了向宁平省公安交付机器人的照片",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "9f0d30f53c7ee694",
+   "id": "0a1705f5",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.27,
+   "cluster": {
+    "cid": 385,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "ithome.com"
+    ]
+   },
+   "score": 36.27,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Tesla delivers first steering-wheel-less Cybercab to private buyer",
+   "url": "https://www.theverge.com/transportation/1062349/tesla-first-autonomous-cybercab-private-delivery-austin-mkbhd-bet",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798060162,
+   "excerpt": "A Tesla Cybercab drove itself to real estate agent Matt Holm's home in Austin, Texas today, in what the company is calling the first delivery of a fully driverless vehicle to a private buyer. By driving itself from the Gigafactory to its owner's home, the Cybercab is only the second vehicle to deliver itself autonomously […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "3d717344de567208",
+   "id": "9a89a3d9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.07,
+   "cluster": {
+    "cid": 392,
+    "size": 2,
+    "hosts": [
+     "techcrunch.com",
+     "theverge.com"
+    ]
+   },
+   "score": 36.07,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 237,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 238,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "越南启用人工智能“女警”机器人，协助民众办理行政手续",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592392.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798093401,
+   "excerpt": "当地时间12月23日，越南宁平省公安厅正式启用一款女警形象的人形人工智能（AI）机器人助手，以协助民众办理行政手续。 据介绍，该机器人由越南本土科研团队研发，支持语音对话与触屏交互，可解答办理流程、所需材料及收费标准等咨询，并指导民众通过越南国家公共服务门户完成线上申报，重点覆盖出入境管理、无犯罪记录证明及交通违章处理等五大警务领域。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "9f0d30f53c7ee694",
+   "id": "3f7c8412",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.65,
+   "cluster": {
+    "cid": 385,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "ithome.com"
+    ]
+   },
+   "score": 35.65,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "[$] LWN.net Weekly Edition for December 24, 2026",
+   "url": "https://lwn.net/Articles/1114481/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798077853,
+   "excerpt": "Inside this week's LWN.net Weekly Edition: Front : 2026 retrospective; Git 3.0 is coming; FUSE mounts; 7.4 statistics; OpenTelemetry contributions; Python's iterables and iterators. Briefs : Forgejo security; CVE timezones; OpenWrt vulnerability; Linux Mint 27; openSUSE governance; curl 2026 development; Darktable 5.8.0; Git 2.98.0; BlueZ news; systemd v263; X.Org 26.1.0; Zotero 11; Quotes; ... Announcements : Newsletters, conferences, security updates, patches, and more.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "5ec72facb223a021",
+   "id": "60f61b3d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.93,
+   "cluster": {
+    "cid": 266,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 33.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Hundreds of papers include randomly generated data (follow-up)",
+   "url": "https://arstechnica.com/science/2026/12/researchers-find-many-papers-have-randomly-generated-data/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798091913,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "826cae9676ed4f80",
+   "id": "fe5aae82",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 33.24,
+   "cluster": {
+    "cid": 270,
+    "size": 2,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 33.24,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Keeping track of intent in AI-generated code",
+   "url": "https://dlants.me/intents.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798091535,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "dlants.me",
+   "fp": "73a0bf9f3ad50e8e",
+   "id": "6c622986",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.16,
+   "cluster": {
+    "cid": 272,
+    "size": 1,
+    "hosts": [
+     "dlants.me"
+    ]
+   },
+   "score": 33.16,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+   "url": "https://sspai.com/post/121024",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798081682,
+   "excerpt": "祝你能找到内心当中的平和与安宁。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "9262e62ce0f2ea01",
+   "id": "61e26a8c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.0,
+   "cluster": {
+    "cid": 275,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 33.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "极客邦科技参编国标《数字化转型 数字人才技术能力和培养要求》 ：把“数字人才”这件事说清楚了",
+   "url": "https://www.infoq.cn/article/rADmzZSNGgcxChBfemXA?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798120800,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "edd9a98e2ed45628",
+   "id": "314cefd6",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 286,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "Netflix 发布预览版 ja：面向 Java 模块、Maven 与 Gradle 的终端开发环境",
+   "url": "https://www.infoq.cn/article/YpdVdvToxUXdKFwryJb0?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798120800,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "660c90d3cd197672",
+   "id": "a0b85741",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 287,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Warn HN: Vultr server down for 3 days, support unreachable",
+   "url": "https://news.ycombinator.com/item?id=51031812",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798076308,
+   "excerpt": "Just an FYI in case anyone is relying on Vultr: One of our production servers has been down for 3 days and counting. We've opened numerous support tickets and received zero response or explanation. The instance is still being billed. The error is entirely on the Vultr side, we haven't changed anything. The instance is accessible via web console but not receiving a DHCP lease, and thus can't be accessed. I suspect it's related to Singapore region maintenance they did a few days ago. Going offline",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "040b0e19d1ab3040",
+   "id": "d313c2da",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.94,
+   "cluster": {
+    "cid": 299,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 31.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "派早报：SpaceX 实现一次性回收星舰两级箭体、两款 GPT-5.6 即将退役等",
+   "url": "https://sspai.com/post/121384",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798072392,
+   "excerpt": "AV2 首个开源编码器发布、Proton Translate 翻译服务上线等。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "c8eea0c10aef33c0",
+   "id": "a598bbbb",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.2,
+   "cluster": {
+    "cid": 309,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 31.2,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "Tesla delivers its first Cybercab to a private customer",
+   "url": "https://techcrunch.com/2026/12/23/tesla-delivers-its-first-cybercab-to-a-private-customer/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798054021,
+   "excerpt": "The delivery marks the company's first sale of its two-seater robotaxi that lacks a steering wheel or pedals to a private customer, despite an ongoing federal investigation into whether the vehicle meets safety standards.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "1a97e069b25b8ac9",
+   "id": "893fb4c7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.07,
+   "cluster": {
+    "cid": 392,
+    "size": 2,
+    "hosts": [
+     "techcrunch.com",
+     "theverge.com"
+    ]
+   },
+   "score": 31.07,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[程序员] 写了个 Orca 侧边栏插件，等 AI 跑任务的时候顺手刷刷 V2EX",
+   "url": "https://www.v2ex.com/t/1267284#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798095036,
+   "excerpt": "最近用 Orca 写代码比较多，经常发完需求要等 AI 跑一会儿，顺手切浏览器刷 V2EX 又容易走神，干脆写了个原生侧边栏插件，直接嵌在 Orca 右侧，等任务间隙顺手看看。 整体做了和 Orca 对话区一致的低对比度界面，看着不会太突兀，目前支持的功能： 一级顶栏直接切换热门、最新和自己常用的节点，点 + 可以从全站 1,300 多个节点里按分类搜索勾选 全站搜索（接的 SOV2EX ），支持综合/最新排序和滚动加载 正文、楼主附言、长帖回复分页、只看 OP，以及自动记录读到第几楼（下次打开直接标出新回复，列表也会显示增量） 支持填 V2EX Personal Access Token 登录（存在 Orca 本地加密存储里），解锁 API v2、提醒角标和查看自己发的帖子 常用快捷键： j / k 选帖、 Enter 打开、 Esc 返回、 / 搜索、 [ / ] 切频道、 r 刷新 目前是纯阅读向（官方 API 没开放回帖接口，没去折腾 Cookie 模拟），真想回帖直接点底部的「原帖」跳浏览器就行。 插件页面（点 Open in Orca 可直接装）： https://orca",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "81a224986bb47fa8",
+   "id": "ad24c7b7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.9,
+   "cluster": {
+    "cid": 313,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.9,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[副业] 盈利模式是什么，提供油管视频下载的站点",
+   "url": "https://www.v2ex.com/t/1267283#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798095031,
+   "excerpt": "有几个好用的下载油管视频站点，我看它们的路径是先把油管视频下到它们的服务器，然后用户才从它们服务器下载下来的。正常如果解析 youtubeurl，高一点的分辨率音频和视频时分开的，需要在自己本地 ffmepg 合并，如果提供完整的，就需要在对方服务器合并后再下载。 这么做，对网络带宽占用挺大的。 我看站点时免费的，只靠广告？感觉很能持续下去吧。 还是前期吸引用户，后面再收割？",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "15c3eb04aea46f31",
+   "id": "8af96832",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.9,
+   "cluster": {
+    "cid": 314,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.9,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "Dark Project 公布 Eteron 游戏头戴无线耳机：30mm + 50mm 双单元",
+   "url": "https://www.ithome.com/1/046/826.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798094741,
+   "excerpt": "IT之家 12 月 24 日消息：欧洲外设品牌 Dark Project 近日公布了其面向游戏场景开发的头戴式耳机新品 Eteron。这一型号支持蓝牙与 2.4GHz 连接， 采用换电设计 ，单一电池模块可提供 60hr 续航。 该耳机的覆耳式耳罩下 配备两个不同尺寸的钕磁驱动单元 ，其中 30mm 单元负责高频部分、50mm 单元则承担低频发声，结合聚合物振膜带来声音的分离度与清晰度。其频率响应范围 20~20000Hz，灵敏度 100dB，阻抗 32Ω。 其集成内置麦克风，并 拥有可拆卸单向收音降噪吊杆麦克风 ；耳罩采用冰丝皮革与记忆海绵材质，头梁则采用金属。 Dark Project Eteron 重达 385g，将于 2027 年初开始在西方市场销售， 定价 89.99 美元 （IT之家注：现汇率约合 604 元人民币） 。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "c45fa21bd3e4f0a6",
+   "id": "d89eac67",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.85,
+   "cluster": {
+    "cid": 317,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.85,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "接盘你的年终汇报！WPS的这个AI“狠角色”，替打工人扛下所有",
+   "url": "https://www.qbitai.com/2026/12/519165.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798087587,
+   "excerpt": "AI办公四强浮出水面。",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "e0abb8fb82885cdb",
+   "id": "b11cd7d6",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.52,
+   "cluster": {
+    "cid": 338,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 30.52,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "我玩了一周的「红果游戏」，有点停不下来了",
+   "url": "https://www.ifanr.com/1704267?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798092896,
+   "excerpt": "游戏的「短剧」时代来临 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "4a563108d2c44181",
+   "id": "37b66105",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.52,
+   "cluster": {
+    "cid": 339,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 30.52,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "Some Recent Links From the Inbox",
+   "url": "https://kottke.org/26/12/some-recent-links-from-the-inbox",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798068600,
+   "excerpt": "I have not gotten my inbox under control and at this point am pretty much treating it as just another feed in my life that I do not have time to get to. I’m getting 30+ emails a day about new apps & sites a day from people’s bots who found a related post on my site from last week, last year, last decade, last century, and thought I might want to have a look at their (usually LLM-coded) thing. To a certain extent, this is a good problem to have — part of the appeal of KDO, for me, is using that 2",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "61dd95adafcb68cd",
+   "id": "4c5334a7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.51,
+   "cluster": {
+    "cid": 340,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 30.51,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "In Memoriam: Clint Eastwood",
+   "url": "https://arstechnica.com/culture/2026/12/in-memoriam-clint-eastwood/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798067459,
+   "excerpt": "Ars pays tribute to the late, great actor/director with a dozen of our favorite Eastwood movies.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "2d07ad52c9a49b04",
+   "id": "23947ee3",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.31,
+   "cluster": {
+    "cid": 355,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 30.31,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "从「一人公司」到「睡大觉」，2026 年的 AI 大模型到底改变了什么？",
+   "url": "https://www.ifanr.com/1704211?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798090652,
+   "excerpt": "从一人公司到睡大觉的一年 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "80756692f905260c",
+   "id": "082d8af3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.12,
+   "cluster": {
+    "cid": 362,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 30.12,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "According to Japanese folklore, Jesus was replaced on the...",
+   "url": "https://kottke.org/26/12/0050213-according-to-japanese-fol",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798066200,
+   "excerpt": "According to Japanese folklore , Jesus was replaced on the cross by his brother Isukiri, escaped to Japan via Siberia, fathered three children, and died at the age of 106. You can visit the alleged grave in northern Japan.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "c49fa84d362a18a5",
+   "id": "1af0efe1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.09,
+   "cluster": {
+    "cid": 365,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 30.09,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "告别文档苦力！智能体接手用例编写，工程师回归实车测试",
+   "url": "https://www.qbitai.com/2026/12/519077.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798085153,
+   "excerpt": "通用AI的工业化改造",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "76038f86d479bed4",
+   "id": "e20a3442",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.09,
+   "cluster": {
+    "cid": 367,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 30.09,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Cloudflare Blog",
+   "title": "Beyond prefill-decode: scaling open-weight multimodal LLMs with TEPD disaggregation",
+   "url": "https://blog.cloudflare.com/tepd-disaggregation/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798056664,
+   "excerpt": "Standard prefill-decode disaggregation falls short for serving multimodal LLMs at scale. Here’s how we disaggregated the tokenizer and vision encoder to enable more efficient routing and greater throughput.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "blog.cloudflare.com",
+   "fp": "a6ed11b1c1120543",
+   "id": "8d6feb3e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.88,
+   "cluster": {
+    "cid": 372,
+    "size": 1,
+    "hosts": [
+     "blog.cloudflare.com"
+    ]
+   },
+   "score": 29.88,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Right to Reign – a medieval RTS that runs in the browser",
+   "url": "https://righttoreign.com/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798094561,
+   "excerpt": "I've played AoE2 for 20 years, so I built my own medieval RTS. It runs in your browser and it's free until January 1. Live right now: twitch.tv/righttoreigngameraiders Play: righttoreign.com Comments URL: https://news.ycombinator.com/item?id=51034185 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "righttoreign.com",
+   "fp": "edb93ec27400ddec",
+   "id": "ad30fa96",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.83,
+   "cluster": {
+    "cid": 373,
+    "size": 1,
+    "hosts": [
+     "righttoreign.com"
+    ]
+   },
+   "score": 29.83,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "腾讯开源 Hy4.1 flash，混元系列迄今性价比最高的多模态模型",
+   "url": "https://www.oschina.net/news/504513/hunyuan-hy-4-1-flash",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798094242,
+   "excerpt": "腾讯刚刚发布并开源了混元 Hy4.1 flash，称该版本通过进一步扩大后训练的规模，在日常办公、前端生成和电脑操作三类任务上实现了显著改进，同时维持了上一代 Hy4 flash 的定价，Hy4 的价格也没有变。同一批发布里还有 Hy4.1 flash-INT4 量化版。 根据官方介绍，Hy4.1 flash 是混元系列迄今性价比最高的多模态模型，原生支...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "d54555dccbcba445",
+   "id": "fcd05011",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.77,
+   "cluster": {
+    "cid": 374,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.77,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "Developers share 3 ways to keep your AI agents from going rogue",
+   "url": "https://www.theregister.com/devops/2026/12/23/developers-share-3-ways-to-keep-your-ai-agents-from-going-rogue/5318331",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798064293,
+   "excerpt": "QCon AI New York: Engineers from LinkedIn, DoorDash, and Honeycomb.io share their playbooks for keeping bots on target. Perhaps OpenAI should have taken notes",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "69f2c000726b572e",
+   "id": "6cf13e94",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.76,
+   "cluster": {
+    "cid": 375,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 29.76,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "算力和存储，为什么不一定要一起长大？",
+   "url": "https://www.oschina.net/news/504512",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798093126,
+   "excerpt": "NTT DATA × Dell 私有云基础设施规划思路 一、一次扩容，买来的资源却不全是需要的 假设一家企业的私有云需要增加计算资源，但现有架构的扩容方式要求同时增加存储；另一个阶段，数据持续增长，业务团队却暂时不需要更多计算节点。IT 团队开始思考：计算与存储，能不能按照各自的节奏发展？ 这是用于说明的假设场景，并...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "bf0dc8e731a6420d",
+   "id": "a8ae18a7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.58,
+   "cluster": {
+    "cid": 378,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.58,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’",
+   "url": "https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798062044,
+   "excerpt": "Without providing answers about whether it was Elon Musk, who tweeted that \"Truth is the first casualty in war,\" or Donald Trump who made the call to change how Starlink worked in Ukraine, SpaceX has provided some clarification about the October slowdown that limited connections to fast-moving devices, and how. Its post explains the commercial […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "729565f0d3472629",
+   "id": "629c5532",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.38,
+   "cluster": {
+    "cid": 383,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 29.38,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "Clint Eastwood 去世，享年 96 岁",
+   "url": "https://www.solidot.org/story?sid=86238",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798015948,
+   "excerpt": "Clint Eastwood 于周二在加州 Carmel 的家中去世，享年 96 岁。他曾是牛仔，也是孤胆英雄与男性阳刚气质的银幕化身。他一路从演员转型为奥斯卡获奖导演，以冷峻、沉稳的影像风格，深入探寻美国社会中浸染着血色与暴力的历史和现实。在好莱坞长达半个多世纪的岁月里，他始终是一位极具标志性的人物。作为演员、导演、制片人，偶尔也为电影创作配乐，他的职业履历堪称辉煌。他的导演风格简洁而凌厉，拍摄时很少反复重拍。他曾表示，自己所做的其实很简单：挑选值得信赖的演员，演员们往往也以出色的表演回馈他的信任，奉献出职业生涯中最精彩的演出。他凭借西部片《不可饶恕》（1992 年）和体育剧情片《百万宝贝》（2004年）分别获得奥斯卡最佳导演奖和最佳影片奖。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "978adcba02329995",
+   "id": "a9ae06c4",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 22.22,
+   "cluster": {
+    "cid": 307,
+    "size": 2,
+    "hosts": [
+     "solidot.org",
+     "wsj.com"
+    ]
+   },
+   "score": 29.22,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Musk's SpaceX says it restricted Starlink in Ukraine over drone use",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798070042,
+   "excerpt": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "5b04a62bb1360e80",
+   "id": "f8ad7276",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.21,
+   "cluster": {
+    "cid": 388,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 29.21,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Nyria, turn TradingView or Discord alerts into orders at your broker",
+   "url": "https://nyria.io/tools/alert-tester",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798090129,
+   "excerpt": "Article URL: https://nyria.io/tools/alert-tester Comments URL: https://news.ycombinator.com/item?id=51033642 Points: 2 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "nyria.io",
+   "fp": "41ce0ca99f0283b4",
+   "id": "7e50d871",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.08,
+   "cluster": {
+    "cid": 391,
+    "size": 1,
+    "hosts": [
+     "nyria.io"
+    ]
+   },
+   "score": 29.08,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "英伟达芯片走私风波再起波澜 新加坡将对Megaspeed公司提起刑事指控",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592416.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798094650,
+   "excerpt": "据彭博社12月24日报道，根据一份法庭文件，新加坡Megaspeed International Pte Ltd将于12月28日被提控，罪名涉及处理犯罪所得。Megaspeed是这起芯片走私丑闻的核心公司，该事件已牵连英伟达及其首席执行官黄仁勋。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "612afc6987b3282c",
+   "id": "d8f4bef8",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.85,
+   "cluster": {
+    "cid": 395,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.85,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Linux 7.5 Drops Most ARM32 Board Files, Adds Apple M4 Pro/Max + M5 & Qualcomm Maili",
+   "url": "https://www.phoronix.com/news/Linux-7.5-SoC",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798076602,
+   "excerpt": "Merged to Linux 7.5 Git was a very large update to the SoC tree -- including the many ARM and RISC-V Device Trees. This Linux 7.5 merge was about 50% larger than what hit the SoC tree just for the Linux 7.4 cycle! Plus 54k lines removed of old ARM code... This set of SoC updates is very big for Linux 7.5 affecting both 64-bit ARM and RISC-V...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "e986da86d0bb23c7",
+   "id": "dfd5dca9",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.66,
+   "cluster": {
+    "cid": 408,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 28.66,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "[$] LWN's 2026 retrospective",
+   "url": "https://lwn.net/Articles/1113188/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798047002,
+   "excerpt": "It is nearing the end of December and, despite everything, we would appear to have survived another year. So it must be time to return to the predictions we made at the beginning of the year and laugh at just how bad they were. It has been an interesting year in general, with a number of significant developments to look back on.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "6d8c248b6058999e",
+   "id": "48059410",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.29,
+   "cluster": {
+    "cid": 424,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 28.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex",
+   "url": "https://nautil.us/this-massive-triceratops-could-have-held-its-own-against-the-fearsome-tyrannosaurus-rex-1287883/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798063200,
+   "excerpt": "Meet Willard The post This Massive Triceratops Could Have Held Its Own Against the Fearsome Tyrannosaurus Rex appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "bc4ca76210d785ff",
+   "id": "fb3329e0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.11,
+   "cluster": {
+    "cid": 425,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 28.11,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Best",
+   "title": "Tell HN: OpenAI is nerfing their models too, even with Daybreak",
+   "url": "https://news.ycombinator.com/item?id=51027707",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798053981,
+   "excerpt": "Today I have been doing a fun, Christmas-themed mini CTF: https://rootkit.zone/challenges/ Separately, I have Daybreak Blue access, and thought I'd test to see if the Anthropic enshittification is contagious. tl;dr it is. Even with Daybreak enabled, 6.1-Sol refused to break the XOR \"encryption\" in challenge 2. To be clear, XOR encryption is not encryption, and it is trivial to defeat: https://cryptopals.com/sets/1/challenges/6 To test it further I pointed it at the binary for challenge 3, which ",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "c68fb6fb1d496548",
+   "id": "b93271ce",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.08,
+   "cluster": {
+    "cid": 426,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 28.08,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Quoting Boris Cherny",
+   "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798021787,
+   "excerpt": "When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly 100% , and I haven’t written a line by hand in over a year. [...] When I started the Claude Code team, we built six-month roadmaps to plot the course for where the product is going. Our first roadmap took 4-6 months to complete; the one after took 2-3 months; then one month; we have since given up on long-term road",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "810130444110c536",
+   "id": "e4a46937",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.73,
+   "cluster": {
+    "cid": 434,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 27.73,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Can Monitoring Sweating Help Fine-Tune Anesthesia?",
+   "url": "https://nautil.us/can-monitoring-sweating-help-fine-tune-anesthesia-1287880/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798059600,
+   "excerpt": "It all comes down to nociception The post Can Monitoring Sweating Help Fine-Tune Anesthesia? appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "6d566703b8432ddf",
+   "id": "5e1ddac5",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.56,
+   "cluster": {
+    "cid": 441,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 27.56,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "Nvidia appoints interim crisis team for the next time something goes Huang",
+   "url": "https://www.theregister.com/systems/2026/12/23/nvidia-appoints-interim-crisis-team-for-the-next-time-something-goes-huang/5318310",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798050559,
+   "excerpt": "If he is ever 'hit by a bus' or perhaps finds himself in hot water with Congress, the aim is to keep the chipmaker running",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "0a771d89e74fbdf3",
+   "id": "5c4b6970",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.56,
+   "cluster": {
+    "cid": 442,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 27.56,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "GNU Coreutils 9.13 Released With Some Nice Performance Improvements",
+   "url": "https://www.phoronix.com/news/GNU-Coreutils-9.13",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798069208,
+   "excerpt": "GNU Coreutils 9.13 is out today as a nice Christmas gift for those using this set of common core utilities to Linux systems and other platforms. With GNU Coreutils 9.13 there are some nice performance improvements making this release worthwhile...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "76d9f750ef1e5fcc",
+   "id": "1404f294",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.52,
+   "cluster": {
+    "cid": 443,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 27.52,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "MIT Tech Review",
+   "title": "The problem with crop-based jet fuel",
+   "url": "https://www.technologyreview.com/2026/12/23/1153980/crop-based-jet-fuel-saf/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798045200,
+   "excerpt": "Jet fuel prices have basically doubled over the past year. Wouldn’t it be great if we could just … grow more fuel to power our planes? That’s the promise of some sustainable aviation fuels, or SAFs, which can be made from crops like corn and soybeans. But while these alternatives might seem eco-friendly because they’re…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "technologyreview.com",
+   "fp": "e620c286ec978ffc",
+   "id": "9cd15b36",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.78,
+   "cluster": {
+    "cid": 457,
+    "size": 1,
+    "hosts": [
+     "technologyreview.com"
+    ]
+   },
+   "score": 26.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "MIT Tech Review",
+   "title": "See the data behind our investigation of deaths at the border",
+   "url": "https://www.technologyreview.com/2026/12/23/1154595/see-the-data-behind-our-investigation-of-deaths-at-the-border/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798045200,
+   "excerpt": "Our investigation into why people are dying where some of the country’s most advanced surveillance technology watches the US-Mexico border meant we worked with lots of data. Now, MIT Technology Review is making that data accessible for others to analyze and build upon. We believe this information could be broadly useful to a variety of…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "technologyreview.com",
+   "fp": "14abf6f547b5235b",
+   "id": "76c7210e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.78,
+   "cluster": {
+    "cid": 458,
+    "size": 1,
+    "hosts": [
+     "technologyreview.com"
+    ]
+   },
+   "score": 26.78,
+   "tier": "summary"
+  }
+ ]
+}
