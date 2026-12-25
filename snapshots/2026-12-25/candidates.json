@@ -1,0 +1,1733 @@
+{
+ "generated_at": "2026-12-25T07:20:45+00:00",
+ "stats": {
+  "window_hours": 26,
+  "feeds_total": 55,
+  "feeds_ok": 52,
+  "feeds_fail": 4,
+  "feeds_skipped": 0,
+  "raw_items": 590,
+  "ask_items": 182,
+  "repo_items": 0,
+  "prompt_items": 0,
+  "after_dedup": 539,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "dropped_keyword": 0,
+  "candidates": 60,
+  "cross_source": 8,
+  "clusters": 3,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "discuss": "https://news.ycombinator.com/item?id=51039205",
+   "points": 1196,
+   "comments": 369,
+   "ts": 1798127906,
+   "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eigh"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?",
+   "url": "https://news.ycombinator.com/item?id=51039208",
+   "discuss": "https://news.ycombinator.com/item?id=51039208",
+   "points": 128,
+   "comments": 124,
+   "ts": 1798127919,
+   "excerpt": "Forgive my Grug-brained question here but I've been stuck on this the last few days so I'm hoping someone will talk me out of making a foolish spending decision. The setup in the title costs $10,799.00 or you can lease it for $224.16 a month for 36 months. At the end of the lease you can buy the har"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51042923",
+   "discuss": "https://news.ycombinator.com/item?id=51042923",
+   "points": 125,
+   "comments": 3,
+   "ts": 1798147313,
+   "excerpt": "If you're in some parts of the world like me, Christmas is here! If there was ever a time to \"touch grass\" (or perhaps even a real Christmas tree), now is it. What a crazy year it has been. Regardless of our individual stances on AI, I think we've all been caught up quite a bit in the AI news cycle."
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "discuss": "https://news.ycombinator.com/item?id=51039205",
+   "points": 1196,
+   "comments": 369,
+   "ts": 1798127906,
+   "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eigh"
+  }
+ ],
+ "repo_status": [],
+ "prompt_status": [],
+ "prompts": [],
+ "items": [
+  {
+   "source": "hn",
+   "title": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+   "url": "https://www.reuters.com/world/dutch-court-orders-meta-halt-sales-smart-glasses-netherlands-2026-12-24/",
+   "discuss": "https://news.ycombinator.com/item?id=51036098",
+   "points": 778,
+   "comments": 1064,
+   "ts": 1798111402,
+   "excerpt": "https://www.thefirewall.eu/en/articles/offlimits-en-the-fire...",
+   "host": "reuters.com",
+   "fp": "952506daddbfe27c",
+   "id": "aa22856a",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 123.89,
+   "cluster": {
+    "cid": 2,
+    "size": 4,
+    "hosts": [
+     "bbc.co.uk",
+     "rechtspraak.nl",
+     "reuters.com",
+     "thefirewall.eu"
+    ]
+   },
+   "score": 137.89,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Jensen Huang says Nvidia will now be a frontier AI model company",
+   "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+   "discuss": "https://news.ycombinator.com/item?id=51036170",
+   "points": 1173,
+   "comments": 716,
+   "ts": 1798111989,
+   "excerpt": "In his first interview since reinstatement, Jensen Huang says Nvidia will be a frontier AI model company — and will rent, not sell, chips where questions exist.",
+   "host": "vectorwire.ai",
+   "fp": "426b99bbb4eb45df",
+   "id": "df4b07de",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 130.08,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "vectorwire.ai"
+    ]
+   },
+   "score": 130.08,
+   "tier": "full",
+   "page_file": "pages/01.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Judge bans Meta glasses in the Netherlands",
+   "url": "https://www.thefirewall.eu/en/articles/offlimits-en-the-firewall-winnen-kort-geding-rechter-verbiedt-meta-bril-per-direct",
+   "discuss": "https://news.ycombinator.com/item?id=51036197",
+   "points": 1203,
+   "comments": 6,
+   "ts": 1798112141,
+   "excerpt": "The much-discussed Meta glasses are banned in the Netherlands effective immediately. This was the ruling of the Amsterdam District Court in the preliminary injunction proceedings filed by Offlimits and The Firewall against Meta and EssilorLuxottica. Furthermore, the video and audio material recorded with the glasses and stored on Meta’s servers may not be processed any further. With this ruling, t",
+   "host": "thefirewall.eu",
+   "fp": "f862f34916383cd6",
+   "id": "9f1062f5",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 94.45,
+   "cluster": {
+    "cid": 2,
+    "size": 4,
+    "hosts": [
+     "bbc.co.uk",
+     "rechtspraak.nl",
+     "reuters.com",
+     "thefirewall.eu"
+    ]
+   },
+   "score": 108.45,
+   "tier": "full",
+   "page_file": "pages/02.txt"
+  },
+  {
+   "source": "hn",
+   "title": "OpenAI Codex now refuses to compose original music via MIDI, notation, and code",
+   "url": "https://github.com/openai/codex/issues/70477",
+   "discuss": "https://news.ycombinator.com/item?id=51042083",
+   "points": 478,
+   "comments": 208,
+   "ts": 1798142533,
+   "excerpt": "What version of Codex CLI is running? codex-cli 0.179.0 What subscription do you have? Pro 100 Which model were you using? Astra-6.3 What platform is your computer? No response What terminal emulator and version are you using (if applica...",
+   "host": "github.com",
+   "fp": "5e2a9978ad372d3c",
+   "id": "654d4bfa",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 107.75,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 107.75,
+   "tier": "full",
+   "page_file": "pages/03.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Backdoor in upstream anacron since Dec 2025",
+   "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
+   "discuss": "https://news.ycombinator.com/item?id=51041924",
+   "points": 477,
+   "comments": 132,
+   "ts": 1798141685,
+   "excerpt": "oss-security - backdoor in upstream anacron since Dec 2025 Products Openwall GNU/*/Linux server OS Linux Kernel Runtime Guard John the Ripper password cracker Free & Open Source for any platform in the cloud Pro for Linux Pro for macOS Wordlists for password cracking passwdqc policy enforcement Free",
+   "host": "openwall.com",
+   "fp": "4823e50586027b47",
+   "id": "1368fc9f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 101.01,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "openwall.com"
+    ]
+   },
+   "score": 101.01,
+   "tier": "full",
+   "page_file": "pages/04.txt"
+  },
+  {
+   "source": "hn",
+   "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
+   "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
+   "discuss": "https://news.ycombinator.com/item?id=51039008",
+   "points": 480,
+   "comments": 217,
+   "ts": 1798126971,
+   "excerpt": "This is a Mac. Well... it",
+   "host": "jeffgeerling.com",
+   "fp": "60bf203d036a22ee",
+   "id": "6e3f3b4a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 95.09,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "jeffgeerling.com"
+    ]
+   },
+   "score": 95.09,
+   "tier": "full",
+   "page_file": "pages/05.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Amazon Makes Its Pregnant Workers Hoist, Haul, and Strain in Violation",
+   "url": "https://rewirenewsgroup.com/2026/12/23/amazon-pregnant-workers-lawsuit/",
+   "discuss": "https://news.ycombinator.com/item?id=51043296",
+   "points": 288,
+   "comments": 80,
+   "ts": 1798149526,
+   "excerpt": "",
+   "host": "rewirenewsgroup.com",
+   "fp": "b30b9bd13e4287e7",
+   "id": "3ce42b63",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 86.62,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "rewirenewsgroup.com"
+    ]
+   },
+   "score": 86.62,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
+   "url": "https://www.fermionresearch.com/research/neutrino-2/",
+   "discuss": "https://news.ycombinator.com/item?id=51033885",
+   "points": 728,
+   "comments": 331,
+   "ts": 1798092118,
+   "excerpt": "Neutrino-2 compresses a 26.4B looped reasoning model 11× down to 4.8 GB while keeping 98.8% of the official release's accuracy, running at over 100 tok/s (102.1 tok/s sustained) on a fanless 16 GB MacBook Air, 2,073 tok/s on one H100, and full 131K context in 6.3 GB of RAM with Fermion-KV.",
+   "host": "fermionresearch.com",
+   "fp": "d1219d86dd6b821b",
+   "id": "d2309711",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 85.22,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "fermionresearch.com"
+    ]
+   },
+   "score": 85.22,
+   "tier": "full",
+   "page_file": "pages/07.txt"
+  },
+  {
+   "source": "hn",
+   "title": "A full 0-click AirDrop chain from a TLS bug",
+   "url": "https://calif.io/research/airdrop",
+   "discuss": "https://news.ycombinator.com/item?id=51043148",
+   "points": 254,
+   "comments": 72,
+   "ts": 1798148551,
+   "excerpt": "← Research AirDrop Me If You Can A full 0-click AirDrop chain from a TLS bug, plus a second attack using stolen device credentials. Stefan Esser December 24, 2026 apple zero-click Contents A few days ago, Apple fixed CVE-2026-114015 which allows an attacker to man-in-the-middle TLS connections and i",
+   "host": "calif.io",
+   "fp": "7d8412c0c4fb9985",
+   "id": "48aa825d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.12,
+   "cluster": {
+    "cid": 412,
+    "size": 1,
+    "hosts": [
+     "calif.io"
+    ]
+   },
+   "score": 81.61,
+   "tier": "full",
+   "page_file": "pages/08.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Open-source AI backers are organizing for a Washington fight",
+   "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
+   "discuss": "https://news.ycombinator.com/item?id=51027595",
+   "points": 1405,
+   "comments": 490,
+   "ts": 1798053465,
+   "excerpt": "âWeâre in coalition-building mode,â one advocate said.",
+   "host": "semafor.com",
+   "fp": "2c88c14f1aa5d6d8",
+   "id": "91220f10",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 79.42,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "semafor.com"
+    ]
+   },
+   "score": 79.42,
+   "tier": "full",
+   "page_file": "pages/09.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Meta Glasses Banned in the Netherlands",
+   "url": "https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602",
+   "discuss": "https://news.ycombinator.com/item?id=51036267",
+   "points": 578,
+   "comments": 4,
+   "ts": 1798112746,
+   "excerpt": "Zoeken in uitspraken",
+   "host": "uitspraken.rechtspraak.nl",
+   "fp": "c42b17f7a0aca996",
+   "id": "b7590d66",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 69.94,
+   "cluster": {
+    "cid": 11,
+    "size": 2,
+    "hosts": [
+     "theverge.com",
+     "uitspraken.rechtspraak.nl"
+    ]
+   },
+   "score": 76.94,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Rust 1.101",
+   "url": "https://blog.rust-lang.org/2026/12/24/Rust-1.101.0/",
+   "discuss": "https://news.ycombinator.com/item?id=51037898",
+   "points": 186,
+   "comments": 38,
+   "ts": 1798121434,
+   "excerpt": "Empowering everyone to build reliable and efficient software.",
+   "host": "blog.rust-lang.org",
+   "fp": "822214d61ca8355d",
+   "id": "b08325a7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 24.59,
+   "cluster": {
+    "cid": 426,
+    "size": 4,
+    "hosts": [
+     "blog.rust-lang.org",
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 67.16,
+   "tier": "full",
+   "page_file": "pages/11.txt"
+  },
+  {
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness — DeepSeek Harness: Everything is a Plugin.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "discuss": "",
+   "points": 300000,
+   "comments": 0,
+   "ts": 1798183243,
+   "repo_age_days": 134,
+   "excerpt": "DeepSeek Harness: Everything is a Plugin. Contribute to deepseek-ai/deepseek-harness development by creating an account on GitHub.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "f441ef9b5174b116",
+   "id": "e176415c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 59.94,
+   "cluster": {
+    "cid": 18,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 59.94,
+   "tier": "full",
+   "page_file": "pages/12.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "gateglass.com — OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward",
+   "url": "https://gateglass.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50925586",
+   "points": 387,
+   "comments": 0,
+   "ts": 1798183210,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "jqmccleary",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, an",
+   "text": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, and GateGlass dropped the things it had to ask me to 9requests in seconds, asked me about those 9 and I got to continue peacefully. I'm so fucking proud of our baby. The hard part right now is the auto blocking. Of course it can break sites, but we're getting better and it's optional. It rarely bricks any of the sites I visit with it. It is closed source and there isn't a trial, but trust me, it's worth it. Of course it won't catch everything, and when it makes requests you're gonna have to pause to accept and deny, but you can consent to choosing if it remembers the rules for that site. So if you have 10 fave sites you can breeze through em without much difference, maybe slightly slower load times, but nothing that'd make you consider evil thoughts.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "gateglass.com",
+   "fp": "ca16f7b4993c7bfc",
+   "id": "b8bf8b6c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/13.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "testflight.apple.com — I've been building Warm Wanderings to answer a question I keep coming back to: where and how do",
+   "url": "https://testflight.apple.com/join/F4Tc5V8S",
+   "discuss": "https://news.ycombinator.com/item?id=50913213",
+   "points": 387,
+   "comments": 0,
+   "ts": 1798183210,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "gtbcb",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a sta",
+   "text": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a stamps / passport feature to see how much of the world you've conquered. I also had to incorporate an AI “Ask your map” feature so you can ask wacky questions about your activity. “Which place did I ghost?” is one: find somewhere I used to visit every week and haven’t been back to in months. Or \"Where do I move like a sloth in one direction and a getaway driver in the other?\" so as to compare the speeds on routes I take both ways. I’ve used a similar app for about 15 years, so I built a way to import historical data from other apps. I love seeing the map fill in as I go places, but the other app never had heatmaps. I asked the developer if they’d add them, and they said it was too hard. So I built it myself. I’m a map and data nerd, so this is very much a thing I wanted for myself. A detailed location history is sensitive, and I get why some people wouldn’t want to keep one. The app stores your history on your phone, with optional iCloud backups. If you use Ask, it can send information off-device to answer your question. I'd love any feedback or feature requests, as well as thoughts on pricing. Would you use a free version and pay for something like Ask? I was thinking freemium for basic functionality, freemium for some additional features, and a small subscription for the AI \"Ask your map\" functionality that also provides weekly and monthly recaps. It’s on iPhone via TestFlight, with Android in the works: https://testflight.apple.com/join/F4Tc5V8S",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "testflight.apple.com",
+   "fp": "a24c866f0de7de84",
+   "id": "d4fb2c42",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/14.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "skyviz.io — I'm a paragliding pilot and I work on, a 3D gps recorder and track visualizer (similar to strava",
+   "url": "https://skyviz.io",
+   "discuss": "https://news.ycombinator.com/item?id=50898777",
+   "points": 387,
+   "comments": 0,
+   "ts": 1798183210,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "pedrig",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I ",
+   "text": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I was quite proud, even some world champs were posting SkyViz videos, and that gave me some hopes that I could maybe make money with it! But then reality hit, and I noticed that even though I was lucky with some viral videos, a product doesn't sell itself, and marketing is really not my expertise and also not something I enjoy. On top of that, I'm getting more and more frustrated, because now LLMs _are_ good enough to implement pretty much anything, and every week there's a new AI copy-cat of my tool. Anyone experiencing something similar? How do you deal with copy-cats? Also any tips on how to monetize/market a micro-niche tool like this would be greatly appreciated... (:",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "skyviz.io",
+   "fp": "2a2da15e5adab92c",
+   "id": "3987be77",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Rust version 1.101.0 released",
+   "url": "https://lwn.net/Articles/1116414/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798128202,
+   "excerpt": "The Rust project has announced version 1.101.0 of the language. Notable changes include new annotations to change the compiler's optimization settings on a per-function basis and a new SyncView wrapper type for data that is sent to multiple threads, but only becomes readable when a single reference to it remains. Additionally, the cargo build tool now fetches remote repositories using Git's command-line tools, and so respects the users global Git configuration.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "be6a9374b3499a46",
+   "id": "cfc4e21f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.31,
+   "cluster": {
+    "cid": 426,
+    "size": 4,
+    "hosts": [
+     "blog.rust-lang.org",
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 38.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Happy Holidays 2026",
+   "url": "https://www.phoronix.com/news/Happy-Holidays-2026",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798174801,
+   "excerpt": "Happy Holidays, Merry Christmas to those that celebrate, and Happy New Year ahead. It's been an interesting year in the Linux/open-source space and the hardware ecosystem as a whole...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "2247f9a02f1bb770",
+   "id": "6d7fb45d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.44,
+   "cluster": {
+    "cid": 335,
+    "size": 2,
+    "hosts": [
+     "lobste.rs",
+     "phoronix.com"
+    ]
+   },
+   "score": 37.44,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 228,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 229,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+   "url": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798153095,
+   "excerpt": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24) dbshare.town is Alex Garcia's project that supports publishing SQLite databases using the AT Protocol that backs Bluesky. In today's Datasette Advent video Alex shows how it works, its integration with Datasette Lite, and how using AT Protocol means Alex doesn't have to host any of the shared files himself despite operating the dbshare.town service. Tags: sqlite , youtube , datasette , datasette-lite , alex-garcia , b",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "6e0be43f30e8d055",
+   "id": "f02bed76",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 35.95,
+   "cluster": {
+    "cid": 253,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 35.95,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "阮一峰",
+   "title": "科技爱好者周刊（第 425 期）：数学末日",
+   "url": "http://www.ruanyifeng.com/blog/2026/12/weekly-issue-425.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798158106,
+   "excerpt": "这里记录每周值得分享的科技内容，周五发布。...",
+   "weight": 1.5,
+   "lang": "zh",
+   "host": "ruanyifeng.com",
+   "fp": "d52185bcc64508c2",
+   "id": "4545ffa1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 35.56,
+   "cluster": {
+    "cid": 255,
+    "size": 1,
+    "hosts": [
+     "ruanyifeng.com"
+    ]
+   },
+   "score": 35.56,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "IRC docs and links",
+   "url": "https://ircdocs.horse/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798175011,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "ircdocs.horse",
+   "fp": "f861a0b8b81d1f3a",
+   "id": "addde1ca",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.33,
+   "cluster": {
+    "cid": 272,
+    "size": 1,
+    "hosts": [
+     "ircdocs.horse"
+    ]
+   },
+   "score": 32.33,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "怀旧手记 | WorkPad 与 Handspring：此 Palm 非彼 Palm",
+   "url": "https://sspai.com/post/119962",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798165493,
+   "excerpt": "这期我想和大家分享两台我最近入手的 Palm OS 设备：IBM WorkPad 30C 与 Handspring Visor Prism。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "eeafd90cbd744d89",
+   "id": "9eb8e1e2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.24,
+   "cluster": {
+    "cid": 273,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 32.24,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Writing an ASan Runtime in Zig #0",
+   "url": "https://dzfrias.dev/blog/asan-zig-0/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798174509,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "dzfrias.dev",
+   "fp": "724a0c7fcd493719",
+   "id": "40897c23",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.23,
+   "cluster": {
+    "cid": 274,
+    "size": 1,
+    "hosts": [
+     "dzfrias.dev"
+    ]
+   },
+   "score": 32.23,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "一个销冠 Agent 项目，看清 FDE 怎么干活",
+   "url": "https://www.infoq.cn/article/1tObez0eIqwVvO0rCCQq?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798210800,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "8e754647966dd6de",
+   "id": "3425e1d9",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 277,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "数据迁移的隐性成本与应对之道 ｜ 技术实践",
+   "url": "https://www.infoq.cn/article/v7SBEBlVfJW8Uol6BaBt?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798207459,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "eb9ed7ee86e854d3",
+   "id": "72ba9368",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 278,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Happy Holidays to you and all of your folks",
+   "url": "https://lobste.rs/s/rnxsrv/happy_holidays_you_all_your_folks",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798127089,
+   "excerpt": "Enjoy your time off - be it religious or secular. I hope you'll find a few moments to rest, enjoy and reflect. Let's spice it up a bit this year for some extra solidarity. Who do you want to send some nice wishes and why? :)",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "lobste.rs",
+   "fp": "b28205f3db6824f8",
+   "id": "51c7641e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 24.82,
+   "cluster": {
+    "cid": 335,
+    "size": 2,
+    "hosts": [
+     "lobste.rs",
+     "phoronix.com"
+    ]
+   },
+   "score": 31.82,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "SVT-AV2 v0.1 Tagged As First Official Release",
+   "url": "https://www.phoronix.com/news/SVT-AV2-0.1",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798182000,
+   "excerpt": "Following the recent open-source availability of SVT-AV2 as a performance-focused, CPU-based encoder for the new AV2 video format, SVT-AV2 v0.1 is now available as the first official version...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "ebdd32b12f56e34d",
+   "id": "12dfb23d",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 31.77,
+   "cluster": {
+    "cid": 296,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 31.77,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "罕见，马斯克刚收购了一家德国公司",
+   "url": "https://www.qbitai.com/2026/12/519455.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798181175,
+   "excerpt": "“需要制造制造机器的机器”",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "fcb57787cb2dac96",
+   "id": "a06af5f3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.61,
+   "cluster": {
+    "cid": 300,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 31.61,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Meta ordered to stop selling smart glasses in the Netherlands",
+   "url": "https://www.theverge.com/tech/1062676/meta-glasses-ban-sales-court-netherlands",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798115695,
+   "excerpt": "A Dutch court today ordered Meta to halt sales of its smart glasses across the country. The judge found that Meta failed to implement safeguards that would protect the privacy of other people, and that it violates Europe's GDPR regulations while processing footage from the cameras. In addition to immediately stopping sales of the glasses […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "dd7e9447beeaeea5",
+   "id": "11e00a19",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.53,
+   "cluster": {
+    "cid": 11,
+    "size": 2,
+    "hosts": [
+     "theverge.com",
+     "uitspraken.rechtspraak.nl"
+    ]
+   },
+   "score": 31.53,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "派早报：腾讯混元发布 Hy4.1 flash 模型等",
+   "url": "https://sspai.com/post/121513",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798159743,
+   "excerpt": "智谱开源 GLM-5.4 AI 模型。OpenAI 升级 ChatGPT 与 Codex 声音生成能力等 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "5f722d587f94315d",
+   "id": "8db3fa07",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.15,
+   "cluster": {
+    "cid": 306,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 31.15,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "腾讯云AI网关新版本发布，云原生服务治理能力延伸至Agent时代",
+   "url": "https://www.qbitai.com/2026/12/519436.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798178678,
+   "excerpt": "模型、MCP、Agent三大网关合一",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "1a6eb6f2c802d9cd",
+   "id": "0aa2d1de",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.15,
+   "cluster": {
+    "cid": 307,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 31.15,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[Google Gemini] 好了好了，这下好了，哈基米都别想用了",
+   "url": "https://www.v2ex.com/t/1267600#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798182973,
+   "excerpt": "哈基米 今天 18 token/s，首字延迟 130 秒。一个简单的改文档指令，跑了 40min 还没跑完。根本用不了。 鸡屁踢昨天猛猛蹬完了，结果圣诞节重置没等来，哈基米今天带来的沉浸式体验，130s 的首字延迟，让我深刻体会到了在动物城车管所排队盖章的绝望。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "c9fff91a8cbc2f9d",
+   "id": "28b1e082",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.96,
+   "cluster": {
+    "cid": 311,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.96,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[问与答] 美洲基本一家独大了，亚洲需要吗",
+   "url": "https://www.v2ex.com/t/1267599#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798182870,
+   "excerpt": "美洲一家独大了 欧洲有欧盟 亚洲什么时候也成立个亚联什么的，联合起来抱团取暖。 中朝友谊 中越估计能先动起来 中日、中韩有点难 这样地球上就有三极了，到时候再玩一把三国。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "e55e6223b09d087c",
+   "id": "d116ef2a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.94,
+   "cluster": {
+    "cid": 312,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "招商银行回应网传“招行客户信息被贩卖”：不存在客户信息泄露的情况",
+   "url": "https://www.ithome.com/1/047/464.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798182044,
+   "excerpt": "IT之家 12 月 25 日消息，今天（25 日）下午，招商银行股份有限公司发表声明称：近日，个别账号在境外网络平台发布有人贩卖所谓招行客户信息的情况。经核查，网传信息与招商银行真实客户信息不符。 招商银行通过声明强调， 不存在客户信息泄露的情况 。对于相关违法违规行为，招商银行保留追究相关人员法律责任的权利。 IT之家从“招行辟谣”公众号获悉，声明还称：“我行一直以来高度重视客户信息安全，按照国家有关法律和规定，制定了严格的客户信息管理制度，并配套了相关系统和操作流程确保客户信息安全，防范以任何形式泄露客户信息的行为。”",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "5d3e4d18af1387ba",
+   "id": "867980e5",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.79,
+   "cluster": {
+    "cid": 315,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.79,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "雷神行业首款 8K 磁轴街机控制器 H50 上架：到手价 499 元，12 月 28 日开售",
+   "url": "https://www.ithome.com/1/047/459.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798181976,
+   "excerpt": "IT之家 12 月 25 日消息，雷神 (THUNDEROBOT) 现已在电商平台上架号称“行业首款 8K 磁轴街机控制器”的 H50 格斗手台。其支持单模有线连接， 优惠到手价 499 元 ，12 月 28 日 10:00 开售。 H50 采用无摇杆设计 ， 设有 12+5 个按键 ；以哑光灰色面板搭配透明绿色键帽，辅以利爪暗纹装饰；顶部集成自定义屏幕，侧面集成合金旋钮。 该控制器 PCB 支持轴体热插拔； 原装搭载高特矮磁轴 ，总行程 2.5±0.3mm，触发行程 0.1~2.5 可调，1.4mm 行程对应 45±10gf 压力，使用寿命约 1 亿次。 其支持 8kHz 轮询率，延迟低至 0.104ms， Rapid Trigger 精度达 0.005mm ，具备 SOCD 高级按键功能。 京东 雷神 H50 格斗控制器 12 月 28 日 10:00 开售 499 元 直达链接",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "7b6461d1629b54ac",
+   "id": "e0ce96d7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.78,
+   "cluster": {
+    "cid": 316,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "中国智能硬件出海，过去要说服消费者，现在还要说服 AI",
+   "url": "https://www.ifanr.com/1704530?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798178610,
+   "excerpt": "中国的供应链让想法和产品之间的距离无限短，但产品到消费者之间的距离并未变短。 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "a5dc82a417b8ed10",
+   "id": "72a12031",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.18,
+   "cluster": {
+    "cid": 358,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 30.18,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "协议数突破 40+: uniTerm v2.3 发布, 新增 WinRM 与宏命令, AI 支持多会话",
+   "url": "https://www.oschina.net/news/504550",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798182520,
+   "excerpt": "uniTerm 是一款轻量级一站式开源终端软件。整合终端、文件传输、远程桌面、数据库客户端、容器等 5 大类协议于一身，覆盖 40+ 种协议与 50 余种数据库，安装包仅 20MB；内置可自主执行的 AI Agent，能规划并执行多轮 Shell 命令。 v2.3 最重要的更新：WinRM 终端与 WebDAV 本地服务——Windows 主机管理与本地目录共享各...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "7d01c2e62d816bfd",
+   "id": "17621ef9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.88,
+   "cluster": {
+    "cid": 367,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.88,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Scat, Forever",
+   "url": "https://scat.greg.technology/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798181412,
+   "excerpt": "Article URL: https://scat.greg.technology/ Comments URL: https://news.ycombinator.com/item?id=51046862 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "scat.greg.technology",
+   "fp": "72e698baf3bf9e67",
+   "id": "9602c38c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.69,
+   "cluster": {
+    "cid": 370,
+    "size": 1,
+    "hosts": [
+     "scat.greg.technology"
+    ]
+   },
+   "score": 29.69,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Stack Overflow Blog",
+   "title": "A Markdown file isn’t a guardrail",
+   "url": "https://stackoverflow.blog/2026/12/25/a-markdown-file-isn-t-a-guardrail/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798177200,
+   "excerpt": "Ryan chats with DV Lamba, Chief Product and Technology Officer at OneTrust, about moving agentic governance from static policy documents into runtime execution.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "stackoverflow.blog",
+   "fp": "cfca3fd39767167d",
+   "id": "dae13e3b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.99,
+   "cluster": {
+    "cid": 377,
+    "size": 1,
+    "hosts": [
+     "stackoverflow.blog"
+    ]
+   },
+   "score": 28.99,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "一年测试35款电动汽车 德媒三位记者选出年度最爱：中国品牌占两席",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592598.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798182853,
+   "excerpt": "12月25日， 德国科技媒体Golem近日发布2026年度最喜爱的电动汽车榜单。 在今年测试的35款电动汽车中，三位汽车记者分别选出了自己最喜爱的车型， 其中两款来自中国品牌，分别是零跑B05和小鹏L03，另一款则是宝马iX3。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "17392fec83a13cef",
+   "id": "67440546",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.94,
+   "cluster": {
+    "cid": 379,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "沃尔玛计划于2027年初完成Apple Pay全面推广",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592596.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798182825,
+   "excerpt": "在坚持多年之后，沃尔玛终于于今年8月开始在部分沃尔玛和山姆会员店接受Apple Pay、Google Pay等非接触式支付方式。当时，这家零售商表示，计划在2026年底前将这些支付方式推广至其在美国的所有门店。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "d59929f8db6a7366",
+   "id": "f7041b73",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.94,
+   "cluster": {
+    "cid": 380,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: 9-language systems benchmark – PRPL uses 2 MB where others use 600",
+   "url": "https://prpl.sndv.xyz/benchmarks/lang-bench-360/VISUALIZATIONS/report.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798175368,
+   "excerpt": "Article URL: https://prpl.sndv.xyz/benchmarks/lang-bench-360/VISUALIZATIONS/report.html Comments URL: https://news.ycombinator.com/item?id=51046332 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "prpl.sndv.xyz",
+   "fp": "281c1f7465b0020c",
+   "id": "6cf0e8ef",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.69,
+   "cluster": {
+    "cid": 400,
+    "size": 1,
+    "hosts": [
+     "prpl.sndv.xyz"
+    ]
+   },
+   "score": 28.69,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "🔥ApiGo 接口发布平台 v5.6.3 发布",
+   "url": "https://www.oschina.net/news/504547",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798170568,
+   "excerpt": "ApiGo（apigo.cn）是企业数据安全访问层，sql2Api等。采用多数据库插件化架构设计，支持接入（mysql、oracle、postgresql、达梦、TiDB、DuckDB、StarRocks）等SQL或/NoSQL数据源。 可通过 MC P接入WorkBuddy、千问办公、ChatGPT等AI 智能体，实现对话开发 API接口和生成 API 文档。 支持数据脱敏、数据转换、数据加密、协...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "4b23832d59933167",
+   "id": "8356b88c",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.94,
+   "cluster": {
+    "cid": 415,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 27.94,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "Ed Simon, writing about writing about food and hunger:...",
+   "url": "https://kottke.org/26/12/0050212-writing-about-food-and-hu",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798138680,
+   "excerpt": "Ed Simon, writing about writing about food and hunger : “‘A filled stomach expels refined thoughts,’ wrote Saint Gregory in the fourth-century, but he never had a Chicago hot dog.”",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "066274202faa2874",
+   "id": "84690472",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.63,
+   "cluster": {
+    "cid": 422,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 27.63,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Celebrate nature's wild and wacky creatures with Animal Oddballs",
+   "url": "https://arstechnica.com/science/2026/12/celebrate-natures-wild-and-wacky-creatures-with-animal-oddballs/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798137878,
+   "excerpt": "Ryan Reynolds narrates hilarious new docuseries for NatGeo—a sequel of sorts to last year's Underdogs",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "23ece2a6a59d4dec",
+   "id": "0f083325",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.51,
+   "cluster": {
+    "cid": 424,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 27.51,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Rabbit R1 gets a ‘rebirth’ with OS3 software overhaul",
+   "url": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798135200,
+   "excerpt": "Rabbit has updated the R1, one of the first dedicated AI gadgets to hit the market, with new software that it calls a \"rebirth\" for the poorly received hardware. OS3 - which it calls an \"agentic operating system\" - arrives on the R1 having previously launched on macOS, Windows, and Linux in September. When the […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "d5a1931f20642099",
+   "id": "f5ea195e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.12,
+   "cluster": {
+    "cid": 428,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 27.12,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "早报｜曝京东方获批量产iPad Air OLED/OpenAI揭秘Agent用中文求婚办婚礼/高盛：明年消费电子还要涨",
+   "url": "https://www.ifanr.com/1704501?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798159091,
+   "excerpt": "· 曝 SpaceX 计划在 2027 年采购约 2500 亿美元英伟达芯片 · 《白色相簿 2 Visual Enhanced》上线 Steam，首次支持简繁中文 · 追觅确认参加 CES 2027，但不设独立展台 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "a0c26d6c65573e84",
+   "id": "17c3ddf9",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.06,
+   "cluster": {
+    "cid": 430,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 27.06,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "A Biologist on Collaborating with Anthropic on the Claude Conjectures",
+   "url": "https://nautil.us/a-biologist-on-collaborating-with-anthropic-on-the-claude-conjectures-1287909/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798142400,
+   "excerpt": "“It’s been very AI-light for us” The post A Biologist on Collaborating with Anthropic on the Claude Conjectures appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "c213a4011d7e82d2",
+   "id": "b0a4632f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.85,
+   "cluster": {
+    "cid": 432,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 26.85,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "A trio of NYT reporters investigated “de-extinction”...",
+   "url": "https://kottke.org/26/12/0050216-a-trio-of-nyt-reporters-i",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798132913,
+   "excerpt": "A trio of NYT reporters investigated “de-extinction” company Colossal Biosciences and found that “even on Colossal’s own terms, the company misled the public about its achievement” in bringing back dire wolves.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "dbb7086829acf6bc",
+   "id": "731138c1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.79,
+   "cluster": {
+    "cid": 434,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 26.79,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "[$] The beginning of the 7.5 merge window",
+   "url": "https://lwn.net/Articles/1115624/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798122362,
+   "excerpt": "In the 7.4 kernel release announcement , Linus Torvalds said, with regard to the next development cycle: \" I've got about a hundred pull requests already pending in my mailbox, but I'll be merging them randomly \". In this case, \"randomly\" appears to mean merging nearly 16,000 commits over the course of about 36 hours. In other words, the 7.5 merge window is off to a running start. As to be expected, those commits include a huge number of fixes for problems large and small, but there are a lot of",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "044332a2cfa89f81",
+   "id": "4ec5da04",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.47,
+   "cluster": {
+    "cid": 437,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 26.47,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "How Leg Feathers in Birds Have Come and Gone Since the Jurassic",
+   "url": "https://nautil.us/how-leg-feathers-in-birds-have-come-and-gone-since-the-jurassic-1287906/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798138800,
+   "excerpt": "They paint the ultimate portrait in flexible evolution The post How Leg Feathers in Birds Have Come and Gone Since the Jurassic appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "06e29d44a7e48805",
+   "id": "3a6249ea",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.35,
+   "cluster": {
+    "cid": 439,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 26.35,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Tell HN: Merry Christmas",
+   "url": "https://news.ycombinator.com/item?id=51039205",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798127906,
+   "excerpt": "Virtual UM66T -- melody ROM dump (reconstruction) Source: Ken Shirriff, 'Reverse-engineering a tiny 1980s chip that plays Christmas tunes' Word = 6 bits: 4-bit pitch code + 2-bit duration (00=8th, 01=quarter, 10=half) w00: 000100 START/loop code w01: 011100 E5 eighth Jingle Bells w02: 011100 E5 eighth w03: 011101 E5 quarter w04: 011100 E5 eighth w05: 011100 E5 eighth w06: 011101 E5 quarter w07: 011100 E5 eighth w08: 100100 G5 eighth w09: 010100 C5 eighth w10: 011000 D5 eighth w11: 011110 E5 half",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "1a7f22803a2b9f40",
+   "id": "f14dd566",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.09,
+   "cluster": {
+    "cid": 441,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 26.09,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "A spacecraft looked back at Earth to see how to spot oceans on exoplanets",
+   "url": "https://arstechnica.com/science/2026/12/a-spacecraft-looked-back-at-earth-to-see-how-to-spot-oceans-on-exoplanets/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798124423,
+   "excerpt": "Watching Earth from spacecraft to understand what living planets look like.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "6e5884de0ec79911",
+   "id": "bfbf1264",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.63,
+   "cluster": {
+    "cid": 446,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 25.63,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
+   "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798151562,
+   "excerpt": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can't help but delight in their prioritization of art and companionship over work and capital.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "d40361897050ddf9",
+   "id": "f723da14",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.27,
+   "cluster": {
+    "cid": 448,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 25.27,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "Anthropic 新模型拒绝回答数学问题",
+   "url": "https://www.solidot.org/story?sid=86251",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798129355,
+   "excerpt": "Anthropic 本周一发布了最新模型 Claude Opus 5.6 和 Sonnet 5.6，使用者立即注意到 Anthropic 设定了极为严格的安全护栏，Claude 拒绝回答大量生物学和数学方面的问题。数学家表示，采取安全措施是必要的，但Anthropic 远远超出了合理范围，导致新模型对他们的工作毫无用处。多伦多大学数学教授 Daniel Litt 表示，他向 Opus 5.6 提出了一个算术几何问题后，立即被降级到较弱的型号 Opus 5.5，他认为这非常荒诞。瑞士苏黎世联邦理工学院计算机科学博士生 Jasper Dekoninck 运行衡量 AI 模型数学能力的基准测试 MathArena 时发现 Opus 5.6 拒绝回答一半的问题，如果 MathArena 能代表研究人员通常向 Claude 提出的问题类型，那么对于大多数数学家而言，Opus 5.6 毫无用处。Anthropic 通过官方博客表示如此严格的安全措施是有意为之。波兰数学家 Bartosz Naskręcki 认为 OpenAI 的 GPT-6.3 Astra 模型目前更适合数学家，“也许 OpenA",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "82bcf70f003aa622",
+   "id": "a3cf190b",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.1,
+   "cluster": {
+    "cid": 450,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 25.1,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "荷兰禁售 Meta 智能眼镜",
+   "url": "https://www.solidot.org/story?sid=86250",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798127395,
+   "excerpt": "荷兰阿姆斯特丹法院周四下令禁售 Meta 智能眼镜。法院认为内置摄像头的智能眼镜可能导致大规模、系统性隐私侵犯。除禁售外，法院还要求 Meta 停止为训练 AI 模型而处理或使用涉及荷兰居民的资料。如果 Meta 不遵守裁决，将从明年 1 月 18日 起面临每天 10 万欧元的罚款，最高 1000 万欧元。Meta 表示将提起上诉，不认同法庭裁决，称其智能眼镜的隐私保护措施符合欧盟 GDPR 等隐私保护法规。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "d7e2b5e407521f65",
+   "id": "46cf50da",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.85,
+   "cluster": {
+    "cid": 454,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 24.85,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare",
+   "url": "https://www.bbc.co.uk/news/articles/cxyvv777r1rdo?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798116732,
+   "excerpt": "In a statement, the company justified its decision by claiming Ukraine had engaged in \"extensive\" unauthorised drone activity.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "7c27b06ace7439d4",
+   "id": "f8ad7276",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.6,
+   "cluster": {
+    "cid": 468,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 23.6,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "MIT Tech Review",
+   "title": "AI is giving people an extreme case of future shock",
+   "url": "https://www.technologyreview.com/2026/12/24/1151655/book-review-ai-giving-extreme-future-shock/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798106400,
+   "excerpt": "Last August, Louis Hyman, a professor of history at Johns Hopkins University, was at the beach in Ocean City, Maryland, playing with his son. While Hyman rested and enjoyed some quality time, Anthropic’s AI software Claude was toiling away, organizing what would turn out to be a more than 1,600-person conference on AI and the…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "technologyreview.com",
+   "fp": "7277047fe8ebf9bf",
+   "id": "c8385a7f",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 23.46,
+   "cluster": {
+    "cid": 470,
+    "size": 1,
+    "hosts": [
+     "technologyreview.com"
+    ]
+   },
+   "score": 23.46,
+   "tier": "summary"
+  }
+ ]
+}
