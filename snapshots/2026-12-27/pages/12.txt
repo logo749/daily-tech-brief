@@ -1,0 +1,4 @@
+URL: https://gateglass.com/
+TITLE: gateglass.com — OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward
+
+01 · CATCH A request appears Subresources, popups, redirects, beacons, analytics, ads. GateGlass intercepts before the request leaves your machine. → fonts.example font → cdn.media image → px.tracker.io analytics → scam-redir.cc redirect
