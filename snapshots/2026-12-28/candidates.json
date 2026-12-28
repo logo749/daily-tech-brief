@@ -1,0 +1,1779 @@
+{
+ "generated_at": "2026-12-28T07:40:27+00:00",
+ "stats": {
+  "window_hours": 62,
+  "feeds_total": 55,
+  "feeds_ok": 53,
+  "feeds_fail": 3,
+  "feeds_skipped": 0,
+  "raw_items": 765,
+  "ask_items": 261,
+  "repo_items": 0,
+  "prompt_items": 0,
+  "after_dedup": 691,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "dropped_keyword": 0,
+  "candidates": 60,
+  "cross_source": 6,
+  "clusters": 2,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
+   "url": "https://news.ycombinator.com/item?id=51061881",
+   "discuss": "https://news.ycombinator.com/item?id=51061881",
+   "points": 1853,
+   "comments": 1331,
+   "ts": 1798297846,
+   "excerpt": "We have a serious supply and demand problem in software right now. There are thousands of amazing non \"fire and forget slop\" projects being released every single day but no one is actually installing and using any of it. Every person that is part of a niche community or used to be the audience is no"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What fiction books have you been reading in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51053147",
+   "discuss": "https://news.ycombinator.com/item?id=51053147",
+   "points": 639,
+   "comments": 938,
+   "ts": 1798228400,
+   "excerpt": "Other book threads lean heavily, almost exclusively, towards non-fiction. However I'm interested in fiction novels hackers are reading. Whether they be ancient classics, 19th century authors, recently published novels, serious literary works or lighthearted fun summer readings. What have you read th"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What is your favorite deep, elegant, or beautiful explanation?",
+   "url": "https://news.ycombinator.com/item?id=51073273",
+   "discuss": "https://news.ycombinator.com/item?id=51073273",
+   "points": 396,
+   "comments": 421,
+   "ts": 1798375719,
+   "excerpt": "Intro: Every once in a while, you encounter an explanation that fundamentally changes how you see something. A seemingly complicated phenomenon suddenly makes sense, several unrelated observations fall into place, or something you've taken for granted becomes profoundly interesting. It could be an e"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What is with the whole stop reading code posts?",
+   "url": "https://news.ycombinator.com/item?id=51063238",
+   "discuss": "https://news.ycombinator.com/item?id=51063238",
+   "points": 350,
+   "comments": 325,
+   "ts": 1798303337,
+   "excerpt": "TLDR; Code is the most precise behavior specification of a program. Natural language does not offer a precise substitute. Even if we don’t write code, reading code produces the best mental model of what is going on. The past 6 months has been full of “programming is dead”, “don’t read code”, “just p"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "discuss": "https://news.ycombinator.com/item?id=51080871",
+   "points": 291,
+   "comments": 85,
+   "ts": 1798425429,
+   "excerpt": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes)"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
+   "url": "https://news.ycombinator.com/item?id=51063812",
+   "discuss": "https://news.ycombinator.com/item?id=51063812",
+   "points": 221,
+   "comments": 360,
+   "ts": 1798305839,
+   "excerpt": "Just scanning the front-page this morning, and it's a lot of talk about it being an end of an era, the start of AI built everything that no-one uses... What is the solution for the solo hacker out there?"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Why are phone networks not compromised yet?",
+   "url": "https://news.ycombinator.com/item?id=51061126",
+   "discuss": "https://news.ycombinator.com/item?id=51061126",
+   "points": 186,
+   "comments": 160,
+   "ts": 1798293894,
+   "excerpt": "Excuse the naive question, but since everyone and their mum are apparently getting hacked these days, how are traditional phone networks still safe / how haven't we heard of any major incidents yet?"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "discuss": "https://news.ycombinator.com/item?id=51080177",
+   "points": 95,
+   "comments": 221,
+   "ts": 1798420496,
+   "excerpt": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christm"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "discuss": "https://news.ycombinator.com/item?id=51080177",
+   "points": 93,
+   "comments": 218,
+   "ts": 1798420496,
+   "excerpt": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christm"
+  }
+ ],
+ "repo_status": [],
+ "prompt_status": [],
+ "prompts": [],
+ "items": [
+  {
+   "source": "hn",
+   "title": "Pulling up the ladder, locking down the future",
+   "url": "https://joshstrange.com/2026/12/27/pulling-up-the-ladder-locking-down-the-future/",
+   "discuss": "https://news.ycombinator.com/item?id=51074546",
+   "points": 1374,
+   "comments": 594,
+   "ts": 1798383758,
+   "excerpt": "Technology, to me at least, has always been a sort of equalizer. Iâve always believed that I could, with enough time and effort, figure out how something was done and replicate it. I wrote a tiny â¦",
+   "host": "joshstrange.com",
+   "fp": "0a761b1a2c3204b4",
+   "id": "f90e9fa4",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 146.84,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "joshstrange.com"
+    ]
+   },
+   "score": 146.84,
+   "tier": "full",
+   "page_file": "pages/00.txt"
+  },
+  {
+   "source": "hn",
+   "title": "M4 Max on Linux: up to 2.8× the battery life",
+   "url": "https://axxzywastaken.github.io/aurora-feed/",
+   "discuss": "https://news.ycombinator.com/item?id=51080048",
+   "points": 410,
+   "comments": 222,
+   "ts": 1798419404,
+   "excerpt": "Measured battery life of a 16-inch M4 Max MacBook Pro running Linux, before and after: 32% to 64% less power. Where the gains come from in plain English, plus a live changelog of the public Linux, Mesa and Omarchy work.",
+   "host": "axxzywastaken.github.io",
+   "fp": "f6b171d78ccfec63",
+   "id": "7459cc68",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 119.58,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "axxzywastaken.github.io"
+    ]
+   },
+   "score": 119.58,
+   "tier": "full",
+   "page_file": "pages/01.txt"
+  },
+  {
+   "source": "hn",
+   "title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+   "url": "http://chunkofcoal.com/posts/gpu-json/",
+   "discuss": "https://news.ycombinator.com/item?id=51075712",
+   "points": 547,
+   "comments": 98,
+   "ts": 1798390260,
+   "excerpt": "An algorithmic overview of JSON parsing on a general-purpose GPU, part 1",
+   "host": "chunkofcoal.com",
+   "fp": "313d9d054a322c56",
+   "id": "eee55572",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 92.74,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "chunkofcoal.com"
+    ]
+   },
+   "score": 92.74,
+   "tier": "full",
+   "page_file": "pages/02.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Writing Leads to Thinking",
+   "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+   "discuss": "https://news.ycombinator.com/item?id=51081074",
+   "points": 239,
+   "comments": 62,
+   "ts": 1798426746,
+   "excerpt": "",
+   "host": "historians.org",
+   "fp": "b1bb70c0d9a24dda",
+   "id": "ff8bc6d7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 91.22,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "historians.org"
+    ]
+   },
+   "score": 91.22,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "New stool test detects 90% of colorectal cancer cases",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261220230524.htm",
+   "discuss": "https://news.ycombinator.com/item?id=51076855",
+   "points": 368,
+   "comments": 135,
+   "ts": 1798397194,
+   "excerpt": "Scientists have discovered that subtle differences in gut bacteria can reveal the presence of colorectal cancer with remarkable accuracy. Their machine learning tool detected 90% of cancer cases using simple stool samples, potentially opening the door to easier, cheaper, and earlier screening.",
+   "host": "sciencedaily.com",
+   "fp": "ff839f79e73d8809",
+   "id": "3d1d88e8",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 89.51,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "sciencedaily.com"
+    ]
+   },
+   "score": 89.51,
+   "tier": "full",
+   "page_file": "pages/04.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
+   "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
+   "discuss": "https://news.ycombinator.com/item?id=51073598",
+   "points": 400,
+   "comments": 308,
+   "ts": 1798378164,
+   "excerpt": "Nvidia",
+   "host": "epoch.ai",
+   "fp": "089c428d1de8cbf7",
+   "id": "3df3c1aa",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 87.97,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "epoch.ai"
+    ]
+   },
+   "score": 87.97,
+   "tier": "full",
+   "page_file": "pages/05.txt"
+  },
+  {
+   "source": "hn",
+   "title": "New Collision Attacks on SHA-512",
+   "url": "https://eprint.iacr.org/2026/3595",
+   "discuss": "https://news.ycombinator.com/item?id=51072633",
+   "points": 596,
+   "comments": 177,
+   "ts": 1798369856,
+   "excerpt": "SHA-512 is the 64-bit member of the NIST SHA-2 hash family (FIPS PUB 180-4). Evaluating collision resistance on step-reduced SHA-512 is essential for understanding its remaining security margin. Previous practical standard-IV collisions on SHA-512 reached 36 steps, while attacks on 37-, 38-, and 39-step SHA-512 remained theoretical at $2^{75.2}$, $2^{99.0}$, and about $2^{101}$ compressions. In th",
+   "host": "eprint.iacr.org",
+   "fp": "1a71a4f65bfb9c25",
+   "id": "1362d353",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 85.63,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "eprint.iacr.org"
+    ]
+   },
+   "score": 85.63,
+   "tier": "full",
+   "page_file": "pages/06.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Japan's word of the year is 'gyurareru', a term for losing your job to AI",
+   "url": "https://www.nippon.com/en/articles/-/58275",
+   "discuss": "https://news.ycombinator.com/item?id=51072023",
+   "points": 546,
+   "comments": 267,
+   "ts": 1798362999,
+   "excerpt": "Amid great strides in artificial intelligence, the Japanese dictionary publisher Sanseidō chose gyurareru as its word of the year, which is a verb describing being bested or overtaken by AI.",
+   "host": "nippon.com",
+   "fp": "7a01f86e7015eaa0",
+   "id": "a4f48833",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 82.95,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "nippon.com"
+    ]
+   },
+   "score": 82.95,
+   "tier": "full",
+   "page_file": "pages/07.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Asahi Linux Progress Linux 7.4",
+   "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+   "discuss": "https://news.ycombinator.com/item?id=51072336",
+   "points": 499,
+   "comments": 197,
+   "ts": 1798366434,
+   "excerpt": "Progress Report: Linux 7.4 - Asahi Linux / Blog / Progress Report: Linux 7.4 Progress Report: Linux 7.4 Previous Happy holidays everyone! Linux 7.4 has finally released, and with it another progress report. More upstreaming We continued to post patches to the kernel mailing lists this cycle, with so",
+   "host": "asahilinux.org",
+   "fp": "87533adedd95646f",
+   "id": "f1c87304",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.22,
+   "cluster": {
+    "cid": 589,
+    "size": 2,
+    "hosts": [
+     "asahilinux.org"
+    ]
+   },
+   "score": 79.85,
+   "tier": "full",
+   "page_file": "pages/08.txt"
+  },
+  {
+   "source": "hn",
+   "title": "AI debt insurance cost surges to record level",
+   "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
+   "discuss": "https://news.ycombinator.com/item?id=51077249",
+   "points": 216,
+   "comments": 154,
+   "ts": 1798399729,
+   "excerpt": "",
+   "host": "ft.com",
+   "fp": "597b96ed2334e4f9",
+   "id": "79e68e70",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 79.75,
+   "cluster": {
+    "cid": 9,
+    "size": 1,
+    "hosts": [
+     "ft.com"
+    ]
+   },
+   "score": 79.75,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Model_Citizens: 40th Chaos Communication Congress",
+   "url": "https://events.ccc.de/congress/2026/infos/startpage.html",
+   "discuss": "https://news.ycombinator.com/item?id=51074580",
+   "points": 255,
+   "comments": 122,
+   "ts": 1798383927,
+   "excerpt": "get informed Info Pages The info pages are the main source for all information around Congress. Official info and announcements can be found here. Event Blog Announcements about Congress and our other events. Venue Map c3nav, the constantly updated digital map of the Congress venue. visit talks & ev",
+   "host": "events.ccc.de",
+   "fp": "e1133c655706893d",
+   "id": "fc0a1f23",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 71.11,
+   "cluster": {
+    "cid": 12,
+    "size": 2,
+    "hosts": [
+     "events.ccc.de",
+     "streaming.media.ccc.de"
+    ]
+   },
+   "score": 78.11,
+   "tier": "full",
+   "page_file": "pages/10.txt"
+  },
+  {
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness — DeepSeek Harness: Everything is a Plugin.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "discuss": "",
+   "points": 301402,
+   "comments": 0,
+   "ts": 1798443626,
+   "repo_age_days": 137,
+   "excerpt": "DeepSeek Harness: Everything is a Plugin. Contribute to deepseek-ai/deepseek-harness development by creating an account on GitHub.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "f441ef9b5174b116",
+   "id": "e176415c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 59.95,
+   "cluster": {
+    "cid": 22,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 59.95,
+   "tier": "full",
+   "page_file": "pages/11.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "gateglass.com — OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward",
+   "url": "https://gateglass.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50925586",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798443611,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "jqmccleary",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, an",
+   "text": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, and GateGlass dropped the things it had to ask me to 9requests in seconds, asked me about those 9 and I got to continue peacefully. I'm so fucking proud of our baby. The hard part right now is the auto blocking. Of course it can break sites, but we're getting better and it's optional. It rarely bricks any of the sites I visit with it. It is closed source and there isn't a trial, but trust me, it's worth it. Of course it won't catch everything, and when it makes requests you're gonna have to pause to accept and deny, but you can consent to choosing if it remembers the rules for that site. So if you have 10 fave sites you can breeze through em without much difference, maybe slightly slower load times, but nothing that'd make you consider evil thoughts.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "gateglass.com",
+   "fp": "ca16f7b4993c7bfc",
+   "id": "b8bf8b6c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/12.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "testflight.apple.com — I've been building Warm Wanderings to answer a question I keep coming back to: where and how do",
+   "url": "https://testflight.apple.com/join/F4Tc5V8S",
+   "discuss": "https://news.ycombinator.com/item?id=50913213",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798443611,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "gtbcb",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a sta",
+   "text": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a stamps / passport feature to see how much of the world you've conquered. I also had to incorporate an AI “Ask your map” feature so you can ask wacky questions about your activity. “Which place did I ghost?” is one: find somewhere I used to visit every week and haven’t been back to in months. Or \"Where do I move like a sloth in one direction and a getaway driver in the other?\" so as to compare the speeds on routes I take both ways. I’ve used a similar app for about 15 years, so I built a way to import historical data from other apps. I love seeing the map fill in as I go places, but the other app never had heatmaps. I asked the developer if they’d add them, and they said it was too hard. So I built it myself. I’m a map and data nerd, so this is very much a thing I wanted for myself. A detailed location history is sensitive, and I get why some people wouldn’t want to keep one. The app stores your history on your phone, with optional iCloud backups. If you use Ask, it can send information off-device to answer your question. I'd love any feedback or feature requests, as well as thoughts on pricing. Would you use a free version and pay for something like Ask? I was thinking freemium for basic functionality, freemium for some additional features, and a small subscription for the AI \"Ask your map\" functionality that also provides weekly and monthly recaps. It’s on iPhone via TestFlight, with Android in the works: https://testflight.apple.com/join/F4Tc5V8S",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "testflight.apple.com",
+   "fp": "a24c866f0de7de84",
+   "id": "d4fb2c42",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/13.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "skyviz.io — I'm a paragliding pilot and I work on, a 3D gps recorder and track visualizer (similar to strava",
+   "url": "https://skyviz.io",
+   "discuss": "https://news.ycombinator.com/item?id=50898777",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798443611,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "pedrig",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I ",
+   "text": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I was quite proud, even some world champs were posting SkyViz videos, and that gave me some hopes that I could maybe make money with it! But then reality hit, and I noticed that even though I was lucky with some viral videos, a product doesn't sell itself, and marketing is really not my expertise and also not something I enjoy. On top of that, I'm getting more and more frustrated, because now LLMs _are_ good enough to implement pretty much anything, and every week there's a new AI copy-cat of my tool. Anyone experiencing something similar? How do you deal with copy-cats? Also any tips on how to monetize/market a micro-niche tool like this would be greatly appreciated... (:",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "skyviz.io",
+   "fp": "2a2da15e5adab92c",
+   "id": "3987be77",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/14.txt"
+  },
+  {
+   "source": "github",
+   "title": "the-shop/mitnc — MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "url": "https://github.com/the-shop/mitnc",
+   "discuss": "",
+   "points": 25641,
+   "comments": 0,
+   "ts": 1798443625,
+   "repo_age_days": 9,
+   "excerpt": "MIT + NO CLAUDE License (MITNC-1.0): MIT-style permissive terms for everyone except Anthropic, PBC",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "2cc737e38242716f",
+   "id": "4bcd6d25",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 52.46,
+   "cluster": {
+    "cid": 48,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 52.46,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 294,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 295,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798374325,
+   "excerpt": "Publishing Git repos with a static site generator Lovely piece of work by Alex Chan, who migrated their public projects from GitHub to their own static hosting by taking advantage of Git's \" dumb protocol \", which supports serving a read-only copy of a repository using static file served over HTTP. Via Lobste.rs Tags: git , open-source",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "07c5b3c594cbb700",
+   "id": "800611a4",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.42,
+   "cluster": {
+    "cid": 480,
+    "size": 2,
+    "hosts": [
+     "alexwlchan.net",
+     "simonwillison.net"
+    ]
+   },
+   "score": 35.42,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "教育的新目标，绝不是换套题来做",
+   "url": "https://sspai.com/post/121710",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798438455,
+   "excerpt": "去感受另一种教育，去成就另一种人。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "67a0b43d22f9d318",
+   "id": "e36b891c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 34.84,
+   "cluster": {
+    "cid": 327,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 34.84,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "日本丙午年迷信如何在几十年后产生影响",
+   "url": "https://www.solidot.org/story?sid=86272",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798441098,
+   "excerpt": "2026 年是丙午年，日本民间认为丙午年不吉利，当年出生的女性会给丈夫带来厄运。丙午年迷信可追溯到江户时代，至今仍然能产生巨大的影响。每逢丙午年，日本新生儿数量都会大幅下降，人们会为了避开这一诅咒而推迟生育。1906 年日本的新生儿数量下降了 4%，60 年后的 1966 年新生儿数量下降了惊人的 25%——这意味着当年的新生儿数量比前后年份少约 50-60 万人。这种迷信带来了一个意想不到的后果——因为新生儿数量大幅下降，当年出生的人上大学时会面临更低的竞争压力，他们普遍的教育水平会更高，教育水平和健康相关，因此他们的健康状况也会更好。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "7a7fc191c63ded88",
+   "id": "8ecfeacd",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 33.47,
+   "cluster": {
+    "cid": 341,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 33.47,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "枫树浏览器创始人推出AI智能体专用浏览器Embiody 1.0",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592894.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798425342,
+   "excerpt": "感谢 翟俊龙 的投递 很多老网民可能还记得枫树浏览器（CoolNovo），它的前身是2009年发布的ChromePlus，鼎盛时在CNZZ浏览器排行里排到第12名，2012年被腾讯收购，后来停止了更新。十几年后，枫树创始人翟俊龙又做了一款浏览器Embiody，12月22日发布了1.0正式版，这次的用户不只是人，还有AI智能体。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "b3c7bfb97130bd4a",
+   "id": "709ac124",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.26,
+   "cluster": {
+    "cid": 512,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "oschina.net"
+    ]
+   },
+   "score": 33.26,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "Claude 客户端包含类木马的功能",
+   "url": "https://www.solidot.org/story?sid=86271",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798439066,
+   "excerpt": "对 Claude 客户端 Claude Desktop、Claude Code CLI 和 Android APK 的分析发现，它包含了一个名为 umber-finch（resources/umber-finch.bin）的加密文件，密钥没有保存在本地，如果 Anthropic 远程激活该功能，它会向其发送一份关于用户信息的加密报告。它收集了系统与硬件、运行状态等相关的信息，甚至包括计算主窗口里 5 秒内发生了多少次键盘和鼠标事件。Anthropic 工程师 Addy Osmani 通过社交媒体回应了这一发现，声称是针对部分 Claude Desktop 账号进行的测试，目的是帮助识别违反其政策的账号农场以及转售 Claude 访问权限的账号。他表示该功能没有读取用户的聊天记录，该测试目前已经关闭。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "acf0edf456eb4afb",
+   "id": "23335f71",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 33.06,
+   "cluster": {
+    "cid": 346,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 33.06,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "枫树浏览器创始人推出AI智能体专用浏览器Embiody 1.0，配套MCP工具BrowserDo",
+   "url": "https://www.oschina.net/news/504568",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798416302,
+   "excerpt": "很多老网民可能还记得枫树浏览器（CoolNovo），它的前身是2009年发布的ChromePlus，鼎盛时在CNZZ浏览器排行里排到第12名，2012年被腾讯收购，后来停止了更新。十几年后，枫树创始人翟俊龙又做了一款浏览器Embiody，12月22日发布了1.0正式版，支持Windows和macOS，这次的用户不只是人，还有AI智能体。 Chrome这类浏览器是...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "d70962cc782499da",
+   "id": "9e786708",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.84,
+   "cluster": {
+    "cid": 512,
+    "size": 2,
+    "hosts": [
+     "cnbeta.com.tw",
+     "oschina.net"
+    ]
+   },
+   "score": 32.84,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "一日一技 | 用 BetterTouchTool 让双 Mac 跨屏共享触控板手势",
+   "url": "https://sspai.com/post/121230",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798428839,
+   "excerpt": "突破通用控制限制，让三指手势也能传递。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "5ebcb4a9818c738e",
+   "id": "c04a1a74",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.82,
+   "cluster": {
+    "cid": 349,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 32.82,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Best",
+   "title": "Anthropic trying to hide submissions on HN wrt kill authority for Claude",
+   "url": "https://news.ycombinator.com/item?id=51080871",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798425429,
+   "excerpt": "Already flagged: https://news.ycombinator.com/item?id=51079241 https://news.ycombinator.com/item?id=51080089 Currently being processed: https://news.ycombinator.com/item?id=51079731 (was briefly on the frontpage for 15 minutes) Comments URL: https://news.ycombinator.com/item?id=51080871 Points: 290 # Comments: 84",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "d9dd26ca385a4ef9",
+   "id": "7c231d5a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.15,
+   "cluster": {
+    "cid": 361,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 32.15,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "30 years on Linux, and where I'm going from there",
+   "url": "https://chronicles.mad-scientist.club/tales/xxx/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798434159,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "chronicles.mad-scientist.club",
+   "fp": "289ca6cfff9cdf52",
+   "id": "507516b6",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.09,
+   "cluster": {
+    "cid": 363,
+    "size": 1,
+    "hosts": [
+     "chronicles.mad-scientist.club"
+    ]
+   },
+   "score": 32.09,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性",
+   "url": "https://www.infoq.cn/article/hDiyoRtfFASif3GtKfZT?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798470000,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "0f71a2d425b5e572",
+   "id": "fc144f68",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 366,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "AI 时代技术团队独有的人类优势",
+   "url": "https://www.infoq.cn/article/HVZOhP4kCwPsbp0vmDqo?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798466400,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "a2e078fdc38b5096",
+   "id": "fc130e62",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 367,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "How to make atomically precise materials",
+   "url": "https://playground.thrice.me/mbe/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798422782,
+   "excerpt": "Article URL: https://playground.thrice.me/mbe/ Comments URL: https://news.ycombinator.com/item?id=51080516 Points: 21 # Comments: 4",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "playground.thrice.me",
+   "fp": "778a14942ff23001",
+   "id": "e56ea128",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.64,
+   "cluster": {
+    "cid": 383,
+    "size": 1,
+    "hosts": [
+     "playground.thrice.me"
+    ]
+   },
+   "score": 31.64,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Ask HN: What are you building in your Christmas holidays?",
+   "url": "https://news.ycombinator.com/item?id=51080177",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798420496,
+   "excerpt": "I've started working on my Commander Keen FPS puzzle quake like platformer remake, and it's tons of fun to work on! Still early stage, lots of bugs included, but that's what we're building things like this for, right? Video: https://www.youtube.com/watch?v=cS_yhG3PGwI PS: Also, belated Merry Christmas everyone! Comments URL: https://news.ycombinator.com/item?id=51080177 Points: 90 # Comments: 209",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "eb5969587e345a9b",
+   "id": "53ceede7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.21,
+   "cluster": {
+    "cid": 392,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 31.21,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "cargo-portable: Cross-compile portable Rust binaries without Docker, gcc, or preinstalled cross-compiler sysroot",
+   "url": "https://cargo-portable.netlify.app/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798429323,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "cargo-portable.netlify.app",
+   "fp": "8ce893e7552d1a80",
+   "id": "1f87d869",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.17,
+   "cluster": {
+    "cid": 394,
+    "size": 1,
+    "hosts": [
+     "cargo-portable.netlify.app"
+    ]
+   },
+   "score": 31.17,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+   "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798429078,
+   "excerpt": "The firm is under scrutiny over alleged chip smuggling and an ex-executive's affair with Jensen Huang.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "b2cc2825d74a7ce2",
+   "id": "a217e26e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.13,
+   "cluster": {
+    "cid": 396,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 31.13,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[推广] Crab AI - 一站式 AI 大模型 API 中转与订阅自动充值平台！Plus 低至 115/月，gpt-6.3-astra 单独优惠倍率",
+   "url": "https://www.v2ex.com/t/1268215#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798443447,
+   "excerpt": "Crab AI - 一站式 AI 大模型 API 中转与订阅自动充值平台！ 认准官方 TG 群组： https://t.me/Crabai_chat 全系热门模型： 一个 API Key 即可无缝接入 GPT、Claude、Gemini、DeepSeek 等主流模型。 真实透明低价： 坚持真实模型、倍率公开透明，低价不复杂、无隐藏套路。 订阅自动充值： 支持主流 AI 订阅自动充值， Plus 低至 115 元/月起 ，省心高效。 高并发低门槛： 个人与团队同享完整权益，低门槛即可稳定接入高并发场景。 充值灵活便捷： 支持多种充值方式，即充即用，个人开发者与团队均友好。 ✅ 稳定高效 · 真实模型 · 个人与团队同权 OpenAI 官渠- standard 渠道 0.25x 倍率高缓存 稳定不烧心 Crab AI | 一个 Key，畅联全球主流 AI 模型！ TG 群组： https://t.me/Crabai_chat 点击进入官方网站",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "6c69b2378c6e843c",
+   "id": "b859fe63",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.97,
+   "cluster": {
+    "cid": 402,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.97,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[小米] 每天卡死在门槛上三次，换新机也没用，小米扫拖机器人 6 Max 纯粹的工业垃圾",
+   "url": "https://www.v2ex.com/t/1268213#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798442957,
+   "excerpt": "前提：这是一台宣称能够过 6cm 门槛的扫地机器人。 我家厕所是下沉式设计大概也就 3cm 的门槛，它也能卡死在厕所出不去 我家阳台有个几乎所有房子都一样的推拉门槽，每天机器人都会困在这个槽上。行，我加了个垫子给它填平，过了几天，又一模一样卡死在上面。 过了这个阳台槽，它还会卡一只脚在槽上然后 360 度转一圈又转回去了，然后以为自己已经扫完了，就回去充电了。 我家有个推拉桌，大概有个离地 2cm 高度的放轮子的平台。这机器人也会走上去然后把自己卡死在上面。 AI 都 tm 发展到什么程度了，从来没见过还有一个产品能够出现这么多愚蠢的弱智问题。严重怀疑这个机器人固件算法是找大学生 300 块钱写的，也没有任何 QA，不做任何测试，直接把产品推上市。很难想象是一个 2026 年的产品。扫地机器人也就算了，没有什么大危害。如果是车呢？ 如果小米用这个质量造车呢？打算害死多少人？",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "c270016229c6b534",
+   "id": "87933932",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.88,
+   "cluster": {
+    "cid": 403,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.88,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "日本邮贮银行国际汇款服务遭入侵，739 名客户信息泄露",
+   "url": "https://www.ithome.com/1/048/459.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798442378,
+   "excerpt": "IT之家 12 月 28 日消息，日本邮贮银行（JAPAN POST BANK）上周（12 月 25 日）发布公告，确认其国际汇款服务遭第三方非法访问，导致部分客户个人信息泄露。 为防止损失进一步扩大， 日本邮贮银行自 12 月 24 日起暂停国际汇款网站服务 ，恢复时间未定。官方正调查事件原因及影响范围，对于已确认个人信息遭泄露的客户，官方将通过书面形式逐一通知。 IT之家注意到，本次事件影响 739 名客户， 可能泄露的信息包括拉丁字母姓名 、 银行账户和汇款详情等 。 邮贮银行表示，截至目前，与此次非法访问事件相关的账户均未发生未授权汇款行为。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "a10efaa7f6c8b44b",
+   "id": "869e15c9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.78,
+   "cluster": {
+    "cid": 409,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "朱江明：2027 年一定是零跑的智驾元年，争取全年实现 140 万辆销量目标",
+   "url": "https://www.ithome.com/1/048/458.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798442118,
+   "excerpt": "IT之家 12 月 28 日消息，零跑汽车创始人、董事长兼首席执行官朱江明今日发布长文《百万零跑，奔赴下一个目标》， 宣布零跑完成了今年百万销量目标 ，这也是零跑连续第三年完成年度的销量目标。 朱江明表示，今年中国汽车大盘深度下行，中国新能源汽车销售同样是负增长，在这样的背景下，零跑实现了海外销量 240% 以上的增长，国内销量 46% 以上的增长， 跑赢了整个行业 。 对于 2027 年，朱江明表示，希望零跑明年国内、海外两个市场同样实现高速增长， 争取全年实现 140 万辆的销量目标 。 2027 年一定是零跑的智驾元年 ，争取大部分车型完成零跑世界模型智驾上车，把大家盼望已久的零跑世界模型智驾交到用户手上。 此外，朱江明还宣布，零跑高级副总裁徐军出任公司 首任轮值 CEO ，负责公司的战略和整体经营；零跑高级副总裁曹力调任整个国内营销的负责人。 IT之家附朱江明全文如下：",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "1016b4933f17196a",
+   "id": "eb4af583",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.73,
+   "cluster": {
+    "cid": 414,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.73,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "“When you picture Anthropic, you should picture a company...",
+   "url": "https://kottke.org/26/12/0050224-trying-to-wrangle-a-10x-l",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798417080,
+   "excerpt": "“When you picture Anthropic, you should picture a company of thousands of humans… trying to wrangle a 10x larger “shadow company” of AI agents that also work substantially faster than humans do.”",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "8b887257f25e4ec8",
+   "id": "207a3598",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.59,
+   "cluster": {
+    "cid": 422,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 30.59,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "40C3: Model Citizens Streaming",
+   "url": "https://streaming.media.ccc.de/40c3",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798375017,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "streaming.media.ccc.de",
+   "fp": "3a9890b79778110c",
+   "id": "1ecde7a7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.37,
+   "cluster": {
+    "cid": 12,
+    "size": 2,
+    "hosts": [
+     "events.ccc.de",
+     "streaming.media.ccc.de"
+    ]
+   },
+   "score": 30.37,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "Boris Cherny: “There are three distinct eras of software...",
+   "url": "https://kottke.org/26/12/0050223-boris-cherny",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798413960,
+   "excerpt": "Boris Cherny : “There are three distinct eras of software programming: 1. Machine code and assembly (1948–1957), 2. High level languages (1957–2024), 3. Prompting AI (2024–present).”",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "f1584b5d36a2954d",
+   "id": "d33afcf7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.04,
+   "cluster": {
+    "cid": 458,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 30.04,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "Solaris 11.4 将成为唯一获得甲骨文提供更新的版本",
+   "url": "https://www.oschina.net/news/504588/solaris-gets-closer-to-a-final-sunset-as-oracle",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798442867,
+   "excerpt": "Oracle 离“只支持一个 Solaris 版本”只差几天了。根据 The Register 的报道，从下个月起，Solaris 10 和 11.3 的用户只会获得“维持性支持”（sustaining support），其中包括对现有更新的访问，但不包括任何新软件。Oracle 手上真正还在维护的，就剩 Solaris 11.4 一个版本。 2009 年 Oracle 花 74 亿美元将 Solaris ...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "8396e76b634abefd",
+   "id": "ec1a2a4e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.87,
+   "cluster": {
+    "cid": 463,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.87,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Referry MCP – Zero-auth remote MCP server for 1,440 live remote jobs",
+   "url": "https://referry.io/ai-connector",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798441085,
+   "excerpt": "Article URL: https://referry.io/ai-connector Comments URL: https://news.ycombinator.com/item?id=51082990 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "referry.io",
+   "fp": "678a6ae2eb265809",
+   "id": "bd9d176e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.57,
+   "cluster": {
+    "cid": 469,
+    "size": 1,
+    "hosts": [
+     "referry.io"
+    ]
+   },
+   "score": 29.57,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "Queue",
+   "url": "https://queue.community/?ref=df-post",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798402423,
+   "excerpt": "My thanks to Queue for sponsoring last week at DF. Queue is a free, private contacts app that syncs your iMessage and WhatsApp conversations, Mail threads, Phone calls, FaceTime chats, and Calendar events to provide a rich relationship timeline with everyone you know. It’s a personal CRM. The syncing between these various apps is enabled by Queue’s Mac app, which is available from the Mac App Store. Queue uses Apple Foundation Models on-device and in Private Cloud Compute to generate summaries o",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "queue.community",
+   "fp": "a9d1cbf71942327e",
+   "id": "50e48897",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.49,
+   "cluster": {
+    "cid": 470,
+    "size": 1,
+    "hosts": [
+     "queue.community"
+    ]
+   },
+   "score": 29.49,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Indian courts have more than 50 million pending cases - can AI help?",
+   "url": "https://www.bbc.co.uk/news/articles/cj93rx4wy4dro?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798417231,
+   "excerpt": "Adalat AI, Nyaay AI: Can AI help unclog India's courts and deliver quicker justice?",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "90dc479ebae5a731",
+   "id": "42b66c28",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.07,
+   "cluster": {
+    "cid": 475,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 29.07,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Playground Wars, a CTF game that maps Australia's playgrounds",
+   "url": "https://playgroundwars.com.au/game",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798437766,
+   "excerpt": "Hi HN. I have two kids who are 5 and 6, and I love adventuring to new playgrounds. I like to know what I'm in store for with equipment, public toilets, shade. Especially as Australian summers can cook the playground and make it unusably hot. Information on Google Maps and less sources can be pretty patchy. I also wanted to start reviewing the playgrounds for my own records / enjoyment and realised there was the potential for a helpful service for other parents. Then when I say Payphone Tag I rea",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "playgroundwars.com.au",
+   "fp": "e183c6a94d03af2b",
+   "id": "0fc409b9",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 29.02,
+   "cluster": {
+    "cid": 476,
+    "size": 1,
+    "hosts": [
+     "playgroundwars.com.au"
+    ]
+   },
+   "score": 29.02,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "花「中杯」的钱，干「超大杯」的活，这届 Flash 不讲武德",
+   "url": "https://www.ifanr.com/1704735?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798430535,
+   "excerpt": "Ling-3.3-flash拿下开源flash模型最高分41分 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "24807a7387f5a6fe",
+   "id": "c28d8a31",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.75,
+   "cluster": {
+    "cid": 478,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 28.75,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Endings and Beginnings",
+   "url": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798372444,
+   "excerpt": "Endings and Beginnings Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one. I share Armin's concern that the people who have opted out of this new world are the people who's voices and experience are most needed to help guide us all in the right direction: Many of the people I worked with, learned from and spent time with have made the opposite choice. To many of my former colleagues I have lost the",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "b41d7ea5b9e134db",
+   "id": "05a4a383",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.13,
+   "cluster": {
+    "cid": 484,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 28.13,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "当 AI 视频模型卷起排行榜，筷子科技开起了「人才市场」",
+   "url": "https://www.ifanr.com/1704707?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798423238,
+   "excerpt": "让 AI 视频模型按需上岗 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "36c55b45a65159b2",
+   "id": "bb20386a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.62,
+   "cluster": {
+    "cid": 491,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 27.62,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "网友称被开启FSD的特斯拉撞车：喊话马斯克索要行车日志",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1592908.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798432126,
+   "excerpt": "近日， X平台一用户公开了一起发生在圣诞节当天的交通事故，并喊话特斯拉及马斯克，希望获得涉事车辆的FSD行车日志 。据描述，12月25日，一辆2022款特斯拉Model S在行驶过程中突然越过道路中央的双黄线，从侧面撞上了他与妻子乘坐的福特F-250皮卡。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "2f20e92805292142",
+   "id": "ce666ce3",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.22,
+   "cluster": {
+    "cid": 498,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 27.22,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Jim Nielsen",
+   "title": "Making Things vs. Saying Things",
+   "url": "https://blog.jim-nielsen.com/2026/making-vs-saying/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798398000,
+   "excerpt": "Here’s Sean Voisen on his “Now” page (as of Dec. 27, 2026): This past year, however, I spent the bulk of what would have been my dedicated writing hours on experiments in building personal software using AI […] I built a lot […] but I can’t say any of it felt as rewarding as a well-written essay, journal or blog post. This vibes with my experience right now. For years I enjoyed pecking out code on side projects more than writing a blog post, probably in part because writing prose feels harder th",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blog.jim-nielsen.com",
+   "fp": "32b9fe00e390ea78",
+   "id": "fb818d9b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.18,
+   "cluster": {
+    "cid": 518,
+    "size": 1,
+    "hosts": [
+     "blog.jim-nielsen.com"
+    ]
+   },
+   "score": 26.18,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Intel's Jay Compiler Providing Nice Performance Gains For Intel Gaming / AI / Graphics On Linux",
+   "url": "https://www.phoronix.com/review/intel-jay-linux",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798402140,
+   "excerpt": "Intel's Jay shader compiler within Mesa has come together quite nicely this year as a replacement to their older \"BRW\" shader compiler code. With this quarter's Mesa 26.3 release, newer Xe2 and Xe3 graphics are benefiting from it by default to help provide better Intel Linux graphics performance as we move into the new year.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "80d3b54708106c74",
+   "id": "1fddc4f2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 25.42,
+   "cluster": {
+    "cid": 537,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 25.42,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "Former Microsoft tester recalls the bugs that kept Windows printing on hold",
+   "url": "https://www.theregister.com/software/2026/12/27/former-microsoft-tester-recalls-the-bugs-that-kept-windows-printing-on-hold/5309834",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798381680,
+   "excerpt": "Alan Morris on overflowing printer labs, disappearing test teams, and waiting nearly 50 days for something to go wrong",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "bc4f23dbc758e7ad",
+   "id": "d2be6686",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.22,
+   "cluster": {
+    "cid": 541,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 25.22,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "The latest Yoto Mini is my kid’s favorite (and only) gadget",
+   "url": "https://www.theverge.com/tech/1059074/yoto-mini-4th-gen-kids-music-player-hands-on",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798380000,
+   "excerpt": "The Yoto Mini is one of those devices I wanted to have an excuse to try before I had a kid. I mean, just look at it. Well, I now have an almost-three-year-old who loves music. My son has been spending a lot of time with the latest generation of Yoto's music player since it […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "c79e7efe75adc108",
+   "id": "c338e5dd",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.01,
+   "cluster": {
+    "cid": 543,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 25.01,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+   "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798409700,
+   "excerpt": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.\"",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "0462ee592f30e83a",
+   "id": "f1be339b",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.99,
+   "cluster": {
+    "cid": 544,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 24.99,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "Tired of doomscrolling? Try these apps instead",
+   "url": "https://techcrunch.com/2026/12/27/apps-to-distract-you-from-the-endless-cycle-of-doomscrolling/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798408800,
+   "excerpt": "It's hard to break the cycle of doomscrolling, but there are plenty of apps that can help you spend more time on content that’s engaging and productive.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "9063fa49b0c7c41f",
+   "id": "5e0edc91",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.87,
+   "cluster": {
+    "cid": 546,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 24.87,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "How China’s EVs became an existential threat to the US",
+   "url": "https://www.theverge.com/policy/1060125/michael-dunne-car-wars-china-ev-tsunami-detroit",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798372800,
+   "excerpt": "Few people have watched the global auto industry transform from as close range as Michael Dunne. The son of legendary Popular Mechanics car spy Jim Dunne, Michael grew up in Detroit driving his father's getaway car as they hunted for camouflaged prototypes. After studying the languages of China in college, Michael Dunne moved there in […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "87d406cc05223099",
+   "id": "d1f0b0b8",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.14,
+   "cluster": {
+    "cid": 550,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 24.14,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Publishing Git repos with a static site generator",
+   "url": "https://alexwlchan.net/2026/static-git/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798292499,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "alexwlchan.net",
+   "fp": "07c5b3c594cbb700",
+   "id": "676fe3d0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 17.14,
+   "cluster": {
+    "cid": 480,
+    "size": 2,
+    "hosts": [
+     "alexwlchan.net",
+     "simonwillison.net"
+    ]
+   },
+   "score": 24.14,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "Supercomputing gets trendy as the AI kids confront the same problems HPC boffins have been solving for decades",
+   "url": "https://www.theregister.com/hpc/2026/12/27/supercomputing-gets-trendy-as-the-ai-kids-confront-the-same-problems-hpc-boffins-have-been-solving-for-decades/5313276",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798371660,
+   "excerpt": "Cluster around ceepie-geepie wizards and hear our tales of rack-breaking efforts to make the grid cry",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "5fcce8c03186eb47",
+   "id": "08aca8a3",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.01,
+   "cluster": {
+    "cid": 551,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 24.01,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All",
+   "url": "https://nautil.us/diplocaulus-the-boomerang-headed-amphibian-wasnt-an-ancient-predator-after-all-1287934/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798376400,
+   "excerpt": "Hydrodynamics tell another story about its Permian lifestyle The post Diplocaulus, the Boomerang-Headed Amphibian, Wasn’t An Ancient Predator After All appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "2ec5980695930f21",
+   "id": "6b90f0aa",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.52,
+   "cluster": {
+    "cid": 561,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 23.52,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "云风",
+   "title": "数学直觉",
+   "url": "https://blog.codingnow.com/2026/12/intuitive_feel_for_math.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798365127,
+   "excerpt": "最近一段时间，我们（一个攀岩的小群体）每周都去英西野攀，当天来回。单程需要 2 个半小时。开车无聊，所以这五小时车程，一定会找点话题聊天。昨天路上，我们聊到给娃辅导数学，谈到初中数学中常见的“数轴上的动点问题”。我说，其实很多初等数学问题，从更高层次的数学来看，都有人类发展很多年总结出来的数学工具来解决。如果能理解这些高阶数学工具（绝非死记硬背），解决中小学数学题，那就是降维打击。 比如，小学高年级的那些极难的数学题，用方程来解太简单不过；高中的三角学、公式多而繁杂，初等几何方法导出的推理过程又极其繁杂，但如果理解了欧拉公式，立刻能化繁为简。数轴动点问题我一开始没怎么关心，我读书那会儿似乎没有专门课题讲这个。但前段正好给云豆讲过几道题，发现它其实是几个数学问题。比如，关于“距离之和的最小值”这类题目来说，其实属于一维凸分析与凸优化问题……...",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "blog.codingnow.com",
+   "fp": "12c3cc885608bf29",
+   "id": "e0acc2ba",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.27,
+   "cluster": {
+    "cid": 564,
+    "size": 1,
+    "hosts": [
+     "blog.codingnow.com"
+    ]
+   },
+   "score": 23.27,
+   "tier": "summary"
+  }
+ ]
+}
