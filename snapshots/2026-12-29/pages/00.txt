@@ -1,0 +1,4 @@
+URL: https://de-claude.net/
+TITLE: Time to DeClaude
+
+Policy Claude changelog Official Dec 22, 2026 Claude adds cross-project messaging with permission controls in paid beta Anthropic announced on December 22 that users of Claude's Pro, Max and Ultra plans can try messaging between projects. The first request to another project prompts for either one-time or continuing permission; messaging can also be disabled in project settings. Read full update Copy link

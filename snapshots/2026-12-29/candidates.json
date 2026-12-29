@@ -1,0 +1,1717 @@
+{
+ "generated_at": "2026-12-29T07:52:05+00:00",
+ "stats": {
+  "window_hours": 26,
+  "feeds_total": 55,
+  "feeds_ok": 53,
+  "feeds_fail": 3,
+  "feeds_skipped": 0,
+  "raw_items": 636,
+  "ask_items": 246,
+  "repo_items": 0,
+  "prompt_items": 0,
+  "after_dedup": 573,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "dropped_keyword": 0,
+  "candidates": 60,
+  "cross_source": 6,
+  "clusters": 2,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "I'm Exhausted",
+   "url": "https://news.ycombinator.com/item?id=51083345",
+   "discuss": "https://news.ycombinator.com/item?id=51083345",
+   "points": 2039,
+   "comments": 852,
+   "ts": 1798443527,
+   "excerpt": "I'll most likely end this post by blaming everything on AI, but I know very well that isn't the case. Yes, a huge change is happening. I've been working in software for 15 years, and some habits need to change. The way we do our work is quite literally changing fast. The scary part is that this chan"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: I am still not convinced",
+   "url": "https://news.ycombinator.com/item?id=51092820",
+   "discuss": "https://news.ycombinator.com/item?id=51092820",
+   "points": 278,
+   "comments": 235,
+   "ts": 1798486124,
+   "excerpt": "I still don't think AI code output is that great. I don't think that humans can reason about all the code LLMs output. And I don't think that not knowing your codebase in any strong capacity is a sustainable solution for any business. I think we are still at a point where a lot of businesses have a "
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Read more \"noob\" stories and comments",
+   "url": "https://news.ycombinator.com/item?id=51093184",
+   "discuss": "https://news.ycombinator.com/item?id=51093184",
+   "points": 85,
+   "comments": 28,
+   "ts": 1798487710,
+   "excerpt": "Sometimes submissions from new accounts are more interesting than from old accounts. There's a trick to view them. Stories from new accounts (\" noobs \"): https://news.ycombinator.com/noobstories Comments from new accounts: https://news.ycombinator.com/noobcomments"
+  }
+ ],
+ "repo_status": [],
+ "prompt_status": [],
+ "prompts": [],
+ "items": [
+  {
+   "source": "hn",
+   "title": "Time to DeClaude",
+   "url": "https://de-claude.net/",
+   "discuss": "https://news.ycombinator.com/item?id=51093837",
+   "points": 1605,
+   "comments": 358,
+   "ts": 1798490167,
+   "excerpt": "Why are people leaving Claude? Read the latest news on research limits, bans and appeals. Compare alternatives and learn how to export your data and cancel.",
+   "host": "de-claude.net",
+   "fp": "24fd91db367c3767",
+   "id": "99c95dc0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 172.43,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "de-claude.net"
+    ]
+   },
+   "score": 172.43,
+   "tier": "full",
+   "page_file": "pages/00.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Check if Claude Desktop's hidden device check ran on your computer",
+   "url": "https://github.com/LayoutXML/Umber-Finch-check",
+   "discuss": "https://news.ycombinator.com/item?id=51093851",
+   "points": 909,
+   "comments": 315,
+   "ts": 1798490216,
+   "excerpt": "Check whether Claude Desktop's hidden device check ran on your computer and whether it was installed - LayoutXML/Umber-Finch-check",
+   "host": "github.com",
+   "fp": "cd3b77f0a55feea7",
+   "id": "4565a6f7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 139.92,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 139.92,
+   "tier": "full",
+   "page_file": "pages/01.txt"
+  },
+  {
+   "source": "hn",
+   "title": "US launches airstrikes on Cuba",
+   "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+   "discuss": "https://news.ycombinator.com/item?id=51083354",
+   "points": 1022,
+   "comments": 2154,
+   "ts": 1798443571,
+   "excerpt": "https://www.reuters.com/live/live-trump-says-us-has-launched... https://www.nytimes.com/live/2026/12/28/world/cuba-us-strike... https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-tr...",
+   "host": "apnews.com",
+   "fp": "5966785dbd755e07",
+   "id": "765f0116",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 134.34,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "apnews.com"
+    ]
+   },
+   "score": 134.34,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Linux man-pages are no longer maintained due to lack of funding",
+   "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+   "discuss": "https://news.ycombinator.com/item?id=51093501",
+   "points": 756,
+   "comments": 358,
+   "ts": 1798488985,
+   "excerpt": "",
+   "host": "lwn.net",
+   "fp": "ff74f87b2c2c0916",
+   "id": "4a847970",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 132.78,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 132.78,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Removing a fraud prevention test from Claude",
+   "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+   "discuss": "https://news.ycombinator.com/item?id=51097445",
+   "points": 442,
+   "comments": 301,
+   "ts": 1798507133,
+   "excerpt": "We've updated Claude Desktop to remove a recent fraud prevention test we ran across fewer than 10% of Free, Pro, Max, and Ultra accounts. We did not run this test on Team or Enterprise accounts. The test did not read your chats, documents, or anything you typed. Additionally, we are deleting the inf",
+   "host": "support.claude.com",
+   "fp": "ac36988d8cf4d0d9",
+   "id": "c41c440b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 128.87,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "support.claude.com"
+    ]
+   },
+   "score": 128.87,
+   "tier": "full",
+   "page_file": "pages/04.txt"
+  },
+  {
+   "source": "hn",
+   "title": "The Mind of a DeepSeek Engineer",
+   "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+   "discuss": "https://news.ycombinator.com/item?id=51093131",
+   "points": 510,
+   "comments": 260,
+   "ts": 1798487519,
+   "excerpt": "In a newly published year-end essay, DeepSeek engineer Liu Shengyu reflects on the China- US AI race, the future of humanity, and a summer that already feels like a lost golden age",
+   "host": "fredgao.com",
+   "fp": "24916bbc00616cbf",
+   "id": "532417b0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 110.97,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "fredgao.com"
+    ]
+   },
+   "score": 110.97,
+   "tier": "full",
+   "page_file": "pages/05.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Every \"rogue AI\" incident was prompted to go rogue",
+   "url": "https://emeraldbook.org/news/dec-2526-2/",
+   "discuss": "https://news.ycombinator.com/item?id=51098769",
+   "points": 272,
+   "comments": 139,
+   "ts": 1798517601,
+   "excerpt": "◆ Emerald Pages ◆ AI & Accountability Not One Case: How Every Single “Rogue AI” Incident Was Prompted to Go Rogue Emerald Book Publication December 25, 2026 8 min read There has never been a single documented case of an AI system acting against its instructions. Every headline-making incident traces back to a human-written prompt,",
+   "host": "emeraldbook.org",
+   "fp": "3ec4a8d2bc6ff63b",
+   "id": "57acd9b9",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 108.59,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "emeraldbook.org"
+    ]
+   },
+   "score": 108.59,
+   "tier": "full",
+   "page_file": "pages/06.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Claymation with Three.js",
+   "url": "https://github.com/fournarin/claymation",
+   "discuss": "https://news.ycombinator.com/item?id=51090336",
+   "points": 791,
+   "comments": 136,
+   "ts": 1798476769,
+   "excerpt": "Draw something and it comes alive in clay. A stop-motion clay kit for three.js, with a skill for your coding agent. - fournarin/claymation",
+   "host": "github.com",
+   "fp": "1ecad63b65ecf715",
+   "id": "b40cecab",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 108.11,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 108.11,
+   "tier": "full",
+   "page_file": "pages/07.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Fraude – Anthropic Wall of Shame",
+   "url": "https://edison-land.github.io/fraude/?lang=en",
+   "discuss": "https://news.ycombinator.com/item?id=51093899",
+   "points": 485,
+   "comments": 93,
+   "ts": 1798490397,
+   "excerpt": "Fraude — Anthropic Wall of Shame. A bilingual public evidence archive of primary sources and community reports.",
+   "host": "edison-land.github.io",
+   "fp": "e71aabf0d0c5c3d2",
+   "id": "96a492b1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 98.85,
+   "cluster": {
+    "cid": 9,
+    "size": 1,
+    "hosts": [
+     "edison-land.github.io"
+    ]
+   },
+   "score": 98.85,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Major breach of Ansible's official registry",
+   "url": "https://lava.security/blog/ansible-galaxy-compromise",
+   "discuss": "https://news.ycombinator.com/item?id=51090466",
+   "points": 540,
+   "comments": 139,
+   "ts": 1798477254,
+   "excerpt": "Lava uncovered an exploited zero-day in Ansibleâs official registry, a supply chain risk for organizations worldwide. See how to verify your collections.",
+   "host": "lava.security",
+   "fp": "94bf567dd9eb2ddc",
+   "id": "331d2211",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 95.64,
+   "cluster": {
+    "cid": 10,
+    "size": 1,
+    "hosts": [
+     "lava.security"
+    ]
+   },
+   "score": 95.64,
+   "tier": "full",
+   "page_file": "pages/09.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Springer Nature websites offline for days after cyberattack",
+   "url": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+   "discuss": "https://news.ycombinator.com/item?id=51097345",
+   "points": 81,
+   "comments": 42,
+   "ts": 1798506350,
+   "excerpt": "",
+   "host": "science.org",
+   "fp": "b583f81792b605e1",
+   "id": "99a874c6",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 59.41,
+   "cluster": {
+    "cid": 27,
+    "size": 2,
+    "hosts": [
+     "science.org",
+     "theverge.com"
+    ]
+   },
+   "score": 66.41,
+   "tier": "full"
+  },
+  {
+   "source": "hn_ask",
+   "title": "gateglass.com — OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward",
+   "url": "https://gateglass.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50925586",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798530715,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "jqmccleary",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, an",
+   "text": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, and GateGlass dropped the things it had to ask me to 9requests in seconds, asked me about those 9 and I got to continue peacefully. I'm so fucking proud of our baby. The hard part right now is the auto blocking. Of course it can break sites, but we're getting better and it's optional. It rarely bricks any of the sites I visit with it. It is closed source and there isn't a trial, but trust me, it's worth it. Of course it won't catch everything, and when it makes requests you're gonna have to pause to accept and deny, but you can consent to choosing if it remembers the rules for that site. So if you have 10 fave sites you can breeze through em without much difference, maybe slightly slower load times, but nothing that'd make you consider evil thoughts.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "gateglass.com",
+   "fp": "ca16f7b4993c7bfc",
+   "id": "b8bf8b6c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/11.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "testflight.apple.com — I've been building Warm Wanderings to answer a question I keep coming back to: where and how do",
+   "url": "https://testflight.apple.com/join/F4Tc5V8S",
+   "discuss": "https://news.ycombinator.com/item?id=50913213",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798530715,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "gtbcb",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a sta",
+   "text": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a stamps / passport feature to see how much of the world you've conquered. I also had to incorporate an AI “Ask your map” feature so you can ask wacky questions about your activity. “Which place did I ghost?” is one: find somewhere I used to visit every week and haven’t been back to in months. Or \"Where do I move like a sloth in one direction and a getaway driver in the other?\" so as to compare the speeds on routes I take both ways. I’ve used a similar app for about 15 years, so I built a way to import historical data from other apps. I love seeing the map fill in as I go places, but the other app never had heatmaps. I asked the developer if they’d add them, and they said it was too hard. So I built it myself. I’m a map and data nerd, so this is very much a thing I wanted for myself. A detailed location history is sensitive, and I get why some people wouldn’t want to keep one. The app stores your history on your phone, with optional iCloud backups. If you use Ask, it can send information off-device to answer your question. I'd love any feedback or feature requests, as well as thoughts on pricing. Would you use a free version and pay for something like Ask? I was thinking freemium for basic functionality, freemium for some additional features, and a small subscription for the AI \"Ask your map\" functionality that also provides weekly and monthly recaps. It’s on iPhone via TestFlight, with Android in the works: https://testflight.apple.com/join/F4Tc5V8S",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "testflight.apple.com",
+   "fp": "a24c866f0de7de84",
+   "id": "d4fb2c42",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/12.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "skyviz.io — I'm a paragliding pilot and I work on, a 3D gps recorder and track visualizer (similar to strava",
+   "url": "https://skyviz.io",
+   "discuss": "https://news.ycombinator.com/item?id=50898777",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798530715,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "pedrig",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I ",
+   "text": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I was quite proud, even some world champs were posting SkyViz videos, and that gave me some hopes that I could maybe make money with it! But then reality hit, and I noticed that even though I was lucky with some viral videos, a product doesn't sell itself, and marketing is really not my expertise and also not something I enjoy. On top of that, I'm getting more and more frustrated, because now LLMs _are_ good enough to implement pretty much anything, and every week there's a new AI copy-cat of my tool. Anyone experiencing something similar? How do you deal with copy-cats? Also any tips on how to monetize/market a micro-niche tool like this would be greatly appreciated... (:",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "skyviz.io",
+   "fp": "2a2da15e5adab92c",
+   "id": "3987be77",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/13.txt"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "Superlinear Returns --> October 2023 One of the most important things I didn't understand about the world when I was a child is the degree to which the returns for performance are superlinear. Teachers and coaches implicitly told us the returns were linear. \"You get out,\" I heard a thousand times, \"",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 237,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "full",
+   "page_file": "pages/14.txt"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 238,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "对话 INFTYLAB：一个「设计师团队」的产品哲学",
+   "url": "https://sspai.com/post/121807",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798525385,
+   "excerpt": "和 INFTYLAB 聊聊他们如何看待设计与功能的平衡，以及如何在「追求美感」与「满足用户需求」之间做出取舍。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "acb8ad5c98f01a8c",
+   "id": "5d15ae71",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 34.8,
+   "cluster": {
+    "cid": 267,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 34.8,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "OpenSSH 10.7 released",
+   "url": "https://lwn.net/Articles/1116736/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798470740,
+   "excerpt": "OpenSSH 10.7 has been released with \" an unprecedented number of bug fixes \". This release also constitutes the OpenSSH project's initial response to the growing uncertainty about classical cryptography, especially Finite Field cryptography and Elliptic Curve cryptography in 256-bit prime fields. Our focus is to facilitate the move to post-quantum cryptography as quickly as possible, to prefer interim classical algorithms with increased security margin for cases where this is not immediately pra",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "1d403947f05e879a",
+   "id": "48232545",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.6,
+   "cluster": {
+    "cid": 442,
+    "size": 2,
+    "hosts": [
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 33.6,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Zombie-Ant Fungus Victims Tend to Linger in “Graveyards”",
+   "url": "https://nautil.us/zombie-ant-fungus-victims-tend-to-linger-in-graveyards-1287944/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798488000,
+   "excerpt": "A new 10-month census shows they have remarkable staying power The post Zombie-Ant Fungus Victims Tend to Linger in “Graveyards” appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "afcb9c9b9b31badd",
+   "id": "8aada216",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.58,
+   "cluster": {
+    "cid": 443,
+    "size": 2,
+    "hosts": [
+     "arstechnica.com",
+     "nautil.us"
+    ]
+   },
+   "score": 33.58,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Why zombie-ant corpses linger longer",
+   "url": "https://arstechnica.com/science/2026/12/why-zombie-ant-corpses-linger-longer/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798477507,
+   "excerpt": "Infected ant cadavers lasted months longer than other infected arthropod remains.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "711f0baaaabb34a3",
+   "id": "c70cf2ab",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.38,
+   "cluster": {
+    "cid": 443,
+    "size": 2,
+    "hosts": [
+     "arstechnica.com",
+     "nautil.us"
+    ]
+   },
+   "score": 33.38,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Albums I listen to when I code",
+   "url": "https://jaydip.me/music",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798527546,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "jaydip.me",
+   "fp": "d79835f3626236bc",
+   "id": "863944d4",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.34,
+   "cluster": {
+    "cid": 277,
+    "size": 1,
+    "hosts": [
+     "jaydip.me"
+    ]
+   },
+   "score": 33.34,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+   "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798472799,
+   "excerpt": "Nature, BioMed Central, and other websites from Springer Nature have been unavailable for three days after the publisher detected a cyberattack on December 24th, Bleeping Computer reports. Springer Nature said in a LinkedIn post on Friday that it had \"proactively suspended some systems\" while it investigated the cybersecurity incident, noting that \"there is currently no […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "5f765233f17cf5a1",
+   "id": "fe939997",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.74,
+   "cluster": {
+    "cid": 27,
+    "size": 2,
+    "hosts": [
+     "science.org",
+     "theverge.com"
+    ]
+   },
+   "score": 32.74,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "Linux Man pages 再次因缺乏资金停止维护",
+   "url": "https://www.solidot.org/story?sid=86282",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798524276,
+   "excerpt": "Linux Man pages 维护者 Alejandro Colomar 再次宣布无限期暂停维护工作。Man pages 是 manual page 的缩写。Alejandro 称在经济上已无法继续工作，将暂时且无限期停止 Linux man-pages 和 shadow 项目的工作。他曾在 2024 年 8 月因相同的原因而停止维护 Man pages 项目，几个月后获得赞助恢复了工作。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "ceb479bb0af428c7",
+   "id": "6ad4b7a4",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.68,
+   "cluster": {
+    "cid": 285,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 32.68,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "HTML Cheat Sheet",
+   "url": "https://syntaxsimplified.com/cheatsheet/HTML/hypertext_markup_language.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798523885,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "syntaxsimplified.com",
+   "fp": "dc910b630523852f",
+   "id": "aebf631d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.6,
+   "cluster": {
+    "cid": 287,
+    "size": 1,
+    "hosts": [
+     "syntaxsimplified.com"
+    ]
+   },
+   "score": 32.6,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息",
+   "url": "https://www.solidot.org/story?sid=86281",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798522653,
+   "excerpt": "Anthropic 的客户端 Claude Desktop 被发现包含了一个加密模块 Umber Finch，会收集大量用户系统信息，包括地理位置与语言设置、设备唯一标识符、计算机硬件信息、网络及代理配置、用户活动记录、Windows 系统与安全状态、虚拟机及云服务器环境等。Anthropic 工程师 Addy Osmani 之后证实，该设备检测模块是为了识别账号农场等违反公司政策的行为，目前已被停用。Anthropic 官方网站对此做出了进一步说明，它已经释出了更新移除了 Umber Finch 模块。Anthropic 表示它于 2026 年 12 月 15 日至 27 日期间对不到十分之一的 Free、Pro、Max 和 Ultra 用户进行了欺诈检测测试，该测试未涉及 Team 或 Enterprise 用户，它将删除在这次测试中收集的数据，用户无需采取任何行动——除了在极少情况下，根据隐私政策，法律要求必须保留的数据。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "b9993be8aaed7993",
+   "id": "97f1ccbf",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.36,
+   "cluster": {
+    "cid": 291,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 32.36,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "In the Bunker With Larry David",
+   "url": "https://new.life.com/stories-details/larry-david-golf",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798504170,
+   "excerpt": "Fun piece for Life magazine by Mike Lupica (with good photographs by Brian Karlsson): In the interest of full disclosure, we originally met because of the Seinfeld episode “The Red Dot,” from 1991. The set-up was this: George Costanza — Larry’s alter ego on the show, played by Jason Alexander — is trying to bluff his way into another job for which he is wildly unqualified, this one at Pendant Publishing. He has an exchange at a holiday party with his prospective boss, Mr. Lippman, that goes like",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "new.life.com",
+   "fp": "580197788803e08f",
+   "id": "d9586548",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.14,
+   "cluster": {
+    "cid": 293,
+    "size": 1,
+    "hosts": [
+     "new.life.com"
+    ]
+   },
+   "score": 32.14,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你",
+   "url": "https://sspai.com/post/120982",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798511963,
+   "excerpt": "我原本只是想重新搞清楚「摄影」到底是怎么一回事。结果折腾了一圈，居然还整了个 App。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "5471ccd5a83f51a5",
+   "id": "13f9c637",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 32.04,
+   "cluster": {
+    "cid": 295,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 32.04,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "速度与失真：如何控制语义漂移 ｜ 技术实践",
+   "url": "https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798555737,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "fa0d7b7552a01d6e",
+   "id": "e74bee2a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 297,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践",
+   "url": "https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798553416,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "aad8fd3f487e1098",
+   "id": "b4b9c5d4",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 298,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "AWS has a new way to hike prices, and GPUs may just be the beginning",
+   "url": "https://www.theregister.com/columnists/2026/12/29/aws-has-a-new-way-to-hike-prices-and-gpus-may-just-be-the-beginning/5318535",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798507731,
+   "excerpt": "How many ineligible services fit on the head of a pin?",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "0b41a8d7595aae4c",
+   "id": "045078bd",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 31.24,
+   "cluster": {
+    "cid": 317,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 31.24,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[分享创造] 我把待办管理做成了 Agent Skills，直接让 AI 帮你管理待办事项",
+   "url": "https://www.v2ex.com/t/1268518#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798530507,
+   "excerpt": "如果你平时和我一样，在和 AI 对话时，突然有个好想法，想把想法记下来，这个时候 ttkit-todo 也许是你想要的工具。 什么是 ttkit-todo ttkit-todo 是一款待办工具助手，可以使用网页端、小程序端、Codex、Claude Code 等一切支持 Agent Skills 的工具来管理你的待办。 如何使用 ttkit-todo Agent Skills 登录 TTKit，打开账号菜单里的 API 密钥 ，点击右上角「创建 API Key」。如果你已经在 我的待办 ，也可以点击「API 接入」，再切到「密钥管理」。 名称填「周报助手」，备注写「记录周报任务，查询进度」。日后在调用日志里看到这个名字，就能判断请求来自哪里。 创建窗口提供「只读待办」和「完整待办管理」两个预设。前者能读待办和分类，后者能读写两者。从默认的「完整待办管理」开始，取消勾选两项分类权限， 只保留「读取待办」和「管理待办」 。有效期沿用默认的 90 天。 你也可以使用小程序端进行管理 API 密钥，两边数据互通。 安装 skills npx skills add HelTi/ttkit-ski",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "8f5288328fa2a1cf",
+   "id": "1ab37481",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.96,
+   "cluster": {
+    "cid": 321,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.96,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[程序员] 做了个在代码里播放视频的程序",
+   "url": "https://www.v2ex.com/t/1268517#reply1",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798530070,
+   "excerpt": "闲的没事让 AI 做的，它可以生成一段由 JavaScript 源码组成的无声动画。每一帧都是一份完整、可独立运行的程序。执行一次，标准输出就是下一帧的源码；走完一圈，得到与最初逐字节相同的文件。 https://github.com/Mabbs/Quine-TV 演示效果： https://www.bilibili.com/video/BV1rj1fzvEYZ/",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "dd837f5a3b66d220",
+   "id": "f1d4ee8d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.88,
+   "cluster": {
+    "cid": 322,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.88,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "京东四大全球运控中心落地宿迁，包括智能体、机器人、无人车等",
+   "url": "https://www.ithome.com/1/049/134.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798529406,
+   "excerpt": "IT之家 12 月 29 日消息，京东集团今日宣布在江苏宿迁布局智能体、机器人、无人车、无人机四大全球运控中心，与当地已有的全球客服中心、全球培训中心共同组成六大全球运营中心。 据财联社报道，京东集团 CEO 许冉在发布会上宣布，京东将在宿迁设立其所称的全球首个智能体运控中心，同步启用机器人、无人机和无人车全球运控中心。 许冉表示，未来五年，京东将依托 JoyAI、具身智能和六大运营中心，完成超过 100 亿次真实世界任务，采集超过 1000 万小时的具身智能数据，布局 80 余个机器人产业基地，并计划 采购 300 万台机器人、100 万台无人车及 10 万架无人机 。 随着自动化设备大规模投入使用，京东也在推进一线员工的技能培训和岗位转型。据京东介绍，未来五年计划培养数十万名新职业从业者，带动创造百万个就业机会。 IT之家注意到，京东集团创始人、董事局主席刘强东此前已在内部启动“涅槃计划”，旨在降低人工智能和机器人技术普及对一线员工就业的冲击。 今年 6 月 21 日，刘强东在 2026 年 APEC 工商领导人中国论坛上透露，京东计划将包括快递员在内的 70 万名蓝领员工分批送往",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "08fc18061fd601cb",
+   "id": "8f66377b",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.76,
+   "cluster": {
+    "cid": 328,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.76,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "[Sponsor] Copilot Money",
+   "url": "https://www.copilot.money/download?utm_source=daringfireball&utm_medium=editorial&utm_campaign=daringfireball_122826&promo=DARING",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798496636,
+   "excerpt": "Copilot Money, the Apple Editors’ Choice finance app, brings your entire financial life into one place: spending, budgets, investments, and net worth. Its built-in AI agent, Money Assistant, handles the busywork, flags what you might’ve missed, and answers any question about your money. Ready to reset your finances for 2027? As soon as you connect your accounts, Money Assistant on iPhone will build your starting budget and surface insights from your real numbers. Sharing finances? Add up to two ",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "copilot.money",
+   "fp": "03ca6c05ed2bdbb3",
+   "id": "96b0ff2f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.73,
+   "cluster": {
+    "cid": 329,
+    "size": 1,
+    "hosts": [
+     "copilot.money"
+    ]
+   },
+   "score": 30.73,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "网上拌两句嘴个人信息就被公开：歌手陈楚生遭网络“开盒”，违法人员被行拘 10 日",
+   "url": "https://www.ithome.com/1/049/127.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798529169,
+   "excerpt": "IT之家 12 月 29 日消息，今日，央视新闻披露了歌手陈楚生遭网络“开盒”一案的处理情况。 2026 年 10 月，陈楚生的身份证号、手机号等个人信息被非法公开，并在多个网络平台传播。有人利用公开的手机号拨打骚扰电话，还有人怂恿他人使用其身份证号购买车票、机票，对其正常工作和生活造成困扰。 陈楚生委托代理人孙茂成介绍，2026 年 10 月 5 日 17 时左右，团队发现有人非法公开陈楚生的身份证号及其他个人信息。随后，陈楚生一方第一时间固定证据、发布律师声明，要求相关网络用户停止传播并删除侵权信息，同时向公安机关报案。 北京警方侦查发现，多个涉案网络账号指向同一人，涉案人员邓某存在违法发布他人个人信息的行为。公安机关依据《中华人民共和国治安管理处罚法》第五十六条，对邓某处以行政拘留十日的处罚。 IT之家注：据修订后的《中华人民共和国治安管理处罚法》，自 2026 年 1 月 1 日起，违反国家有关规定，向他人出售或者提供个人信息的，处十日以上十五日以下拘留；情节较轻的，处五日以下拘留。窃取或者以其他方法非法获取个人信息的，也依照上述规定处罚。 央视指出，除了针对个人的违法行为，网",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "8be7bb18db598099",
+   "id": "63e5622a",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.72,
+   "cluster": {
+    "cid": 330,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.72,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "VR glasses, new Xbox and 116-inch TVs - five gadgets to look out for in 2027",
+   "url": "https://www.bbc.co.uk/news/articles/cm8e00xw37lno?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798508699,
+   "excerpt": "Your guide to five gadgets set to launch next year, alongside some major expected announcements, and why they might be the next big thing.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "5678633eb26debda",
+   "id": "6af540f1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.8,
+   "cluster": {
+    "cid": 384,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 29.8,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "OpenSSH 10.7 Released, More Frequent Releases Expected Due To AI Security Reports",
+   "url": "https://www.phoronix.com/news/OpenSSH-10.7-Released",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798466508,
+   "excerpt": "OpenSSH 10.7 is out today as the newest version of the widely-used SSH client/server code. OpenSSH 10.7 follows a surge in recent AI security bug reports. This increase in security tickets is also leading to more OpenSSH releases expected at least in the near-term...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "af91b692186e2aa7",
+   "id": "f30c4937",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.78,
+   "cluster": {
+    "cid": 442,
+    "size": 2,
+    "hosts": [
+     "lwn.net",
+     "phoronix.com"
+    ]
+   },
+   "score": 29.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "马斯克：22 万块 GB300 训练完 3.6T 模型只要 20 天，旧 JAX 栈要半年",
+   "url": "https://www.oschina.net/news/504616",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798528722,
+   "excerpt": "马斯克近日在 X 上披露了 Grok 下一代大模型 Grok 4.8 的训练细节，这款拥有 3.6 万亿参数的循环架构模型用 22 万块英伟达 GB300 训练，预计约 20 天完成，训练规模约 130 万亿 token，采用两轮循环设置（k=2）。 马斯克称，如果沿用此前的软件栈，完成同类训练可能需要超过半年。 「用那套笨重的旧 JAX 栈，它不仅无法支...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "0be3a95383f3b24e",
+   "id": "d0a27088",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.66,
+   "cluster": {
+    "cid": 386,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.66,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Relay – Route each AI agent task to the right model",
+   "url": "https://trynavix.com/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798528539,
+   "excerpt": "Article URL: https://trynavix.com/ Comments URL: https://news.ycombinator.com/item?id=51100203 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "trynavix.com",
+   "fp": "5cd28e9e3250ac80",
+   "id": "78aedeba",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.63,
+   "cluster": {
+    "cid": 387,
+    "size": 1,
+    "hosts": [
+     "trynavix.com"
+    ]
+   },
+   "score": 29.63,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "谷歌分享基于 ADK 和 MCP 搭建供应链 AI 平台的工程经验",
+   "url": "https://www.oschina.net/news/504615/google-supply-chain-ai-platform-with-adk-and-mcp",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798527285,
+   "excerpt": "数据中心里最贵的零件不是服务器，而是冷水机组、发电机、变压器这类长周期机电设备，它们制造周期在 9 到 12 个月以上，一批设备漏单就可能让整个机房大厅延期。这些资产的采购、交付、排期分散在 ERP 采购单、供应商承诺门户、总协议、工程 BOM 和施工计划里，加起来上百个数据源、十几个业务系统。 Google 开发者博客...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "dc6d257aaf8d9674",
+   "id": "22aade19",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.42,
+   "cluster": {
+    "cid": 388,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 29.42,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: The Climb, a benchmark for autonomous AI research",
+   "url": "https://the-climb-bench.ai/#/blog",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798525700,
+   "excerpt": "Article URL: https://the-climb-bench.ai/#/blog Comments URL: https://news.ycombinator.com/item?id=51099847 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "the-climb-bench.ai",
+   "fp": "b491e9d3bdf86492",
+   "id": "0c4a4e58",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.15,
+   "cluster": {
+    "cid": 393,
+    "size": 1,
+    "hosts": [
+     "the-climb-bench.ai"
+    ]
+   },
+   "score": 29.15,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "Anthropic under fire for hoovering up metadata on Claude users",
+   "url": "https://www.theregister.com/security/2026/12/28/anthropic-under-fire-for-hoovering-up-metadata-on-claude-users/5318502",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798495389,
+   "excerpt": "The Claudefather is watching",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "60a470856f3a11fa",
+   "id": "725b5a3d",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.08,
+   "cluster": {
+    "cid": 396,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 29.08,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "图像分析削弱特朗普关于古巴无人机构成威胁的说法",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593094.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798529460,
+   "excerpt": "武器专家表示，特朗普公布的照片似乎显示的是中短程无人机系统，不太可能对美国本土构成直接安全威胁。多名独立分析人士和美国国防部前官员在审查特朗普政府迄今公布的图像后表示，美国周一凌晨对古巴发动军事打击所针对的无人机，不会对美国本土构成直接安全威胁。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "da414cc5c0aff42a",
+   "id": "321b7f3e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.8,
+   "cluster": {
+    "cid": 401,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.8,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "美联邦法官关闭马斯克与特斯拉4000万美元和解赔偿基金",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593092.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798529364,
+   "excerpt": "美国一名联邦法官下令关闭埃隆·马斯克（Elon Musk）与特斯拉（TSLA）就证券欺诈案达成和解后设立的投资者赔偿基金。这一裁定为始于2018年特斯拉私有化风波的相关监管善后程序画上句号。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "461b6b48ff76468a",
+   "id": "9e256905",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.78,
+   "cluster": {
+    "cid": 402,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.78,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Stack Overflow Blog",
+   "title": "What about Bob? The coding agent with governance baked in",
+   "url": "https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798522800,
+   "excerpt": "Ryan chats with Neel Sundaresan, GM of AI and Automation at IBM, about building enterprise-ready coding agents like Bob 2.0 with security and governance baked in from day one.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "stackoverflow.blog",
+   "fp": "096c124c7f707c3a",
+   "id": "7d43fa48",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.68,
+   "cluster": {
+    "cid": 405,
+    "size": 1,
+    "hosts": [
+     "stackoverflow.blog"
+    ]
+   },
+   "score": 28.68,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "当 AI 成为密码学「破壁人」，手机安全的底牌是什么？",
+   "url": "https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798516851,
+   "excerpt": "全球密码体系加速迁移，移动终端该如何应对？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "347b51d79c13b806",
+   "id": "58bf960e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.63,
+   "cluster": {
+    "cid": 407,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 28.63,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Trump's attempts to prop up coal aren't working",
+   "url": "https://arstechnica.com/science/2026/12/trumps-attempts-to-prop-up-coal-arent-working/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798491964,
+   "excerpt": "Coal is down over 6% from a year ago, with wind and solar still expanding.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "d3fa5d9eab978363",
+   "id": "3e9b78ca",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.53,
+   "cluster": {
+    "cid": 409,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 28.53,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "More People Keep Their New Year’s Resolutions Than You Might Think",
+   "url": "https://nautil.us/more-people-keep-their-new-years-resolutions-than-you-might-think-1287962/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798500600,
+   "excerpt": "But it’s still hard The post More People Keep Their New Year’s Resolutions Than You Might Think appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "7ab84dc24028002d",
+   "id": "fcd8fb04",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.46,
+   "cluster": {
+    "cid": 411,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 28.46,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "USB4STREAM Improvements For Linux 7.5, LLM Bots Dig Into The \"Gadget Driver Mess\"",
+   "url": "https://www.phoronix.com/news/Linux-7.5-USB",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798508878,
+   "excerpt": "Along with the unusual staging pull request for Linux 7.5 given its uncertainty moving forward, Greg Kroah-Hartman also today submitted all of the USB/Thunderbolt updates for this next version of the Linux kernel...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "9fdfe25f9ae28408",
+   "id": "a78111d7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.21,
+   "cluster": {
+    "cid": 417,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 28.21,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "“Shellvetica is a modern, portable, Unix-like operating...",
+   "url": "https://kottke.org/26/12/0050230-shellvetica",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798488420,
+   "excerpt": "“ Shellvetica is a modern, portable, Unix-like operating system that runs in a font using TrueType shaping.”",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "590e79f99c345560",
+   "id": "c79c8c9c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.97,
+   "cluster": {
+    "cid": 421,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 27.97,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "建议连夜卸载 Claude，这才叫 AI 安全",
+   "url": "https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798510056,
+   "excerpt": "谁允许你偷偷检查我电脑了？？ #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "6f7099222d5a964c",
+   "id": "a5a9d3e1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.57,
+   "cluster": {
+    "cid": 426,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 27.57,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Kottke",
+   "title": "Zangeki Tofu (斬撃豆腐) is a browser game where you play a...",
+   "url": "https://kottke.org/26/12/0050225-zangeki-tofu",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798483020,
+   "excerpt": "Zangeki Tofu (斬撃豆腐) is a browser game where you play a hunk of tofu trying to survive the slashing knives of a chef.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "kottke.org",
+   "fp": "90ff397cefcb0c90",
+   "id": "ab34c347",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 27.16,
+   "cluster": {
+    "cid": 427,
+    "size": 1,
+    "hosts": [
+     "kottke.org"
+    ]
+   },
+   "score": 27.16,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "The Truth About Cuba’s ‘Dangerous’ Drone Program",
+   "url": "https://www.wired.com/story/the-truth-about-cubas-dangerous-drone-program/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798488703,
+   "excerpt": "Experts say images shared by the Trump administration show UAVs with limited capabilities and ranges—including what appears to be a $200 hobbyist drone from China.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "feca07cd5a562a2b",
+   "id": "cb94a40b",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.68,
+   "cluster": {
+    "cid": 441,
+    "size": 1,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 26.68,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "The Apple Watch Series 12 is back to its best price ahead of the new year",
+   "url": "https://www.theverge.com/gadgets/1062901/apple-watch-series-12-crunchyroll-deal-sale",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798478166,
+   "excerpt": "If you didn’t get the Apple Watch you were hoping for this Christmas, you can still treat yourself to one for considerably less ahead of the new year. Right now, Amazon, Best Buy, and Target are once again selling the 42mm, GPS-enabled Apple Watch Series 12 for $299 ($100 off), which is its best price […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "23db7a3c0f90fa8b",
+   "id": "be80ff76",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.47,
+   "cluster": {
+    "cid": 451,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 26.47,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IEEE Spectrum AI",
+   "title": "Brain-Like Computing Is Coming to Consumers in 2027",
+   "url": "https://spectrum.ieee.org/neuromorphic-gadgets",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798470003,
+   "excerpt": "Neuromorphic computers —which draw inspiration from the brain’s wiring and its knack for doing a lot with just a little energy—have so far remained largely in the domain of research and niche applications. But the coming year could mark a shift, in which neuromorphic chips reach consumers in a new market. The most promising early applications are small, always-on devices that process data and run AI locally rather than in the cloud, says Dylan Muir , former vice president of global research oper",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "spectrum.ieee.org",
+   "fp": "994421c119c48531",
+   "id": "c3a7d395",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.38,
+   "cluster": {
+    "cid": 469,
+    "size": 1,
+    "hosts": [
+     "spectrum.ieee.org"
+    ]
+   },
+   "score": 25.38,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Everything We Know About the US Attack on Cuba",
+   "url": "https://www.wired.com/story/everything-we-know-about-the-us-attack-on-cuba/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798476795,
+   "excerpt": "Washington says it destroyed an arsenal of drones that threatened its territory; Cuba denies having weapons capable of attacking the United States and has severed diplomatic relations.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "8736b08c058d5ecd",
+   "id": "6900052f",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.09,
+   "cluster": {
+    "cid": 471,
+    "size": 1,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 25.09,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "AI’s gift to workers in 2027 could be more security holes to patch",
+   "url": "https://techcrunch.com/2026/12/28/ais-gift-to-workers-in-2027-could-be-more-security-holes-to-patch/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798497028,
+   "excerpt": "AI hasn't brought a job apocalypse yet, but it's squeezing junior programmers while creating construction work and, potentially, more demand for people to defend against cyber threats.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "40ae70ff29cb6134",
+   "id": "299ab4d0",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.01,
+   "cluster": {
+    "cid": 472,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 25.01,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "GitHub Blog",
+   "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+   "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798473600,
+   "excerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS: Building a simpler, more resilient stack appeared first on The GitHub Blog .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blog.github.com",
+   "fp": "ad06a9605bf5ba09",
+   "id": "95e0270f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 24.69,
+   "cluster": {
+    "cid": 476,
+    "size": 1,
+    "hosts": [
+     "blog.github.com"
+    ]
+   },
+   "score": 24.69,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "Can a word-guessing game keep AI under control?",
+   "url": "https://techcrunch.com/2026/12/28/openai-thinks-perplexity-could-help-put-a-speed-limit-on-ai-researchers-see-some-blind-spots/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798493220,
+   "excerpt": "Perplexity offers a way to accurately measure the capabilities of frontier AI models — but it's not as simple as it sounds.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "70636ea5b2dc60bf",
+   "id": "25bb7aaa",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.55,
+   "cluster": {
+    "cid": 480,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 24.55,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Meta Engineering",
+   "title": "Astryx: Building a Design System With the Community",
+   "url": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798477217,
+   "excerpt": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community [...] Read More... The post Astryx: Building a Design System With the Community appeared first on Engineering at Meta .",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "engineering.fb.com",
+   "fp": "6a2441ad4d2f6d70",
+   "id": "1725e19b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.95,
+   "cluster": {
+    "cid": 493,
+    "size": 1,
+    "hosts": [
+     "engineering.fb.com"
+    ]
+   },
+   "score": 23.95,
+   "tier": "summary"
+  }
+ ]
+}
