@@ -1,0 +1,1767 @@
+{
+ "generated_at": "2027-01-01T07:51:17+00:00",
+ "stats": {
+  "window_hours": 26,
+  "feeds_total": 55,
+  "feeds_ok": 52,
+  "feeds_fail": 4,
+  "feeds_skipped": 0,
+  "raw_items": 654,
+  "ask_items": 241,
+  "repo_items": 0,
+  "prompt_items": 0,
+  "after_dedup": 595,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "dropped_keyword": 0,
+  "candidates": 60,
+  "cross_source": 2,
+  "clusters": 3,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Happy New Year",
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "discuss": "https://news.ycombinator.com/item?id=51130763",
+   "points": 743,
+   "comments": 255,
+   "ts": 1798711884,
+   "excerpt": "from sympy import nextprime print(nextprime(2017))"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "discuss": "https://news.ycombinator.com/item?id=51139671",
+   "points": 503,
+   "comments": 367,
+   "ts": 1798756382,
+   "excerpt": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /"
+  },
+  {
+   "source": "hn_ask",
+   "title": "4chan has now banned real pornography site-wide",
+   "url": "https://news.ycombinator.com/item?id=51131916",
+   "discuss": "https://news.ycombinator.com/item?id=51131916",
+   "points": 469,
+   "comments": 745,
+   "ts": 1798720299,
+   "excerpt": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images,"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "discuss": "https://news.ycombinator.com/item?id=51139409",
+   "points": 303,
+   "comments": 179,
+   "ts": 1798754700,
+   "excerpt": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "discuss": "https://news.ycombinator.com/item?id=51140488",
+   "points": 124,
+   "comments": 126,
+   "ts": 1798761518,
+   "excerpt": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( http"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Today I have some hope about programming",
+   "url": "https://news.ycombinator.com/item?id=51142125",
+   "discuss": "https://news.ycombinator.com/item?id=51142125",
+   "points": 108,
+   "comments": 52,
+   "ts": 1798771508,
+   "excerpt": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written i"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "discuss": "https://news.ycombinator.com/item?id=51139671",
+   "points": 502,
+   "comments": 362,
+   "ts": 1798756382,
+   "excerpt": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "discuss": "https://news.ycombinator.com/item?id=51139409",
+   "points": 300,
+   "comments": 179,
+   "ts": 1798754700,
+   "excerpt": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi"
+  }
+ ],
+ "repo_status": [],
+ "prompt_status": [],
+ "prompts": [],
+ "items": [
+  {
+   "source": "hn",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "discuss": "https://news.ycombinator.com/item?id=51138528",
+   "points": 923,
+   "comments": 652,
+   "ts": 1798749819,
+   "excerpt": "Our new frontier model for coding and knowledge work.",
+   "host": "spacexsi.com",
+   "fp": "dfabf9cb0de39985",
+   "id": "5298cbdf",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 157.1,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "spacexsi.com"
+    ]
+   },
+   "score": 157.1,
+   "tier": "full",
+   "page_file": "pages/00.txt"
+  },
+  {
+   "source": "hn",
+   "title": "ChatGPT Desktop uploads local code with training and analytics off",
+   "url": "https://mooth.ai/blog/chatgpt-desktop-privacy-switch-bypass",
+   "discuss": "https://news.ycombinator.com/item?id=51133672",
+   "points": 1381,
+   "comments": 482,
+   "ts": 1798729285,
+   "excerpt": "https://github.com/openai/codex/issues/71902 https://x.com/thsottiaux/status/2138705110570336332",
+   "host": "mooth.ai",
+   "fp": "aef832f04f28f662",
+   "id": "db686679",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 142.11,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "mooth.ai"
+    ]
+   },
+   "score": 142.11,
+   "tier": "full",
+   "page_file": "pages/01.txt"
+  },
+  {
+   "source": "hn",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "discuss": "https://news.ycombinator.com/item?id=51136885",
+   "points": 795,
+   "comments": 192,
+   "ts": 1798742142,
+   "excerpt": "River-1-Base is a 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU and 97.7% 24h goodput.",
+   "host": "river.ai",
+   "fp": "ada0ad58c708da18",
+   "id": "dffbcd69",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 118.42,
+   "cluster": {
+    "cid": 3,
+    "size": 2,
+    "hosts": [
+     "river.ai",
+     "simonwillison.net"
+    ]
+   },
+   "score": 125.42,
+   "tier": "full",
+   "page_file": "pages/02.txt"
+  },
+  {
+   "source": "hn",
+   "title": "What do people do all day?",
+   "url": "https://bcantrill.dtrace.org/2026/12/31/what-do-people-do-all-day/",
+   "discuss": "https://news.ycombinator.com/item?id=51140369",
+   "points": 312,
+   "comments": 276,
+   "ts": 1798760718,
+   "excerpt": "As a kid, I loved Richard Scarry. His book What Do People Do All Day? was mesmerizing to me as a toddlerâââand then again when I read it to my own kids. With its cheerful, anthropomorphized animals, Scarryâs Busytown is captivating because everyone has an important economic role to play (without, apparently, fear of predation!). The book at once elevates the importance and meaning of work,",
+   "host": "bcantrill.dtrace.org",
+   "fp": "2d9ced5abd509a1d",
+   "id": "1120ae54",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 109.7,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "bcantrill.dtrace.org"
+    ]
+   },
+   "score": 109.7,
+   "tier": "full",
+   "page_file": "pages/03.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Most frontier labs are tracking you, and you cannot stop them",
+   "url": "https://awfulaitools.com/blog",
+   "discuss": "https://news.ycombinator.com/item?id=51135759",
+   "points": 453,
+   "comments": 232,
+   "ts": 1798737725,
+   "excerpt": "Austin Theriault / U.S. only / 31 December 2026 Most frontier labs are tracking you, and you cannot stop them TL;DR The AI labs are feudal landlords looking to keep you dispossessed. Even after we opted out of analytics, Codex CLI and Claude Code still included stable IDs in prompts. Google's Antigr",
+   "host": "awfulaitools.com",
+   "fp": "1b1c84e98bfe8d9e",
+   "id": "897d3686",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 97.66,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "awfulaitools.com"
+    ]
+   },
+   "score": 97.66,
+   "tier": "full",
+   "page_file": "pages/04.txt"
+  },
+  {
+   "source": "hn",
+   "title": "US enacts first law banning prediction market contracts tied to war, terrorism",
+   "url": "https://finance.yahoo.com/markets/article/us-enacts-first-law-regulating-prediction-market-bets-banning-contracts-tied-to-war-terrorism-203922227.html",
+   "discuss": "https://news.ycombinator.com/item?id=51133483",
+   "points": 423,
+   "comments": 285,
+   "ts": 1798728493,
+   "excerpt": "Prediction markets will now be banned from offering contracts related to war or assassinations after the DEATH BETS Act was signed into law this week.",
+   "host": "finance.yahoo.com",
+   "fp": "53ec848f20781360",
+   "id": "0c278101",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 91.33,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "finance.yahoo.com"
+    ]
+   },
+   "score": 91.33,
+   "tier": "full",
+   "page_file": "pages/05.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate",
+   "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+   "discuss": "https://news.ycombinator.com/item?id=51130327",
+   "points": 508,
+   "comments": 521,
+   "ts": 1798708593,
+   "excerpt": "Sri Lankan ‘academy’ trains hundreds to flood Britain with AI hate Dec 30, 2026 Geeth Sooriyapura, in a photograph shared on his social media accounts. Hundreds of people are paying a Sri Lankan influencer to learn how to profit from racist AI-generated videos aimed at British Facebook users, an inv",
+   "host": "tamilguardian.com",
+   "fp": "3daea2b6ffb529bc",
+   "id": "f32c193e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 89.71,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "tamilguardian.com"
+    ]
+   },
+   "score": 89.71,
+   "tier": "full",
+   "page_file": "pages/06.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Every new Democrat in the House has campaign money from people at Anthropic",
+   "url": "https://github.com/kevinnbass/anthropic-political-money-and-network/tree/main/figures/every_new_house_democrat_and_anthropic",
+   "discuss": "https://news.ycombinator.com/item?id=51137223",
+   "points": 317,
+   "comments": 176,
+   "ts": 1798743634,
+   "excerpt": "Anthropic's political money and its network in Congress and the states, from public records. Data, code, checks and audit record. - anthropic-political-money-and-network/figures/every_new_house_democrat_and_anthropic at main · kevinnbass/anthropic-political-money-and-network",
+   "host": "github.com",
+   "fp": "d9dbabcd38307a52",
+   "id": "f2d6a67b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 88.86,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 88.86,
+   "tier": "full",
+   "page_file": "pages/07.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Claude Sift Beacon Evidence",
+   "url": "https://github.com/DavidBellamy/claude-sift-beacon-evidence",
+   "discuss": "https://news.ycombinator.com/item?id=51130170",
+   "points": 1352,
+   "comments": 2,
+   "ts": 1798707046,
+   "excerpt": "Contribute to DavidBellamy/claude-sift-beacon-evidence development by creating an account on GitHub.",
+   "host": "github.com",
+   "fp": "c66b8889dff0eceb",
+   "id": "eea0ff41",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 88.47,
+   "cluster": {
+    "cid": 9,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 88.47,
+   "tier": "full",
+   "page_file": "pages/08.txt"
+  },
+  {
+   "source": "hn",
+   "title": "The Last Shelf – A Project to Decentralize Anna's Archive",
+   "url": "https://thelastshelf.org/",
+   "discuss": "https://news.ycombinator.com/item?id=51137492",
+   "points": 332,
+   "comments": 67,
+   "ts": 1798744742,
+   "excerpt": "Find a book, download just that book, and help keep it alive. Free, open source, independent.",
+   "host": "thelastshelf.org",
+   "fp": "434af14cb82f3bd2",
+   "id": "659f4550",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 81.02,
+   "cluster": {
+    "cid": 10,
+    "size": 1,
+    "hosts": [
+     "thelastshelf.org"
+    ]
+   },
+   "score": 81.02,
+   "tier": "full",
+   "page_file": "pages/09.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "discuss": "https://news.ycombinator.com/item?id=51140320",
+   "points": 113,
+   "comments": 33,
+   "ts": 1798760431,
+   "excerpt": "It’s the last day of 2026 and two separate labs are rushing out one last model. SpaceX Super Intelligence (they embraced the “SI” embarrassment by renaming from SpaceXSI earlier this …",
+   "host": "simonwillison.net",
+   "fp": "ad27180f271fd14b",
+   "id": "a1d4f06e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 61.02,
+   "cluster": {
+    "cid": 3,
+    "size": 2,
+    "hosts": [
+     "river.ai",
+     "simonwillison.net"
+    ]
+   },
+   "score": 68.02,
+   "tier": "full",
+   "page_file": "pages/10.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "gateglass.com — OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward",
+   "url": "https://gateglass.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50925586",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798789845,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "jqmccleary",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, an",
+   "text": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, and GateGlass dropped the things it had to ask me to 9requests in seconds, asked me about those 9 and I got to continue peacefully. I'm so fucking proud of our baby. The hard part right now is the auto blocking. Of course it can break sites, but we're getting better and it's optional. It rarely bricks any of the sites I visit with it. It is closed source and there isn't a trial, but trust me, it's worth it. Of course it won't catch everything, and when it makes requests you're gonna have to pause to accept and deny, but you can consent to choosing if it remembers the rules for that site. So if you have 10 fave sites you can breeze through em without much difference, maybe slightly slower load times, but nothing that'd make you consider evil thoughts.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "gateglass.com",
+   "fp": "ca16f7b4993c7bfc",
+   "id": "b8bf8b6c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/11.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "testflight.apple.com — I've been building Warm Wanderings to answer a question I keep coming back to: where and how do",
+   "url": "https://testflight.apple.com/join/F4Tc5V8S",
+   "discuss": "https://news.ycombinator.com/item?id=50913213",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798789845,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "gtbcb",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a sta",
+   "text": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a stamps / passport feature to see how much of the world you've conquered. I also had to incorporate an AI “Ask your map” feature so you can ask wacky questions about your activity. “Which place did I ghost?” is one: find somewhere I used to visit every week and haven’t been back to in months. Or \"Where do I move like a sloth in one direction and a getaway driver in the other?\" so as to compare the speeds on routes I take both ways. I’ve used a similar app for about 15 years, so I built a way to import historical data from other apps. I love seeing the map fill in as I go places, but the other app never had heatmaps. I asked the developer if they’d add them, and they said it was too hard. So I built it myself. I’m a map and data nerd, so this is very much a thing I wanted for myself. A detailed location history is sensitive, and I get why some people wouldn’t want to keep one. The app stores your history on your phone, with optional iCloud backups. If you use Ask, it can send information off-device to answer your question. I'd love any feedback or feature requests, as well as thoughts on pricing. Would you use a free version and pay for something like Ask? I was thinking freemium for basic functionality, freemium for some additional features, and a small subscription for the AI \"Ask your map\" functionality that also provides weekly and monthly recaps. It’s on iPhone via TestFlight, with Android in the works: https://testflight.apple.com/join/F4Tc5V8S",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "testflight.apple.com",
+   "fp": "a24c866f0de7de84",
+   "id": "d4fb2c42",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/12.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "skyviz.io — I'm a paragliding pilot and I work on, a 3D gps recorder and track visualizer (similar to strava",
+   "url": "https://skyviz.io",
+   "discuss": "https://news.ycombinator.com/item?id=50898777",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798789845,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "pedrig",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I ",
+   "text": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I was quite proud, even some world champs were posting SkyViz videos, and that gave me some hopes that I could maybe make money with it! But then reality hit, and I noticed that even though I was lucky with some viral videos, a product doesn't sell itself, and marketing is really not my expertise and also not something I enjoy. On top of that, I'm getting more and more frustrated, because now LLMs _are_ good enough to implement pretty much anything, and every week there's a new AI copy-cat of my tool. Anyone experiencing something similar? How do you deal with copy-cats? Also any tips on how to monetize/market a micro-niche tool like this would be greatly appreciated... (:",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "skyviz.io",
+   "fp": "2a2da15e5adab92c",
+   "id": "3987be77",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/13.txt"
+  },
+  {
+   "source": "rss",
+   "feed": "Simon Willison",
+   "title": "Quoting Ben Collins",
+   "url": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798767552,
+   "excerpt": "The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many responded. It always made their day. A lot of people assume people making stuff are constantly getting drowned in compliments. It's actually a pretty negative world out there recently! You could really convince somebody to keep going. C",
+   "weight": 1.6,
+   "lang": "en",
+   "host": "simonwillison.net",
+   "fp": "9056ad6856fbdcc5",
+   "id": "60ed1295",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 37.82,
+   "cluster": {
+    "cid": 238,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 37.82,
+   "tier": "full",
+   "page_file": "pages/14.txt"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 274,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 275,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Supporting UTF-16/32 in ClickHouse",
+   "url": "https://hp77-creator.github.io/blogs/clickhouse-utf-bom-support",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798786655,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "hp77-creator.github.io",
+   "fp": "34d95eeeacd79ca4",
+   "id": "704825fc",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.33,
+   "cluster": {
+    "cid": 319,
+    "size": 1,
+    "hosts": [
+     "hp77-creator.github.io"
+    ]
+   },
+   "score": 33.33,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "50% Off DoorDash Promo Code | January 2027",
+   "url": "https://www.wired.com/story/doordash-promo-code/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798783200,
+   "excerpt": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "39d3e0161c5d523b",
+   "id": "759e38e9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.64,
+   "cluster": {
+    "cid": 331,
+    "size": 2,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 32.64,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Top Home Depot Promo Codes: 30% Off in January 2027",
+   "url": "https://www.wired.com/story/home-depot-promo-code/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798783200,
+   "excerpt": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this January.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "5d7e64eb8f69e728",
+   "id": "cd1a2f13",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.64,
+   "cluster": {
+    "cid": 332,
+    "size": 6,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 32.64,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "深入解析 Honeycomb 从 Lambda 函数向托管实例的转型",
+   "url": "https://www.infoq.cn/article/kEKqctkW7Yy80g924VkL?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798804800,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "afce45525eb30cb1",
+   "id": "1e3d685a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 351,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "Strands Evals 的治理框架优化在提高智能体成功率的同时减少了 token 使用量",
+   "url": "https://www.infoq.cn/article/XUJczZGryHpMICzoBc2d?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798801200,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "0d91c77cff2110b4",
+   "id": "6d388814",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 352,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[Android] idroid 跑 macos，当 mac mini 平替用怎么样？",
+   "url": "https://www.v2ex.com/t/1269266#reply1",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798788296,
+   "excerpt": "有没有人试过 idroid 跑 macos 的体验呢？mac 开放程度很高，是不是正常的 vscode, chrome, xcode 之类的都能跑呢？ 要是体验能过得去，可以用一加 13 这种 24G+1T+原生 dp 屏幕来做个黑苹果，这个配置对应的 mac mini 得卖 1 万 2。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "5d542bfa4bd1be7d",
+   "id": "b749f21e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.72,
+   "cluster": {
+    "cid": 371,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.72,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[分享创造] 做了个能直接放 NAS 视频的安卓播放器：暮映 Duskreel，免费无广告",
+   "url": "https://www.v2ex.com/t/1269265#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798788284,
+   "excerpt": "我是开发者。不想为了看几部片子专门架一套媒体服务器，就做了这个播放器：填上 SMB 或 WebDAV 地址，打开文件夹直接放；同一 Wi-Fi 下的 DLNA 服务器会自动发现。 按文件夹连续播放，记住进度，同目录字幕自动匹配（SMB / WebDAV） 手机不支持 AC-3 / DTS 时用软件解码 播放列表可以把手机和 NAS 上的视频放在一起 免费，无广告，无内购，不用注册。不开源，会收集匿名使用统计（隐私政策里有说明）；没有海报墙，不转码，没有电视版。 目前只用电脑搭的服务器测过，没有在群晖、威联通等真机上测。想请有 NAS 的朋友试试，尤其是大 MKV 拖进度快不快、哪一步连不上。 Google Play 下载",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "2eed4b770b984706",
+   "id": "fc26b4fe",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.72,
+   "cluster": {
+    "cid": 372,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.72,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "AI 基建需求暴涨，韩国 12 月半导体出口首破 700 亿美元同比增 258.5%",
+   "url": "https://www.ithome.com/1/050/773.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798787767,
+   "excerpt": "IT之家 1 月 1 日消息，韩国产业通商部 1 月 1 日发布《2026 年 12 月及年度进出口动向》，2026 年 12 月半导体出口额达 744.5 亿美元 （IT之家注：现汇率约合 4,970.51 亿元人民币） ，同比增长 258.5%， 单一品目单月首次突破 700 亿美元 （现汇率约合 4,673.41 亿元人民币） ，并刷新月度历史最高纪录。 官方介绍称，12 月半导体出口增长主要受 AI 基础设施投资扩大 带来的需求持续，以及年末出货量集中等因素影响。 按官方统计，韩国半导体月度出口额历史前三为 745 亿美元 （现汇率约合 4,973.84 亿元人民币） （2026 年 12 月）、630 亿美元 （现汇率约合 4,206.07 亿元人民币） （2026 年 11 月）、603 亿美元 （现汇率约合 4,025.81 亿元人民币） （2026 年 9 月）；按当月出口总额计算，半导体占比约 53%。 IT之家注意到， 同期内存固定价格并未同步上行 。官方公布的内存固定价显示，DDR5 16Gb 由 2026 年 11 月的 51.0 美元 （现汇率约合 340.5",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "043b2d1e910bf598",
+   "id": "b8d5982d",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.62,
+   "cluster": {
+    "cid": 376,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.62,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "“年入 500 万以内都是穷人”：7 万块“金字塔尖”直播课未达预期，学员跨省讨钱",
+   "url": "https://www.ithome.com/1/050/772.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798787747,
+   "excerpt": "IT之家 1 月 1 日消息，@1818黄金眼 昨日（2026 年 12 月 31 日）发布记者采访视频，有两位女士近日从外地赶到杭州，想找一位售卖网络课程的“蕙女士”。 两人称，自己花几万元成为课程的“终身学员”，却没有得到预期的“大结果”。 据两人介绍，对方宣称课程可以帮助学员成为“金字塔尖”的女人，因此她们付费报名，课程费用约为 7 万元。IT之家附上相关视频如下： 实际学习后，她们觉得课程效果与宣传存在落差，于是专程赶赴杭州寻找课程售卖者，希望讨个说法。 视频中还出现了一段“蕙女士”的直播录屏。她在直播中称， 年入 500 万以内都是穷人。 这一说法连同“女子称花 7 万上金字塔尖课程没结果”等话题，在微博上引发讨论。 不少网友对课程承诺提出质疑。有人认为，真正处于所谓“塔尖”的人，未必会靠售卖课程获利。也有网友提醒，要警惕网络上“包装自己”、“立人设”式的营销话术。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "f18408b07f687d02",
+   "id": "6d525029",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.62,
+   "cluster": {
+    "cid": 377,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.62,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Pipolia – Your own little city that grows every day",
+   "url": "https://pipolia.com",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798787973,
+   "excerpt": "I thought it'd be fun to build something that creates a little virtual city into something you could actually see grow. So I built Pipolia. Everyone starts with a small city that grows over time (with an optional chrome extension to boost growth with ai usage). Browser based, you can share yours, visit friends’ cities, walk around, drive or take the train. I like it in 'Explore Mode' during my heads-down sessions at work. Completely free. Try it out and open to any feedback. Demo city: https://p",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "pipolia.com",
+   "fp": "09b2b97ccfca2069",
+   "id": "a20e9bd0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.68,
+   "cluster": {
+    "cid": 411,
+    "size": 1,
+    "hosts": [
+     "pipolia.com"
+    ]
+   },
+   "score": 29.68,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Impossible Structure",
+   "url": "https://tvalentius.com/impossible-structure/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798787334,
+   "excerpt": "A browser version of Jun Fujiki's OLE Coordinate System (2006) Comments URL: https://news.ycombinator.com/item?id=51143817 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "tvalentius.com",
+   "fp": "9a0b7522d92d73e5",
+   "id": "f6fc0875",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.57,
+   "cluster": {
+    "cid": 415,
+    "size": 1,
+    "hosts": [
+     "tvalentius.com"
+    ]
+   },
+   "score": 29.57,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "★ The Ten Badge Commandments",
+   "url": "https://daringfireball.net/2026/12/the_ten_badge_commandments",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798748747,
+   "excerpt": "I have no idea what the badge indicated. I have no idea what it counted. There was no such badge on any of my other devices. I found no way to make it go away. I tried to find a way to make it go away every day. It made me angry every single fucking morning.",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "daringfireball.net",
+   "fp": "66d6530558d9a83f",
+   "id": "a1124d3b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.5,
+   "cluster": {
+    "cid": 417,
+    "size": 1,
+    "hosts": [
+     "daringfireball.net"
+    ]
+   },
+   "score": 29.5,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Best",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798756382,
+   "excerpt": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md / CLAUDE.md) is being written that causes other agents to enforce this. I didn't ask for these updates to steering or code but it aggressively makes them. I use Kiro and I have it set to opus-5.5 NOT o",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "0b8422559840edfa",
+   "id": "ce96ce70",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.39,
+   "cluster": {
+    "cid": 423,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 29.39,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798754700,
+   "excerpt": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, without telling me about it or telling me very little. And that's without getting into the recent privacy breaches. Astra is currently ... OK , but not as good as Opus 5.5, I guess. Neon seems to be the",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "26048b806bc4e15b",
+   "id": "a994ac0c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.11,
+   "cluster": {
+    "cid": 432,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 29.11,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "Cookies refreshed: RFC 10025",
+   "url": "https://daniel.haxx.se/blog/2027/01/01/cookies-refreshed-rfc-10025/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798763676,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "daniel.haxx.se",
+   "fp": "a3c4ced120d11907",
+   "id": "443998d7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.1,
+   "cluster": {
+    "cid": 433,
+    "size": 1,
+    "hosts": [
+     "daniel.haxx.se"
+    ]
+   },
+   "score": 29.1,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "一边“道歉”一边晒新品 OpenAI负责人疑似调侃Anthropic",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593672.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798789761,
+   "excerpt": "1月1日，据美国媒体Business Insider报道，OpenAI编程业务负责人蒂博·索蒂奥（Thibault Sottiaux）近日在社交平台X上发布了一则“道歉”帖文， 一边回顾ChatGPT和Codex近期推出的功能，一边谈及使用额度重置 。该媒体认为，这则帖文似乎在模仿竞争对手Anthropic员工此前就Claude设备检测争议作出的道歉。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "61a58f80563a2242",
+   "id": "3cdebfc1",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.99,
+   "cluster": {
+    "cid": 434,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.99,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "刚遭隐私起诉反成“安全王牌” 华尔街买单Anthropic真魔幻",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593670.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798789599,
+   "excerpt": "据路透社报道，美国资产管理公司Aptus Capital Advisors投资组合经理兼股票业务负责人戴维·瓦格纳（David Wagner）表示，网络安全正成为投资者关注的重要方向，Claude母公司Anthropic可能成为这一趋势的主要受益者之一。与此同时，该公司正因Claude桌面应用的设备检测功能面临隐私诉讼。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "0a654e06485e0394",
+   "id": "749bc268",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.96,
+   "cluster": {
+    "cid": 436,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.96,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Stack Overflow Blog",
+   "title": "Engineering coffee orders over GraphQL",
+   "url": "https://stackoverflow.blog/2027/01/01/engineering-coffee-orders-over-graphql/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798782000,
+   "excerpt": "Ryan chats with Sharon Gorla, Lead Engineer for the next-gen point of sale product at Starbucks, about using GraphQL and MCP as reusable orchestration layers to tame global multi-channel complexity.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "stackoverflow.blog",
+   "fp": "a2b12197f38707e5",
+   "id": "8f6cbed7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 28.69,
+   "cluster": {
+    "cid": 462,
+    "size": 1,
+    "hosts": [
+     "stackoverflow.blog"
+    ]
+   },
+   "score": 28.69,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Linux 7.5 Finally Enables HDR Support For Pre-Icelake Intel Laptops",
+   "url": "https://www.phoronix.com/news/Linux-7.5-Older-Laptops-HDR",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798764482,
+   "excerpt": "While Intel has been supporting High Dynamic Range (HDR) with their newer generations of iGPUs/dGPUs, a limitation not widely published was that it hasn't worked for older Intel laptops with pre-Icelake hardware. But should you have one of those early eDP laptop panels with HDR capabilities prior to Icelake, Linux 7.5 should hopefully now provide HDR support...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "2071a317eb673931",
+   "id": "f0a82aed",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.67,
+   "cluster": {
+    "cid": 471,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 27.67,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "What made California storms bad enough to postpone the Rose Parade",
+   "url": "https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798745094,
+   "excerpt": "California is reeling from unrelenting rain with a series of storms battering the state through New Years' Day. With the National Weather Service (NWS) forecasting \"extreme rainfall amounts potentially bring[ing] life-threathening flash flooding for coastal southern California,\" officials have postponed the annual Rose Parade, which has taken place nearly every January 1st in Pasadena since […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "45f97bd3fde4630b",
+   "id": "6192c17e",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.6,
+   "cluster": {
+    "cid": 472,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 27.6,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "早报｜手机国补退出部分机型降千元/曝苹果接受三星内存涨价30%/国际航协新规限带两个充电宝",
+   "url": "https://www.ifanr.com/1706118?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798763720,
+   "excerpt": "· 飞书 CEO 谢欣将转岗，继续兼任飞书首席顾问 · 腾讯新年全员信：每一个成熟业务都应该成为新的创业阵地 · 英伟达公布 CES 2027 日程，将与 SpaceX 探讨在轨计算 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "fb7180d32854049f",
+   "id": "c62fbc21",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.77,
+   "cluster": {
+    "cid": 478,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 26.77,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "爱范儿",
+   "title": "刚刚，马斯克开年放大招！Grok 5 和第三代擎天柱实测亮相，继续力大飞砖",
+   "url": "https://www.ifanr.com/1706080?utm_source=rss&utm_medium=rss&utm_campaign",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798761041,
+   "excerpt": "依旧力大飞砖 #欢迎关注爱范儿官方微信公众号：爱范儿（微信号：ifanr），更多精彩内容第一时间为您奉上。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ifanr.com",
+   "fp": "3c64538241460985",
+   "id": "14549ca3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.4,
+   "cluster": {
+    "cid": 482,
+    "size": 1,
+    "hosts": [
+     "ifanr.com"
+    ]
+   },
+   "score": 26.4,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Security updates for Thursday",
+   "url": "https://lwn.net/Articles/1117143/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798725838,
+   "excerpt": "Security updates have been issued by Debian (activemq, ark, collectd, imagemagick, kernel, and wpa), Fedora (fltk, lemonldap-ng, libgit2, libmodsecurity, limnoria, mariadb-connector-c, micropython, mod_security, nginx-mod-modsecurity, perl-Email-MIME-ContentType, perl-Email-Simple, podman-tui, and vyper), Gentoo (Portage), Mageia (inih, jxrlib, kernel, and openvpn), Slackware (libvncserver and rsync), SUSE (amazon-ecs-init, axis, diffutils, gimp, grub2, gtk-vnc, haproxy, krb5, kubernetes1.23, ku",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "02f851b3ba29ceb2",
+   "id": "5aa2fa19",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.04,
+   "cluster": {
+    "cid": 484,
+    "size": 1,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 26.04,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "Kieran Healy: ‘Cars and Income in New York City’",
+   "url": "https://kieranhealy.org/blog/archives/2026/12/31/cars-and-income-in-new-york-city/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798725774,
+   "excerpt": "Come for the elucidating data visualization, stay for lines like this: You can immediately see that New York City as a whole is quite different from much of the rest of the country. Almost a third of very well-off people don’t have a car. Staten Island is much more comparable to the rest of the U.S. in this respect, which is of course why it should be part of New Jersey. ★",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "kieranhealy.org",
+   "fp": "30871fbf55ae7102",
+   "id": "20a73669",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.03,
+   "cluster": {
+    "cid": 485,
+    "size": 1,
+    "hosts": [
+     "kieranhealy.org"
+    ]
+   },
+   "score": 26.03,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "The government squeezes in one more startup stake before 2027",
+   "url": "https://techcrunch.com/2026/12/31/the-government-squeezes-in-one-more-startup-stake-before-2027/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798763233,
+   "excerpt": "The FAA is already paying this AI startup to help untangle air traffic, and now it has a shot at owning up to 10% of it, too.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "f8bed9622abc9158",
+   "id": "d9273e7d",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 25.93,
+   "cluster": {
+    "cid": 487,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 25.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IEEE Spectrum AI",
+   "title": "Here’s to a Year of Innovating Interestingly",
+   "url": "https://spectrum.ieee.org/weird-times-in-tech",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798725603,
+   "excerpt": "I’ve been seeing a lot of live comedy lately. By “a lot,” I mean three shows in the last two months, which is more than the sum total in my life up to now. Why comedy? Because these are weird, often troubling times, and I’m choosing to laugh instead of cry, or collapse, or binge-watch whatever. At last night’s show, generational rifts were a rich source of humor. Alpha, Z, millennials, X. As a late baby boomer, I’m pretty sure I was the oldest person in the room. I laughed at the jokes, because ",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "spectrum.ieee.org",
+   "fp": "0f403df4afb4324a",
+   "id": "5b4def58",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.93,
+   "cluster": {
+    "cid": 493,
+    "size": 1,
+    "hosts": [
+     "spectrum.ieee.org"
+    ]
+   },
+   "score": 24.93,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Amazon's “indigenous breads,” thought to be a fungus, were actually bread",
+   "url": "https://arstechnica.com/science/2026/12/amazons-indigenous-breads-thought-to-be-a-fungus-were-actually-bread/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798722055,
+   "excerpt": "Misidentified as fungus, humans apparently prepared them and stored them in the soil.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "aad5c76f4357a93f",
+   "id": "37f4d622",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.5,
+   "cluster": {
+    "cid": 497,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 24.5,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "2026: a year in art on The Verge",
+   "url": "https://www.theverge.com/tech/1063368/art-2026-best",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798722000,
+   "excerpt": "2026 has been the year of the great data center backlash, the 50th anniversary of Apple, pervert glasses, Mayor Mamdani, and seemingly new AI shake-ups and nonsense every day. We collaborated across The Verge to create a 3D-printed Gadsden snake for a story about 3D-printed guns, and we ate and enjoyed a delicious Trump phone […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "60ea5bf85e68b6fe",
+   "id": "506c81d4",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.49,
+   "cluster": {
+    "cid": 499,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 24.49,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "4chan 全站限制色情内容",
+   "url": "https://www.solidot.org/story?sid=86312",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798729856,
+   "excerpt": "美国匿名图像讨论版 4chan 修改了其 Global Rule 5 规则，全站限制色情内容。新规则禁止用户在任何板块发布以下图片或视频：其中包含可识别身份的真人，且该人物处于裸体状态或正在进行性行为，且内容具有露骨的色情性质。这项规则同样适用于通过计算机生成的、能识别出具体人物身份的内容（如 Deepfake）。很多人认为这代表着一个时代的结束。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "a21d32bba9a380a5",
+   "id": "25201006",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.35,
+   "cluster": {
+    "cid": 501,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 24.35,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "职业经理人担任 CEO 的企业更可能降低薪水",
+   "url": "https://www.solidot.org/story?sid=86311",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798729371,
+   "excerpt": "马里兰大学研究人员分析美国和丹麦的数据后发现，相比非商科背景，有商科学位的 CEO 更可能降低工资水平和劳动收入份额。在美国，在聘请商科背景管理者五年内，工资水平下降 6%，劳动收入份额下降 5 个百分点；在丹麦，两项指标分别下降了 3% 和 3 个百分点。聘请商科背景管理者的企业，其发展趋势并无特殊之处，且在任命后并未实现更高的产出、投资或就业增长。研究人员证实上述影响具有因果关系，商科背景管理者上任后，企业改变了租金分享（rent-sharing）实践，原因是商科背景管理者将股东价值置于优先地位。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "0ceb960457c18d2c",
+   "id": "f5bbaec7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.29,
+   "cluster": {
+    "cid": 504,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 24.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "The best cars Ars Technica drove in 2026",
+   "url": "https://arstechnica.com/cars/2026/12/the-best-cars-ars-technica-drove-in-2026/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798718403,
+   "excerpt": "Here are the vehicles that pushed our buttons this year—in a good way.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "ed62f492eb0803ab",
+   "id": "088ddffe",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.06,
+   "cluster": {
+    "cid": 507,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 24.06,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "AI is coming up with math that even experts find strange",
+   "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798745278,
+   "excerpt": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "757a29f062eeb98e",
+   "id": "6399d2c2",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 23.72,
+   "cluster": {
+    "cid": 512,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 23.72,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Male Birds With Cheating Mates Spy on Their Neighbors More",
+   "url": "https://nautil.us/male-birds-with-cheating-mates-spy-on-their-neighbors-more-1288085/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798722000,
+   "excerpt": "Birds like to scope out the neighborhood too The post Male Birds With Cheating Mates Spy on Their Neighbors More appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "2efec0cdc5b79ede",
+   "id": "097fdc1c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.45,
+   "cluster": {
+    "cid": 515,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 23.45,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "新玩意 258｜少数派的编辑们最近买了啥？",
+   "url": "https://sspai.com/post/122084",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798712985,
+   "excerpt": "编注：很多读者都会好奇少数派的编辑们到底平时都「买了啥」。我们希望通过「编辑部的新玩意」介绍编辑部成员们最近在用的新奇产品，让他们自己来谈谈这些新玩意的使用体验究竟如何。内容声明：《新玩意》栏目如含有 ... 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "11399738770f4532",
+   "id": "6e9c1f5c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.45,
+   "cluster": {
+    "cid": 516,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 23.45,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Intel Arc B580 Battlemage Performance Up 55% On Linux Over Last Year",
+   "url": "https://www.phoronix.com/review/intel-arc-battlemage-linux-2026",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798730613,
+   "excerpt": "Motivated by the recent, impressive performance gains for Intel's Jay compiler by default in Mesa 26.3, I ran some comparison benchmarks to see how far Intel Arc B-Series Battlemage performance has evolved on Linux over the past year. In this year-end article is showing how the Intel Arc B580 Linux gaming and graphics performance has evolved since late 2025 with Ubuntu 25.10.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "392655bf86e7c72f",
+   "id": "2f0d404c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.31,
+   "cluster": {
+    "cid": 519,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 23.31,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "MIT Tech Review",
+   "title": "How Copenhagen charts a path forward for clean shipping",
+   "url": "https://www.technologyreview.com/2026/12/31/1151823/dispatch-copenhagen-charts-path-clean-shipping/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798711200,
+   "excerpt": "Denmark ranks among the top five countries in the Climate Change Performance Index, which tracks nations’ efforts to mitigate warming. But international transport—including shipping—is one of the Scandinavian nation’s largest industries, and it’s a notoriously dirty sector, accounting for 57% of the country’s emissions. Waves spray up the sides of the banana-yellow electric ferry as…",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "technologyreview.com",
+   "fp": "af9019f43deb4592",
+   "id": "729edae9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 23.26,
+   "cluster": {
+    "cid": 520,
+    "size": 1,
+    "hosts": [
+     "technologyreview.com"
+    ]
+   },
+   "score": 23.26,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "告别 2026，用这些数据回顾这一年",
+   "url": "https://sspai.com/post/121840",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798703926,
+   "excerpt": "一起来看看你在这些数字载体上留下的痕迹吧。 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "3ad1a125b3d95928",
+   "id": "4ece731a",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.5,
+   "cluster": {
+    "cid": 535,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 22.5,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Stack Overflow Blog",
+   "title": "Why demand for code is infinite: How AI creates more developer jobs",
+   "url": "https://stackoverflow.blog/2026/12/31/why-demand-for-code-is-infinite-how-ai-creates-more-developer-jobs/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798729200,
+   "excerpt": "Not only is there a future for software development, but we’re on the cusp of enormous demand for code developed by humans.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "stackoverflow.blog",
+   "fp": "5b07d22e62ac5952",
+   "id": "ed11cbd3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.04,
+   "cluster": {
+    "cid": 545,
+    "size": 1,
+    "hosts": [
+     "stackoverflow.blog"
+    ]
+   },
+   "score": 22.04,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "BBC Tech",
+   "title": "Trump signs legislation to ban Chinese cars from US market",
+   "url": "https://www.bbc.co.uk/news/articles/cr622xg3x9z9o?at_medium=RSS&at_campaign=rss",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798701623,
+   "excerpt": "The measure, one of the biggest motor industry actions by Washington in decades, follows concerns about national security and jobs.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bbc.co.uk",
+   "fp": "eb53fbd90f4c5afb",
+   "id": "24ba0c8e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 21.41,
+   "cluster": {
+    "cid": 553,
+    "size": 1,
+    "hosts": [
+     "bbc.co.uk"
+    ]
+   },
+   "score": 21.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "这年头具身大模型的就业面，属实有点广了啊…",
+   "url": "https://www.qbitai.com/2026/12/520408.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798704963,
+   "excerpt": "模型能力用于新的行业作业任务",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "8db6bed86b823fc5",
+   "id": "f79763c5",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 20.83,
+   "cluster": {
+    "cid": 560,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 20.83,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "亚历山大王因“反人类”热搜了：痛批人类太弱智，AI创业都会被巨头创飞",
+   "url": "https://www.qbitai.com/2026/12/520409.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798704497,
+   "excerpt": "「我们真是一群弱智。」",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "0f28eaab8a57d635",
+   "id": "5bbfb68d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 20.79,
+   "cluster": {
+    "cid": 561,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 20.79,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "独立开源浏览器 Ladybird 发布 Windows 版本",
+   "url": "https://www.oschina.net/news/504694/ladybird-windows-alpha",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798713331,
+   "excerpt": "Ladybird 是一个从零编写的开源浏览器引擎，不基于 Chromium、Gecko 或 WebKit，由一家 501(c)(3) 非营利组织支持。项目方在官网列出三条定位：引擎独立、只做浏览器不做其他产品、不做默认搜索集成等形式的用户变现。 Ladybird 的首个 alpha 发布于 11 月 23 日，当时只有 macOS 和 Linux 两个平台。官方对这版 alpha ...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "6db2601f07acfdbd",
+   "id": "5b0652ae",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 20.62,
+   "cluster": {
+    "cid": 564,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 20.62,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "开源中国",
+   "title": "有人翻了 VLC 的圣诞帽彩蛋源码，发现输入一串 Konami 代码会让播放器下雪",
+   "url": "https://www.oschina.net/news/504693/vlc-santa-hat",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798711615,
+   "excerpt": "每年 12 月，VLC 的橙色圆锥图标会戴上圣诞帽。软件工程师 Priyavrat Misra 近日发文记录他翻 VLC 源码找这个彩蛋的过程，也挖出了几个没被注意过的东西。 根据 Priyavrat Misra 的发现，VLC 圣诞帽的触发条件写在一个常量里：QT_XMAS_JOKE_DAY 定义为 354，取一年中的第 354 天，平年落在 12 月 20 日，闰年为 12 月 19...",
+   "weight": 0.9,
+   "lang": "zh",
+   "host": "oschina.net",
+   "fp": "d7441c2a0268c3f6",
+   "id": "dc753660",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 20.48,
+   "cluster": {
+    "cid": 566,
+    "size": 1,
+    "hosts": [
+     "oschina.net"
+    ]
+   },
+   "score": 20.48,
+   "tier": "summary"
+  }
+ ]
+}
