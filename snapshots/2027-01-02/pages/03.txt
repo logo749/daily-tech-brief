@@ -1,0 +1,4 @@
+URL: https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/
+TITLE: localhost has automatic subdomains
+
+Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost . This is particularly handy for development of non-trivial web apps/sites/services that might involve a few different domains – not only because you don't have to tinker with /etc/hosts , but because browsers treat these domains as secure, even without HTTPS. So everything "just works" as it would if accessed over HTTPS. That is all. Happy New Year! 🎉

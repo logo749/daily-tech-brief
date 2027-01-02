@@ -1,0 +1,1860 @@
+{
+ "generated_at": "2027-01-02T07:27:18+00:00",
+ "stats": {
+  "window_hours": 50,
+  "feeds_total": 55,
+  "feeds_ok": 53,
+  "feeds_fail": 3,
+  "feeds_skipped": 0,
+  "raw_items": 760,
+  "ask_items": 240,
+  "repo_items": 0,
+  "prompt_items": 0,
+  "after_dedup": 691,
+  "dropped_fingerprint": 0,
+  "dropped_url": 0,
+  "dropped_keyword": 0,
+  "candidates": 60,
+  "cross_source": 4,
+  "clusters": 3,
+  "new_domain_ratio": 1.0
+ },
+ "ask_items": [
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+   "url": "https://news.ycombinator.com/item?id=51139671",
+   "discuss": "https://news.ycombinator.com/item?id=51139671",
+   "points": 894,
+   "comments": 650,
+   "ts": 1798756382,
+   "excerpt": "Suddenly Opus 5.5 is aggressively checking licenses and refuses to violate any licenses. For example it refuses to touch minimax h3 since its license states its not allowed in the USA. I removed any potential steering that might be causing this but it still happens and code and steering (AGENTS.md /"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Happy New Year",
+   "url": "https://news.ycombinator.com/item?id=51130763",
+   "discuss": "https://news.ycombinator.com/item?id=51130763",
+   "points": 752,
+   "comments": 262,
+   "ts": 1798711884,
+   "excerpt": "from sympy import nextprime print(nextprime(2017))"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Good alternatives to Claude?",
+   "url": "https://news.ycombinator.com/item?id=51139409",
+   "discuss": "https://news.ycombinator.com/item?id=51139409",
+   "points": 542,
+   "comments": 352,
+   "ts": 1798754700,
+   "excerpt": "OK, after recent events, I guess I'm going to deClaude. Unfortunate, as I really liked Opus 5.5 in the first month or two when it came out, but it's now borderline unusable; it makes too many weird changes on its own, for \"safety\" or just for the sake of what it considers improvement or whatever, wi"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "discuss": "https://news.ycombinator.com/item?id=51146328",
+   "points": 513,
+   "comments": 1017,
+   "ts": 1798808689,
+   "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779"
+  },
+  {
+   "source": "hn_ask",
+   "title": "4chan has now banned real pornography site-wide",
+   "url": "https://news.ycombinator.com/item?id=51131916",
+   "discuss": "https://news.ycombinator.com/item?id=51131916",
+   "points": 496,
+   "comments": 790,
+   "ts": 1798720299,
+   "excerpt": "Global Rule 5 has been updated. Starting today, you may not post images or videos of an identifiable person who is depicted in the nude or engaging in sexual acts in sexually explicit content on 4chan. This includes computer generated content of an identifiable person (i.e., \"deepfakes\"). 2D images,"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "discuss": "https://news.ycombinator.com/item?id=51147014",
+   "points": 475,
+   "comments": 428,
+   "ts": 1798812739,
+   "excerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for crit"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: You can't ever change your Anthropic email",
+   "url": "https://news.ycombinator.com/item?id=51145835",
+   "discuss": "https://news.ycombinator.com/item?id=51145835",
+   "points": 424,
+   "comments": 287,
+   "ts": 1798804957,
+   "excerpt": "I am sure this \"isn't news\" to many of you, but until my partner's mail provider locked her out of her account this morning I didn't realise that you cannot ever change your email associated with your Anthropic personal account. She has an active subscription with Claude and downloading / exporting "
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "discuss": "https://news.ycombinator.com/item?id=51150413",
+   "points": 379,
+   "comments": 98,
+   "ts": 1798829315,
+   "excerpt": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive lands"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Today I have some hope about programming",
+   "url": "https://news.ycombinator.com/item?id=51142125",
+   "discuss": "https://news.ycombinator.com/item?id=51142125",
+   "points": 158,
+   "comments": 78,
+   "ts": 1798771508,
+   "excerpt": "today i got rid of chatgpt after having gotten rid of claude a while back. i can't deal with the creeping lies and sneakiness. it wasn't a hard decision. i went into some of my code to see for myself a bunch of complicated mechanisms that haven't been working well. it's so bad in there and written i"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What explains Anthropic's recent string of unpopular decisions?",
+   "url": "https://news.ycombinator.com/item?id=51140488",
+   "discuss": "https://news.ycombinator.com/item?id=51140488",
+   "points": 156,
+   "comments": 144,
+   "ts": 1798761518,
+   "excerpt": "Over the past month, many Anthropic decisions have completely changed how I see the company: - An Anthropic RL researcher wrote in a since-deleted personal post that \"Claude should be allowed to kill in some circumstances,\" and later that \"The elite who are in control do not need to be human\" ( http"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51144935",
+   "discuss": "https://news.ycombinator.com/item?id=51144935",
+   "points": 152,
+   "comments": 333,
+   "ts": 1798798106,
+   "excerpt": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 1"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Print magazines worth supporting?",
+   "url": "https://news.ycombinator.com/item?id=51149801",
+   "discuss": "https://news.ycombinator.com/item?id=51149801",
+   "points": 114,
+   "comments": 164,
+   "ts": 1798826808,
+   "excerpt": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting."
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Cloudflare took our platform offline over one customer's phishing",
+   "url": "https://news.ycombinator.com/item?id=51150910",
+   "discuss": "https://news.ycombinator.com/item?id=51150910",
+   "points": 104,
+   "comments": 74,
+   "ts": 1798831336,
+   "excerpt": "I run a small checkout platform. Businesses use it to sell tickets, memberships and products. Every store on our platform has their own subdomain. On January 1 at 16:58 UTC, Cloudflare, our registrar, put our domain on clientHold, removing it from DNS. This caused every store, every embedded checkou"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What career will you switch to when AI replaces developers?",
+   "url": "https://news.ycombinator.com/item?id=51146328",
+   "discuss": "https://news.ycombinator.com/item?id=51146328",
+   "points": 513,
+   "comments": 1017,
+   "ts": 1798808689,
+   "excerpt": "Last time I posted this, 11 months ago: https://news.ycombinator.com/item?id=46796779"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What tools are you using to avoid AI lock in?",
+   "url": "https://news.ycombinator.com/item?id=51147014",
+   "discuss": "https://news.ycombinator.com/item?id=51147014",
+   "points": 475,
+   "comments": 428,
+   "ts": 1798812739,
+   "excerpt": "If 2026 has taught us anything, it's that AI coding agents have become an irreplaceable critical piece of business infrastructure and that they will only become more important moving forward. With Anthropic's recent fall from grace people are also re-learning that relying on a single vendor for crit"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "discuss": "https://news.ycombinator.com/item?id=51150413",
+   "points": 379,
+   "comments": 98,
+   "ts": 1798829315,
+   "excerpt": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive lands"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: What hidden gems did you ship in 2026?",
+   "url": "https://news.ycombinator.com/item?id=51144935",
+   "discuss": "https://news.ycombinator.com/item?id=51144935",
+   "points": 152,
+   "comments": 333,
+   "ts": 1798798106,
+   "excerpt": "Some projects get more attention than others. In 2026 I found it harder than previous years to generate interest in stuff I shipped. That's unsurprising given the circumstances and totally fine, of course. But it does make me wonder what treasures I might have missed from everyone else in the last 1"
+  },
+  {
+   "source": "hn_ask",
+   "title": "Ask HN: Print magazines worth supporting?",
+   "url": "https://news.ycombinator.com/item?id=51149801",
+   "discuss": "https://news.ycombinator.com/item?id=51149801",
+   "points": 114,
+   "comments": 164,
+   "ts": 1798826808,
+   "excerpt": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting."
+  }
+ ],
+ "repo_status": [],
+ "prompt_status": [],
+ "prompts": [],
+ "items": [
+  {
+   "source": "hn",
+   "title": "TRELLIS.3",
+   "url": "https://microsoft.github.io/TRELLIS.3/",
+   "discuss": "https://news.ycombinator.com/item?id=51148915",
+   "points": 775,
+   "comments": 248,
+   "ts": 1798823218,
+   "excerpt": "TRELLIS.3: A Unified, VAE-Free 3D Generation Model for the Agent Era.",
+   "host": "microsoft.github.io",
+   "fp": "4220ea6dc5e446e5",
+   "id": "917a1a82",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 116.97,
+   "cluster": {
+    "cid": 1,
+    "size": 1,
+    "hosts": [
+     "microsoft.github.io"
+    ]
+   },
+   "score": 116.97,
+   "tier": "full",
+   "page_file": "pages/00.txt"
+  },
+  {
+   "source": "hn",
+   "title": "What if the bottleneck is software demand, not supply?",
+   "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+   "discuss": "https://news.ycombinator.com/item?id=51147917",
+   "points": 567,
+   "comments": 498,
+   "ts": 1798818182,
+   "excerpt": "Happy 2027, by the way. App store data shows a very interesting experiment’s underway. We’d been arguing for decades that software development – expensive and uncertain and slow a…",
+   "host": "codemanship.wordpress.com",
+   "fp": "765e360afe79b410",
+   "id": "776438de",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 112.92,
+   "cluster": {
+    "cid": 2,
+    "size": 1,
+    "hosts": [
+     "codemanship.wordpress.com"
+    ]
+   },
+   "score": 112.92,
+   "tier": "full",
+   "page_file": "pages/01.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Stewart Brand has died",
+   "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+   "discuss": "https://news.ycombinator.com/item?id=51155532",
+   "points": 396,
+   "comments": 62,
+   "ts": 1798857753,
+   "excerpt": "https://unwall.app/www.nytimes.com/2027/01/01/us/stewart-bra... , https://archive.ph/U14RQ",
+   "host": "nytimes.com",
+   "fp": "1d583aead5e30e96",
+   "id": "bb5d90a9",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 108.02,
+   "cluster": {
+    "cid": 3,
+    "size": 1,
+    "hosts": [
+     "nytimes.com"
+    ]
+   },
+   "score": 108.02,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "localhost has automatic subdomains",
+   "url": "https://charemza.name/blog/posts/development/tips/subdomains-of-localhost/",
+   "discuss": "https://news.ycombinator.com/item?id=51146184",
+   "points": 954,
+   "comments": 208,
+   "ts": 1798807570,
+   "excerpt": "Something I only found out recently: localhost has automatic subdomains that all resolve to 127.0.0.1 . For example, anything.localhost , or you can even go deeper and have many.nested.subdomains.localhost . This is particularly handy for development of non-trivial web apps/sites/services that might",
+   "host": "charemza.name",
+   "fp": "b5dfb08784a01e5d",
+   "id": "bb85457d",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 107.39,
+   "cluster": {
+    "cid": 4,
+    "size": 1,
+    "hosts": [
+     "charemza.name"
+    ]
+   },
+   "score": 107.39,
+   "tier": "full",
+   "page_file": "pages/03.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+   "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+   "discuss": "https://news.ycombinator.com/item?id=51147543",
+   "points": 450,
+   "comments": 397,
+   "ts": 1798815889,
+   "excerpt": "",
+   "host": "thereader.mitpress.mit.edu",
+   "fp": "803e07ca984acf90",
+   "id": "255fefd8",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 100.02,
+   "cluster": {
+    "cid": 5,
+    "size": 1,
+    "hosts": [
+     "thereader.mitpress.mit.edu"
+    ]
+   },
+   "score": 100.02,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "174 new Polymarket accounts bet 18.6x normal before the Iran strike",
+   "url": "https://www.petervijeh.com/projects/iran-strike",
+   "discuss": "https://news.ycombinator.com/item?id=51155182",
+   "points": 237,
+   "comments": 133,
+   "ts": 1798855166,
+   "excerpt": "A check of Polymarket, Polygon wallet funding and Kalshi around the January 1, 2027 US-Israel strikes on Iran. Brand-new accounts reached 33.6% of strike buyers ($158,918) versus 20.7% ($8,562) on the prior day's control contract (p = 0.0014), split into an early pre-viral morning wave and an afternoon copycat rush.",
+   "host": "petervijeh.com",
+   "fp": "a2656f63960128d4",
+   "id": "505ee72b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 97.96,
+   "cluster": {
+    "cid": 6,
+    "size": 1,
+    "hosts": [
+     "petervijeh.com"
+    ]
+   },
+   "score": 97.96,
+   "tier": "full",
+   "page_file": "pages/05.txt"
+  },
+  {
+   "source": "hn",
+   "title": "The frustrations of Show HN in the AI age",
+   "url": "https://timjansen.id/p/feed/post/21",
+   "discuss": "https://news.ycombinator.com/item?id=51147905",
+   "points": 357,
+   "comments": 220,
+   "ts": 1798818140,
+   "excerpt": "",
+   "host": "timjansen.id",
+   "fp": "66be94af660b0446",
+   "id": "a0767c51",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 87.05,
+   "cluster": {
+    "cid": 7,
+    "size": 1,
+    "hosts": [
+     "timjansen.id"
+    ]
+   },
+   "score": 87.05,
+   "tier": "full"
+  },
+  {
+   "source": "hn",
+   "title": "Grok 5",
+   "url": "https://spacexsi.com/news/grok-5",
+   "discuss": "https://news.ycombinator.com/item?id=51138528",
+   "points": 1212,
+   "comments": 847,
+   "ts": 1798749819,
+   "excerpt": "Our new frontier model for coding and knowledge work.",
+   "host": "spacexsi.com",
+   "fp": "dfabf9cb0de39985",
+   "id": "5298cbdf",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 85.23,
+   "cluster": {
+    "cid": 8,
+    "size": 1,
+    "hosts": [
+     "spacexsi.com"
+    ]
+   },
+   "score": 85.23,
+   "tier": "full",
+   "page_file": "pages/07.txt"
+  },
+  {
+   "source": "hn",
+   "title": "2026 in LLMs: The year of tools in a loop",
+   "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+   "discuss": "https://news.ycombinator.com/item?id=51154827",
+   "points": 188,
+   "comments": 87,
+   "ts": 1798852487,
+   "excerpt": "2026 was an extraordinary year for LLMs. The AI labs found a business model which scored Anthropic a trillion dollar IPO. Agents are a useful category of software now. The …",
+   "host": "simonwillison.net",
+   "fp": "2b4e47857c1d2a22",
+   "id": "20a19a1c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 84.33,
+   "cluster": {
+    "cid": 9,
+    "size": 1,
+    "hosts": [
+     "simonwillison.net"
+    ]
+   },
+   "score": 84.33,
+   "tier": "full",
+   "page_file": "pages/08.txt"
+  },
+  {
+   "source": "hn",
+   "title": "Newer Claude seems more willing to implement user tracking",
+   "url": "https://www.lesswrong.com/posts/3YpwxujY8wJmrtRgo/newer-claude-seems-more-willing-to-implement-user-tracking",
+   "discuss": "https://news.ycombinator.com/item?id=51148557",
+   "points": 293,
+   "comments": 106,
+   "ts": 1798821510,
+   "excerpt": "In a fictional setup, we asked Opus 5, Opus 5.5 and Opus 5.6 to add user information collection in a coding scaffold to help combat distillation. Opu…",
+   "host": "lesswrong.com",
+   "fp": "a511f4c7a740c347",
+   "id": "9462b29e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 76.59,
+   "cluster": {
+    "cid": 10,
+    "size": 1,
+    "hosts": [
+     "lesswrong.com"
+    ]
+   },
+   "score": 76.59,
+   "tier": "full",
+   "page_file": "pages/09.txt"
+  },
+  {
+   "source": "hn",
+   "title": "River-1-Base: 2.66T-parameter open-weight model",
+   "url": "https://river.ai/river-1-base",
+   "discuss": "https://news.ycombinator.com/item?id=51136885",
+   "points": 1107,
+   "comments": 267,
+   "ts": 1798742142,
+   "excerpt": "River-1-Base is a 2.66T-parameter open-weight foundation model (52.8B active, 50.4× sparsity, native 1M context) pretrained on 15.42T tokens across 2,304 NVIDIA GB300 GPUs at 57.3% MFU and 97.7% 24h goodput.",
+   "host": "river.ai",
+   "fp": "ada0ad58c708da18",
+   "id": "dffbcd69",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 67.4,
+   "cluster": {
+    "cid": 18,
+    "size": 2,
+    "hosts": [
+     "river.ai",
+     "simonwillison.net"
+    ]
+   },
+   "score": 74.4,
+   "tier": "full",
+   "page_file": "pages/10.txt"
+  },
+  {
+   "source": "github",
+   "title": "deepseek-ai/deepseek-harness — DeepSeek Harness: Everything is a Plugin.",
+   "url": "https://github.com/deepseek-ai/deepseek-harness",
+   "discuss": "",
+   "points": 303889,
+   "comments": 0,
+   "ts": 1798874838,
+   "repo_age_days": 142,
+   "excerpt": "DeepSeek Harness: Everything is a Plugin. Contribute to deepseek-ai/deepseek-harness development by creating an account on GitHub.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "f441ef9b5174b116",
+   "id": "e176415c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 59.98,
+   "cluster": {
+    "cid": 26,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 59.98,
+   "tier": "full",
+   "page_file": "pages/11.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "gateglass.com — OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward",
+   "url": "https://gateglass.com/",
+   "discuss": "https://news.ycombinator.com/item?id=50925586",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798874827,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "jqmccleary",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, an",
+   "text": "OK, so I'm a developer at GateGlass, 20 dollars until January 1st, then 30 afterward. We are making a Windows app that's written almost entirely in Rust. Yes, ....the language from hell language, the exact one. It runs in Chrome, Edge, Opera GX, anything with a Chromium shell (most likely). https://gateglass.com/ It stops every request before it triggers and, depending on your decision (digital consent, a rare specialty in the big 2026), blocks it completely or allows it. It can even auto block depending on your settings. One time I ran Bing, saw 622 different fucking money hungry requests, and GateGlass dropped the things it had to ask me to 9requests in seconds, asked me about those 9 and I got to continue peacefully. I'm so fucking proud of our baby. The hard part right now is the auto blocking. Of course it can break sites, but we're getting better and it's optional. It rarely bricks any of the sites I visit with it. It is closed source and there isn't a trial, but trust me, it's worth it. Of course it won't catch everything, and when it makes requests you're gonna have to pause to accept and deny, but you can consent to choosing if it remembers the rules for that site. So if you have 10 fave sites you can breeze through em without much difference, maybe slightly slower load times, but nothing that'd make you consider evil thoughts.",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "gateglass.com",
+   "fp": "ca16f7b4993c7bfc",
+   "id": "b8bf8b6c",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/12.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "testflight.apple.com — I've been building Warm Wanderings to answer a question I keep coming back to: where and how do",
+   "url": "https://testflight.apple.com/join/F4Tc5V8S",
+   "discuss": "https://news.ycombinator.com/item?id=50913213",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798874827,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "gtbcb",
+   "posted_at": "2026-12-16",
+   "link_kind": "external",
+   "excerpt": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a sta",
+   "text": "I've been building Warm Wanderings to answer a question I keep coming back to: where and how do I spend my time? It maps where you go and has heatmaps for a) where you spend the most time, b) where you go most often, and c) how fast you move through each area on average. There’s a Recent Trail so you can retrace where you just went, plus a bunch of cool visualizations and fun filters (time of day, day of week, driving vs. walking, etc.). There are stats for frequently visited places, weekly and monthly recaps, and trackers for days in the Schengen Area and days per US state. There's also a stamps / passport feature to see how much of the world you've conquered. I also had to incorporate an AI “Ask your map” feature so you can ask wacky questions about your activity. “Which place did I ghost?” is one: find somewhere I used to visit every week and haven’t been back to in months. Or \"Where do I move like a sloth in one direction and a getaway driver in the other?\" so as to compare the speeds on routes I take both ways. I’ve used a similar app for about 15 years, so I built a way to import historical data from other apps. I love seeing the map fill in as I go places, but the other app never had heatmaps. I asked the developer if they’d add them, and they said it was too hard. So I built it myself. I’m a map and data nerd, so this is very much a thing I wanted for myself. A detailed location history is sensitive, and I get why some people wouldn’t want to keep one. The app stores your history on your phone, with optional iCloud backups. If you use Ask, it can send information off-device to answer your question. I'd love any feedback or feature requests, as well as thoughts on pricing. Would you use a free version and pay for something like Ask? I was thinking freemium for basic functionality, freemium for some additional features, and a small subscription for the AI \"Ask your map\" functionality that also provides weekly and monthly recaps. It’s on iPhone via TestFlight, with Android in the works: https://testflight.apple.com/join/F4Tc5V8S",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "testflight.apple.com",
+   "fp": "a24c866f0de7de84",
+   "id": "d4fb2c42",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/13.txt"
+  },
+  {
+   "source": "hn_ask",
+   "title": "skyviz.io — I'm a paragliding pilot and I work on, a 3D gps recorder and track visualizer (similar to strava",
+   "url": "https://skyviz.io",
+   "discuss": "https://news.ycombinator.com/item?id=50898777",
+   "points": 388,
+   "comments": 0,
+   "ts": 1798874827,
+   "thread": "Ask HN: What are you working on? (December 2026)",
+   "thread_id": "50880426",
+   "author": "pedrig",
+   "posted_at": "2026-12-14",
+   "link_kind": "external",
+   "excerpt": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I ",
+   "text": "I'm a paragliding pilot and I work on https://skyviz.io , a 3D gps recorder and track visualizer (similar to strava, but for flying/paragliding). When I achieved my first multi-hour cross-country flight 2 years ago I was absolutely stoked about it and wanted to make a video from my gps track, but there was no tool for that, so I built my own with cesiumJS. Back then in this stone-age, LLMs were not yet good enough to build what I wanted, so I actually spent months refining my \"cinematic camera\" mode by hand. The effort was worth it, my visualizations became very popular in the community and I was quite proud, even some world champs were posting SkyViz videos, and that gave me some hopes that I could maybe make money with it! But then reality hit, and I noticed that even though I was lucky with some viral videos, a product doesn't sell itself, and marketing is really not my expertise and also not something I enjoy. On top of that, I'm getting more and more frustrated, because now LLMs _are_ good enough to implement pretty much anything, and every week there's a new AI copy-cat of my tool. Anyone experiencing something similar? How do you deal with copy-cats? Also any tips on how to monetize/market a micro-niche tool like this would be greatly appreciated... (:",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "skyviz.io",
+   "fp": "2a2da15e5adab92c",
+   "id": "3987be77",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 54.0,
+   "score": 54.0,
+   "tier": "full",
+   "page_file": "pages/14.txt"
+  },
+  {
+   "source": "github",
+   "title": "fursonek/smooth — A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "url": "https://github.com/fursonek/smooth",
+   "discuss": "",
+   "points": 15809,
+   "comments": 0,
+   "ts": 1798874837,
+   "repo_age_days": 9,
+   "excerpt": "A bar, home panel, Start and window switcher for Windows 11, written in Rust",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "github.com",
+   "fp": "51d05069b1725f95",
+   "id": "fc4f5b9a",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 50.99,
+   "cluster": {
+    "cid": 52,
+    "size": 1,
+    "hosts": [
+     "github.com"
+    ]
+   },
+   "score": 50.99,
+   "tier": "summary"
+  },
+  {
+   "source": "hn",
+   "title": "Blood language: More sweat and tears than proper benchmarking",
+   "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+   "discuss": "https://news.ycombinator.com/item?id=51156787",
+   "points": 19,
+   "comments": 7,
+   "ts": 1798868961,
+   "excerpt": "",
+   "host": "gist.github.com",
+   "fp": "bca93cda88277300",
+   "id": "7e7a2c64",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 38.04,
+   "cluster": {
+    "cid": 239,
+    "size": 2,
+    "hosts": [
+     "gist.github.com",
+     "theregister.com"
+    ]
+   },
+   "score": 45.04,
+   "tier": "summary"
+  },
+  {
+   "source": "hn",
+   "title": "Grok 5 and River-1-Base",
+   "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+   "discuss": "https://news.ycombinator.com/item?id=51140320",
+   "points": 119,
+   "comments": 36,
+   "ts": 1798760431,
+   "excerpt": "",
+   "host": "simonwillison.net",
+   "fp": "ad27180f271fd14b",
+   "id": "a1d4f06e",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 34.3,
+   "cluster": {
+    "cid": 18,
+    "size": 2,
+    "hosts": [
+     "river.ai",
+     "simonwillison.net"
+    ]
+   },
+   "score": 41.3,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "Superlinear Returns",
+   "url": "http://www.paulgraham.com/superlinear.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "4224cbfb019f6d14",
+   "id": "f8b48326",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 282,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Paul Graham",
+   "title": "How to Do Great Work",
+   "url": "http://www.paulgraham.com/greatwork.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 0,
+   "excerpt": "",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "paulgraham.com",
+   "fp": "e78c671628b17eef",
+   "id": "ee94d981",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 36.0,
+   "cluster": {
+    "cid": 283,
+    "size": 1,
+    "hosts": [
+     "paulgraham.com"
+    ]
+   },
+   "score": 36.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+   "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798821000,
+   "excerpt": "Anomaly's agent-first Blood draws 31k GitHub stars despite pre-alpha growing pains.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "bb631721c0ce7519",
+   "id": "d8ceb4ae",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.29,
+   "cluster": {
+    "cid": 239,
+    "size": 2,
+    "hosts": [
+     "gist.github.com",
+     "theregister.com"
+    ]
+   },
+   "score": 33.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "a busy three months",
+   "url": "https://bal-e.org/speed/krabby/2027/a-busy-three-months/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798871111,
+   "excerpt": "Comments",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "bal-e.org",
+   "fp": "9edfe73b0973a6ae",
+   "id": "c75abd39",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 33.23,
+   "cluster": {
+    "cid": 332,
+    "size": 1,
+    "hosts": [
+     "bal-e.org"
+    ]
+   },
+   "score": 33.23,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Nomad Goods Promo Codes: Get 25% Off in January 2027",
+   "url": "https://www.wired.com/story/nomad-discount-code/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798869600,
+   "excerpt": "Save up to 25% on Nomad Goods accessories such as Nomad phone cases, Nomad wallets, and more.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "7c7b03efdc71a67e",
+   "id": "b2de07ad",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.92,
+   "cluster": {
+    "cid": 337,
+    "size": 2,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 32.92,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Wired",
+   "title": "Hoka Coupon Codes: 30% Off in January 2027",
+   "url": "https://www.wired.com/story/hoka-coupon-code/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798869600,
+   "excerpt": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for January 2027.",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "wired.com",
+   "fp": "406a8882f4c29fbb",
+   "id": "2debe551",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 32.92,
+   "cluster": {
+    "cid": 338,
+    "size": 4,
+    "hosts": [
+     "wired.com"
+    ]
+   },
+   "score": 32.92,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "App+1 | 光韵：让 Mac 的多屏亮度更好调节",
+   "url": "https://sspai.com/post/121503",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798858947,
+   "excerpt": "怎么让两块不同的屏幕在日常调节时，观感始终同步？ 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "16bef5900402f08f",
+   "id": "7f2364b7",
+   "category": "tool",
+   "novelty": "new",
+   "base_score": 32.6,
+   "cluster": {
+    "cid": 356,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 32.6,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "AI 系统测试：新场景下的同源技术",
+   "url": "https://www.infoq.cn/article/6lJ1DQD6AAVZlWpoCf6S?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798887600,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "0f6b70199de80efd",
+   "id": "b1925946",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 366,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "InfoQ 中文",
+   "title": "Exact：面向 AI 原生的语言与框架，用于构建原生跨平台应用",
+   "url": "https://www.infoq.cn/article/gmJL3rYjeTjzGHulm9qf?utm_source=rss&utm_medium=article",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798884000,
+   "excerpt": "点击查看原文>",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "infoq.cn",
+   "fp": "e0851d94ef3ec6b7",
+   "id": "035eb4cf",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 32.0,
+   "cluster": {
+    "cid": 367,
+    "size": 1,
+    "hosts": [
+     "infoq.cn"
+    ]
+   },
+   "score": 32.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Lobsters",
+   "title": "meta: Add a neutral \"I disagree\" flag",
+   "url": "https://lobste.rs/s/plbpv3/meta_add_neutral_i_disagree_flag",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798861020,
+   "excerpt": "I think in a lot of cases flags tend to be the only way some people can use to disagree with some point. I often do the opposite though - up vote something I disagree with and reply to it. This is in the interest of making discourse surface the ideas that are interesting event when you don't agree with their premise or conclusions. Flags are tending to be used for this in ways that are more about punishing / shunning the comment / user. I wonder if an I Disagree flag, which is inherently neutral",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "lobste.rs",
+   "fp": "7a36ff15dbaaf64d",
+   "id": "c9ab64b1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 31.26,
+   "cluster": {
+    "cid": 381,
+    "size": 1,
+    "hosts": [
+     "lobste.rs"
+    ]
+   },
+   "score": 31.26,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[程序员] codex 额度消耗那么快吗",
+   "url": "https://www.v2ex.com/t/1269417#reply2",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798874559,
+   "excerpt": "200 刀的 Pro 俩小时就用了 15%，我记得以前没那么不耐用啊。",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "bd1c6c8d86d1fe09",
+   "id": "6509b6e7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.95,
+   "cluster": {
+    "cid": 390,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.95,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "旧手机再就业：数十部谷歌 Pixel 组成机架设备，整合 640GB 内存、80 颗 TPU",
+   "url": "https://www.ithome.com/1/050/956.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798874401,
+   "excerpt": "IT之家 1 月 2 日消息，当地时间 1 日，据外媒 TechRadar 报道，美国手机集群硬件供应商 Cellhasher 近日展示了一台 疑似由 80 部回收谷歌 Pixel 手机组装而成的机架式设备 。据悉，连里面用哪款手机，都是谷歌亲自指定的。 Cellhasher 在 X 平台晒出了一张机架托盘内密密麻麻排满手机主板的照片。整套设备拥有 640 个线程、640GB 内存、10.24TB 存储空间，外加 80 个 AI 张量处理单元（TPU） 。 手机数量不得而知，从 80 个 TPU 来看，托盘里预计装了 80 部手机， 平均每部拥有 8GB 内存和 128GB 存储空间 。 Cellhasher 在与网友互动时证实，用的确实是 Pixel 手机， 整机功耗为 280W 至 450W 。 同样是 640GB 内存，普通服务器可以把全部容量交给一个程序使用，Cellhasher 这套设备却相当于 80 台各自只有 8GB 内存的小电脑 。每项任务要么能在一部手机上跑完，要么就得拆开来跑。 按照谷歌的估算， 25 至 50 部手机能顶一台现代服务器 。照此计算，80 部手机组成",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "a7283ef022c3639e",
+   "id": "3a0f9832",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.92,
+   "cluster": {
+    "cid": 391,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.92,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "V2EX",
+   "title": "[分享创造] 用 Rust + Tauri 2 写了个 Windows 看片/存片小工具（带 FFmpeg 11.9MB，MIT 开源）",
+   "url": "https://www.v2ex.com/t/1269416#reply0",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798874343,
+   "excerpt": "一键采集全网资源库 ：在「搜索采集」里输关键词、勾选多个资源库就能一键并发搜完直接入库。 本地管理 & 聚合搜索 ：兼容常见的苹果 CMS JSON / XML 接口，可以把影片信息采到本地内置 SQLite（ rusqlite ），支持按分类、清晰度（支持自动探测 1080P / 720P）筛选，也支持直接跨源搜索采集、本地收藏和播放续播。 在线播放 & 离线转 MP4 ：除了直接看，也支持选集离线缓存，或者直接扔单个/批量 m3u8、甚至影片详情页链接进去自动抓流。 Rust 并发下载 & 自动去广告 ：下载器用 Rust 写的，支持并发拉分片、AES-128 解密、失败自动退避重试，顺带做了 穿插切片广告过滤 ，下完直接调内置 FFmpeg 无损合成 MP4 并自动清掉临时分片。 细节优化 ：内置了 4 套主题（深色、Apple 浅色、Claude 暖米、星巴克配色）和中英文切换； 开源地址 & 体验 GitHub ： https://github.com/rrkelee/yingyue （MIT 协议） 使用说明 ：支持 Windows 10/11 x64（复用系统自带 Web",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "v2ex.com",
+   "fp": "84d2e806194d648d",
+   "id": "6c2e4f1c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.91,
+   "cluster": {
+    "cid": 392,
+    "size": 1,
+    "hosts": [
+     "v2ex.com"
+    ]
+   },
+   "score": 30.91,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "IT之家",
+   "title": "跨年夜遭验证码短信轰炸，韩路赞华为手机自动屏蔽“真贴心”",
+   "url": "https://www.ithome.com/1/050/955.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798873816,
+   "excerpt": "IT之家 1 月 2 日消息，2026 年 12 月 31 日晚，汽车博主韩路发微博称，自己在距离 2027 年到来不到一小时之际遭遇了验证码短信轰炸，好在他所使用的华为手机自动开启了信息提示屏蔽，轰炸结束后又自行解除，不禁直呼“真贴心”。 韩路这条微博的发布设备显示为华为 Mate X8 典藏版。其晒出的截图显示，当系统检测到 SIM 卡短期内接收到过多验证码短信、疑似遭遇恶意骚扰时，会自动暂停相关通知，静默接收验证码短信。 这一机制并非直接拒收验证码短信，而是在保留短信接收功能的同时，减少频繁通知对用户造成的干扰，无需用户手动开启或解除静音。 这并非韩路首次点赞华为手机的这一功能。2026 年 7 月，韩路就曾发文称，自己连续多晚在深夜遭遇验证码短信轰炸，并感谢华为手机自动触发验证码轰炸保护性静音。 IT之家从华为官网获悉，除上述保护机制外，华为手机还支持拦截垃圾短信、广告短信、陌生短信以及陌生海外号码发来的信息。 以 HarmonyOS 6.1 为例，用户可进入“设置 > 隐私和安全 > 星盾防诈 > 通信防护 > 信息拦截设置”，按需调整联网查询拦截和本地拦截规则。 对于双卡用",
+   "weight": 0.95,
+   "lang": "zh",
+   "host": "ithome.com",
+   "fp": "c709b9112b193a55",
+   "id": "2c344dd1",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 30.82,
+   "cluster": {
+    "cid": 393,
+    "size": 1,
+    "hosts": [
+     "ithome.com"
+    ]
+   },
+   "score": 30.82,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "Matthew Butterick: ‘Domination: A Contrarian View of AI Risk’",
+   "url": "https://matthewbutterick.com/chron/domination.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798840250,
+   "excerpt": "Good follow-up re: the prior item, this 2024 essay by Matthew Butterick: I believe the catastrophes caused by AGI will be consequential but not agentic . By that I mean that AGI will feel about humans what a tornado feels about houses it destroys: nothing at all. The harm to us will be an incidental effect of obstructing an irresistible force. So when AGI optimists say “These systems have no desires of their own; they’re not interested in taking over” — we shouldn’t be comforted. Both things can",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "matthewbutterick.com",
+   "fp": "669b82ffca3c139c",
+   "id": "35d94ce0",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 30.64,
+   "cluster": {
+    "cid": 397,
+    "size": 1,
+    "hosts": [
+     "matthewbutterick.com"
+    ]
+   },
+   "score": 30.64,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Daring Fireball",
+   "title": "‘Will We All Go Together When We Go?’",
+   "url": "https://quillette.com/2026/11/23/will-we-all-go-together-when-we-go-ai-alignment-scott-alexander-doomerism/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798833197,
+   "excerpt": "If you’re concerned about this new year being the one where AI wipes out humanity, Steven Pinker published a long, thoughtful essay in Quillette back in November: What should we make of these astonishing forecasts? Will an AI really murder every last Papuan and Navajo, perhaps as early as a few weeks from now? Let me put some numbers behind my own incredulity. For AI to extinguish Homo sapiens , a long sequence of events must come to pass. Superhuman AI (capable of inventing, among other things,",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "quillette.com",
+   "fp": "5e2d8c1280935bd3",
+   "id": "df2a98a7",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.41,
+   "cluster": {
+    "cid": 438,
+    "size": 1,
+    "hosts": [
+     "quillette.com"
+    ]
+   },
+   "score": 29.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: Mako – Self-hosted media server written in Rust",
+   "url": "https://alternativeto.net/software/mako-media-server/about/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798871339,
+   "excerpt": "Meet mako, a home media server I made to get away from Plex. Mako has no central service, you connect to your server only. https://makoserver.org I built Mako to be the perfect media server for me, here's what that includes: - The best Live TV & DVR experience of any media server out there. No need to emulate a HDHomerun to watch IPTV, add M3U and an Xstream account straight into the server. No FFMPEG buffer and perfect settings to get it working smooth, Mako handles it. Commercial deletion and ",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "alternativeto.net",
+   "fp": "471ee4d20c559734",
+   "id": "55aee3ca",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.41,
+   "cluster": {
+    "cid": 439,
+    "size": 1,
+    "hosts": [
+     "alternativeto.net"
+    ]
+   },
+   "score": 29.41,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Hacker News Show",
+   "title": "Show HN: PetCall – Turn a spare iPad/phone into an on-device AI pet monitor",
+   "url": "https://orangestudiogo.pages.dev/petcall",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798871128,
+   "excerpt": "Article URL: https://orangestudiogo.pages.dev/petcall Comments URL: https://news.ycombinator.com/item?id=51157014 Points: 1 # Comments: 0",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "orangestudiogo.pages.dev",
+   "fp": "cbd568aa91518886",
+   "id": "cfcc8bc1",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 29.37,
+   "cluster": {
+    "cid": 443,
+    "size": 1,
+    "hosts": [
+     "orangestudiogo.pages.dev"
+    ]
+   },
+   "score": 29.37,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "OpenAI承认Codex在关闭分析功能后仍上传开发者代码",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593806.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798874812,
+   "excerpt": "OpenAI近日确认，其Codex桌面应用存在一处缺陷，导致该应用在近七个月的时间里持续将本地代码变更上传至公司服务器，即使用户已经明确关闭分析功能。这一问题由一名开发者在GitHub上发布调查后曝光。调查显示，即便Codex中的分析选项和ChatGPT中的“为所有人改进模型”设置均处于关闭状态，Codex仍会触发一项独立的分析请求，并上传原始Git差异数据。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "1f7e343b51282fc3",
+   "id": "7c839bd8",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 29.0,
+   "cluster": {
+    "cid": 459,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 29.0,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "cnBeta",
+   "title": "Google上调Pixel 11系列售价 部分机型涨幅达350美元",
+   "url": "https://www.cnbeta.com.tw/articles/tech/1593804.htm",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798874789,
+   "excerpt": "2027年才刚刚开始两天，Google便已悄然上调Pixel 11系列设备的价格，部分机型涨幅高达数百美元。此次调价主要影响高存储容量版本，而非整个产品线。例如，起售价899美元的入门版本保持不变，但受影响的机型价格上涨了80至350美元不等。 阅读全文",
+   "weight": 0.85,
+   "lang": "zh",
+   "host": "cnbeta.com.tw",
+   "fp": "9244a4d5a1b8e971",
+   "id": "f481b3f0",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.99,
+   "cluster": {
+    "cid": 460,
+    "size": 1,
+    "hosts": [
+     "cnbeta.com.tw"
+    ]
+   },
+   "score": 28.99,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+   "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798837711,
+   "excerpt": "Has someone ever recorded you with a Plaud AI voice recorder? It's possible that a hacker now has a complete recording, transcription, and / or AI summary of things you said. Plaud just announced a data breach, one where a hacker actually accessed the data. Plaud is one of the most popular brands of standalone […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "a5a9120564b68caa",
+   "id": "2d96de29",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 28.79,
+   "cluster": {
+    "cid": 480,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 28.79,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Steam On Linux Ends 2026 With 4.4% Marketshare",
+   "url": "https://www.phoronix.com/news/Steam-Survey-December-2026",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798849526,
+   "excerpt": "Valve today updated the Steam Survey with the results for December 2026. Steam on Linux ended the year with a nice bump to its userbase...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "2a57c5ba45f9ccd9",
+   "id": "06d5f3dc",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.68,
+   "cluster": {
+    "cid": 500,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 27.68,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Exotic quantum vortexes can be modeled with soap bubbles",
+   "url": "https://arstechnica.com/science/2027/01/exotic-quantum-vortexes-can-be-modeled-with-soap-bubbles/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798830110,
+   "excerpt": "Math describing a soap solution flowing past an obstacle matches quantum behavior.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "6feafae81f650704",
+   "id": "1ef5880f",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.6,
+   "cluster": {
+    "cid": 501,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 27.6,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Best",
+   "title": "Tell HN: Travis CI shutting down by July 2027",
+   "url": "https://news.ycombinator.com/item?id=51150413",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798829315,
+   "excerpt": "I've been using Travis CI for a while now. Yesterday I got this notification: Dear Customer, First, thank you for your continued support over the years. The Travis CI team has cherished the opportunity to work with our developer community and deliver innovative CI/CD solutions. The competitive landscape has changed significantly, and we have made the difficult decision to discontinue the Travis CI online CI/CD platform. The Travis CI online platform will no longer be available after June 30, 202",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "fa20070169e23025",
+   "id": "3d08cc4c",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.49,
+   "cluster": {
+    "cid": 504,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 27.49,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "HN Frontpage",
+   "title": "Ask HN: Print magazines worth supporting?",
+   "url": "https://news.ycombinator.com/item?id=51149801",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798826808,
+   "excerpt": "In an effort to reduce screen time, I’d like to subscribe to some print magazines. It seems print magazines these days are mostly advertising. Would love any recommendations for monthly or quarterly subscriptions you all find interesting. Comments URL: https://news.ycombinator.com/item?id=51149801 Points: 112 # Comments: 164",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "news.ycombinator.com",
+   "fp": "bbf8003f9c489d93",
+   "id": "0b3b0200",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 27.12,
+   "cluster": {
+    "cid": 508,
+    "size": 1,
+    "hosts": [
+     "news.ycombinator.com"
+    ]
+   },
+   "score": 27.12,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Verge",
+   "title": "Google raises Pixel 11 prices by up to $350",
+   "url": "https://www.theverge.com/tech/1063999/google-pixel-11-price-hike",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798826612,
+   "excerpt": "Google has raised prices across its Pixel 11 lineup, with the 512GB model going from $1,019 to $1,099, as spotted earlier by Tom's Guide and Droid Life. The price increases impact the Pixel 11 Pro models the most, as the price of the base Pixel 11 Pro with 256GB of storage has jumped from $1,099 […]",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theverge.com",
+   "fp": "22b1dc901f398231",
+   "id": "d291f418",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 27.09,
+   "cluster": {
+    "cid": 509,
+    "size": 1,
+    "hosts": [
+     "theverge.com"
+    ]
+   },
+   "score": 27.09,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Ars Technica",
+   "title": "Bacterial debris can reset cells' internal clocks",
+   "url": "https://arstechnica.com/science/2027/01/bacterial-debris-can-reset-cells-internal-clocks/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798822862,
+   "excerpt": "Different cells respond differently, and we don't know what mediates the effect.",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "arstechnica.com",
+   "fp": "1e93d93e9342f6f4",
+   "id": "bbd357a7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 26.55,
+   "cluster": {
+    "cid": 511,
+    "size": 1,
+    "hosts": [
+     "arstechnica.com"
+    ]
+   },
+   "score": 26.55,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Jim Nielsen",
+   "title": "Building an Understanding Before Building",
+   "url": "https://blog.jim-nielsen.com/2027/building-an-understanding/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798830000,
+   "excerpt": "Maggie Appleton captures what “planning” is like with an agent: When you or I start planning with an agent today, we’re in our CLI or desktop app of choice, alone, and we usually begin in some kind of plan mode […] and then proceed to answer 40 multiple-choice questions. We get tired somewhere around question eight and just start picking option A, the recommended option […] Eventually, the agent stops asking questions and gives me a huge wall of Markdown to read. Then it asks: do you approve thi",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "blog.jim-nielsen.com",
+   "fp": "92023bd45533f1e7",
+   "id": "21ff996f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.29,
+   "cluster": {
+    "cid": 513,
+    "size": 1,
+    "hosts": [
+     "blog.jim-nielsen.com"
+    ]
+   },
+   "score": 26.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Mystery Substance in Bacteria Can Reset Our Biological Clocks",
+   "url": "https://nautil.us/mystery-substance-in-bacteria-can-reset-our-biological-clocks-1288079/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798830000,
+   "excerpt": "But why? The post Mystery Substance in Bacteria Can Reset Our Biological Clocks appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "85836608f33c4119",
+   "id": "ca068bb6",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.29,
+   "cluster": {
+    "cid": 514,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 26.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "LWN",
+   "title": "Security updates for Friday",
+   "url": "https://lwn.net/Articles/1117214/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798812551,
+   "excerpt": "Security updates have been issued by Debian (kernel, python-django, and srt), Fedora (389-ds-base, cfitsio, checkpolicy, haproxy, libmikmod, libselinux, libsemanage, libsepol, linux-firmware, mcstrans, pdns, perl-Clone, pipx, policycoreutils, python-discovery, python-mysqlclient, python-pytest-env, python-python-sbom, python-python-sbom-backend, python-semver, secilc, and webkitgtk), SUSE (butane, cockpit-machines-360, ghostty, grafana, libmbedtls24, libraptor-devel, podman, python311, steampipe",
+   "weight": 1.3,
+   "lang": "en",
+   "host": "lwn.net",
+   "fp": "7d2a886423c71326",
+   "id": "35e3ff3b",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 26.28,
+   "cluster": {
+    "cid": 515,
+    "size": 2,
+    "hosts": [
+     "lwn.net"
+    ]
+   },
+   "score": 26.28,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Phoronix",
+   "title": "Microsoft Triples The Size Of Their Hyper-V / Azure Linux Maintainer Team",
+   "url": "https://www.phoronix.com/news/Microsoft-More-Hyper-V-Linux",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798836496,
+   "excerpt": "Don't expect Microsoft to slow down their open-source/Linux contributions in 2027, especially as it pertains to Hyper-V and in turn their Azure infrastructure where Linux continues to dominate among their customers. In newly-merged changes for Linux 7.5, the Microsoft Hyper-V/Azure maintainership team has been nearly tripled...",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "phoronix.com",
+   "fp": "92ea71c42cb5e131",
+   "id": "12cef589",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 25.83,
+   "cluster": {
+    "cid": 519,
+    "size": 1,
+    "hosts": [
+     "phoronix.com"
+    ]
+   },
+   "score": 25.83,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "2026 年可能是程序员停止手写代码的第一年",
+   "url": "https://www.solidot.org/story?sid=86317",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798816061,
+   "excerpt": "InfoWorld 本周刊登了一篇评论，将 2026 年形容是程序员停止手写代码的第一年，是《敏捷宣言（Agile Manifesto）》发布以来软件开发史上最具深远意义的一年。2026 年 1 月，前沿大模型在编程方面已相当出色，程序员只需要下达指令和监控输出结果。二月初，随着 Claude Opus 4.6 和 GPT-5.3-Codex 的发布，开发者只需要输入需求规格就能让智能体完成后续工作，智能体还能为其它智能体写提示词，根据规格写代码，进行测试以确保代码运行正常，能在几小时甚至几分钟内发现并修复 Bug，还能处理版本控制，管理持续集成/持续部署管线。写代码成为了最轻松的工作。软件项目的挑战或瓶颈会出现在哪里？是代码审核？但很快许多人开始让智能体负责代码审查。最终的瓶颈将归结于我们的想象力——即我们能构思出什么样的事情让智能体去完成。甚至 Linus Torvalds 也支持在内核使用 AI 生成代码。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "6b71ff590be1af8c",
+   "id": "fa6f0210",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.49,
+   "cluster": {
+    "cid": 531,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 24.49,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Nautilus",
+   "title": "Five Theories for When Babies First Become Aware",
+   "url": "https://nautil.us/five-theories-for-when-babies-first-become-aware-1288117/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798815600,
+   "excerpt": "Infant zombie, big bang, or rollercoaster? The post Five Theories for When Babies First Become Aware appeared first on Nautilus .",
+   "weight": 1.1,
+   "lang": "en",
+   "host": "nautil.us",
+   "fp": "56bf7682df9c9616",
+   "id": "c38438a2",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 24.44,
+   "cluster": {
+    "cid": 532,
+    "size": 1,
+    "hosts": [
+     "nautil.us"
+    ]
+   },
+   "score": 24.44,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Solidot",
+   "title": "英国对未成年人的终身禁烟令正式生效",
+   "url": "https://www.solidot.org/story?sid=86316",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798814264,
+   "excerpt": "英国禁止向任何在 2009 年 1 月 1 日及之后出生的人出售香烟的法律正式生效。从 2027 年 1 月 1 日起，年满 18 岁的年轻人将永远无法合法购买香烟或烟草制品，这是英国政府打造无烟一代计划的一部分。英国政府表示，禁令将保护后代，到本世纪末，有望预防数十万例中风、肺癌以及与吸烟相关的死亡病例，同时还能减轻医疗服务体系的压力。支持者称这是一项具有里程碑意义的法律，而反对者则认为它不自由。该禁令不适用于电子烟。",
+   "weight": 1.1,
+   "lang": "zh",
+   "host": "solidot.org",
+   "fp": "a759674eab1526d0",
+   "id": "13a8883a",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 24.28,
+   "cluster": {
+    "cid": 533,
+    "size": 1,
+    "hosts": [
+     "solidot.org"
+    ]
+   },
+   "score": 24.28,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "How to regain control of your feed if you’re sticking with social media",
+   "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798826400,
+   "excerpt": "Quitting social media is easier said than done. But, if you're tired of your feeds and aren't ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "8e3a5d4a557319fc",
+   "id": "40693866",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 23.29,
+   "cluster": {
+    "cid": 542,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 23.29,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "爱思科技发布Agnes 3.1系列大模型，全面提升3D建模、许愿式编程与长程编程能力",
+   "url": "https://www.qbitai.com/2027/01/520632.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798814002,
+   "excerpt": "全模态大模型企业爱思科技（Agnes AI）正式发布 Agnes 3.1 系列大模型",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "591ef672727425e4",
+   "id": "9dbacbf3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.14,
+   "cluster": {
+    "cid": 544,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 23.14,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "The Register",
+   "title": "The rise of the alt AI accelerators",
+   "url": "https://www.theregister.com/hpc/2027/01/01/the-rise-of-the-alt-ai-accelerators/5313280",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798794840,
+   "excerpt": "Nothing like a GPU shortage to focus minds and open pockets",
+   "weight": 1.2,
+   "lang": "en",
+   "host": "theregister.com",
+   "fp": "581c2fb357273f81",
+   "id": "fe27b8b7",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 23.11,
+   "cluster": {
+    "cid": 547,
+    "size": 1,
+    "hosts": [
+     "theregister.com"
+    ]
+   },
+   "score": 23.11,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "少数派",
+   "title": "本周看什么 | 最近值得一看的 9 部作品",
+   "url": "https://sspai.com/post/122079",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798794000,
+   "excerpt": "☕️TL;DR近期佳作推荐：[电影]罗摩衍那：传奇崛起、[电影]戴高乐之战：我写下你的名字、[电影]沙丘3、[英剧]少年阿莫的秘密日记、[英剧]万物生灵2026圣诞特别集、[动画]魂环、[纪录片]守护 ... 查看全文",
+   "weight": 1.2,
+   "lang": "zh",
+   "host": "sspai.com",
+   "fp": "90f880f07ddc3bf2",
+   "id": "7b5e6d41",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 23.02,
+   "cluster": {
+    "cid": 549,
+    "size": 1,
+    "hosts": [
+     "sspai.com"
+    ]
+   },
+   "score": 23.02,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "TechCrunch",
+   "title": "SPACs are back, and robot makers are lining up to use them",
+   "url": "https://techcrunch.com/2027/01/01/spacs-are-back-and-robot-makers-are-lining-up-to-use-them/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798822800,
+   "excerpt": "Mergers with special purpose acquisition companies were a favored route to the public markets in 2026.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "techcrunch.com",
+   "fp": "9b2b220590927766",
+   "id": "5923c8d1",
+   "category": "news",
+   "novelty": "new",
+   "base_score": 22.91,
+   "cluster": {
+    "cid": 551,
+    "size": 1,
+    "hosts": [
+     "techcrunch.com"
+    ]
+   },
+   "score": 22.91,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Terence Eden",
+   "title": "My ears are getting worse and disk space is getting more expensive",
+   "url": "https://shkspr.mobi/blog/2027/01/my-ears-are-getting-worse-and-disk-space-is-getting-more-expensive/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798806895,
+   "excerpt": "Back in 2002, I got my first portable MP3 Player. It had a whopping 128MB of storage. I ripped all of my CDs to 64Kbps because I didn't have much space on my 20GB hard disk and, anyway, I only had a cheap pair of speakers. The headphones which came with the MP3 player were cheap and nasty - but I was only using them to drown out the cacophony of the bus; not for deep examination of the music. I…",
+   "weight": 1.0,
+   "lang": "en",
+   "host": "shkspr.mobi",
+   "fp": "0038d5724d412ff7",
+   "id": "3b360c8f",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.4,
+   "cluster": {
+    "cid": 556,
+    "size": 1,
+    "hosts": [
+     "shkspr.mobi"
+    ]
+   },
+   "score": 22.4,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "Stack Overflow Blog",
+   "title": "No Dumb Questions: What is an MCP server and why do I care?",
+   "url": "https://stackoverflow.blog/2027/01/01/no-dumb-questions-mcp/",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798815600,
+   "excerpt": "Welcome to No Dumb Questions, a column where our least technical writer asks our technical staff the simple, basic tech questions people are afraid to ask. In this first entry, Stack's Director of Ecosystem Strategy Ben Marconi teaches us the basics of MCP servers and why they matter.",
+   "weight": 0.9,
+   "lang": "en",
+   "host": "stackoverflow.blog",
+   "fp": "c25fba76f125d1ed",
+   "id": "5f12fd41",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 22.18,
+   "cluster": {
+    "cid": 559,
+    "size": 1,
+    "hosts": [
+     "stackoverflow.blog"
+    ]
+   },
+   "score": 22.18,
+   "tier": "summary"
+  },
+  {
+   "source": "rss",
+   "feed": "量子位",
+   "title": "把AI训疯的研究，顶会ICLR给全满分",
+   "url": "https://www.qbitai.com/2027/01/520618.html",
+   "discuss": "",
+   "points": 0,
+   "comments": 0,
+   "ts": 1798791840,
+   "excerpt": "岁月静好的数据也能训出“降临派”AI。",
+   "weight": 1.0,
+   "lang": "zh",
+   "host": "qbitai.com",
+   "fp": "2b0081e68894751b",
+   "id": "8b8ad3d3",
+   "category": "article",
+   "novelty": "new",
+   "base_score": 21.0,
+   "cluster": {
+    "cid": 570,
+    "size": 1,
+    "hosts": [
+     "qbitai.com"
+    ]
+   },
+   "score": 21.0,
+   "tier": "summary"
+  }
+ ]
+}
